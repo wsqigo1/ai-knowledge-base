@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-11-29-002",
+  "title": "sol1560/Captae",
+  "source": "github-trending",
+  "url": "https://github.com/sol1560/Captae",
+  "summary": "Captae 是一个跨平台（macOS/Windows/Linux）的本地媒体下载与库管理工具，用 Rust 编写，提供浏览器扩展和 MCP server。它解决的是 AI 助手无法直接访问和整理本地媒体资源的问题：通过 MCP 协议，AI 助手可以调用下载、检索和管理媒体库的能力。核心技术亮点在于 Rust 实现的高性能下载与库管理、浏览器扩展的便捷采集入口，以及 MCP server 将本地媒体能力暴露给 AI 生态。适用场景包括个人媒体收藏管理、AI 助手辅助的素材整理，以及需要将本地文件系统能力接入 LLM 工作流的开发者。",
+  "tags": [
+    "mcp",
+    "ai-assistant",
+    "open-source",
+    "developer-tools",
+    "tool-use"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-11-29T04:32:20.071532+00:00",
+  "analyzed_at": "2026-11-29T04:32:32.602332+00:00",
+  "organized_at": "2026-11-29T04:33:28.144913+00:00",
+  "status": "published"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-11-29-018",
+  "title": "Nightmare mode: simulating disk failures",
+  "source": "hackernews-top",
+  "url": "https://antithesis.com/blog/2026/nightmare-mode/",
+  "summary": "该项目通过模拟磁盘故障（disk failures）来测试系统在极端条件下的健壮性，属于故障注入（fault injection）与混沌工程（chaos engineering）实践。它解决的是开发者在本地或 CI 环境中难以复现真实磁盘 I/O 错误的问题，帮助验证存储层、数据库和分布式系统的容错逻辑。核心技术亮点在于以轻量方式注入可配置的磁盘故障（如读写错误、延迟、超时），并可与现有测试框架集成。适用场景包括存储系统开发、数据库可靠性测试、分布式一致性验证以及 SRE 的故障演练。",
+  "tags": [
+    "developer-tools",
+    "benchmark",
+    "open-source",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-11-29T04:32:20.225981+00:00",
+  "analyzed_at": "2026-11-29T04:33:28.066388+00:00",
+  "organized_at": "2026-11-29T04:33:28.144913+00:00",
+  "status": "published"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-11-29-004",
+  "title": "Root0ne/gguf-radar",
+  "source": "github-trending",
+  "url": "https://github.com/Root0ne/gguf-radar",
+  "summary": "gguf-radar 是一个静态检测 GGUF 模型文件安全性的 Python 工具，可在不加载、不运行模型的前提下扫描隐藏恶意代码与被投毒的 chat template，并生成净化后的 GGUF 副本。其核心亮点是静态分析而非沙箱执行，规避了加载不可信模型带来的反序列化与代码执行风险，同时针对 chat template 注入这一 LLM 特有攻击面做专项检查。适用于从 HuggingFace 等渠道下载第三方量化模型后的上线前安全审查、模型供应链审计，以及企业私有模型仓库的准入检测。",
+  "tags": [
+    "large-language-model",
+    "open-source",
+    "developer-tools",
+    "benchmark"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-11-29T04:32:20.071532+00:00",
+  "analyzed_at": "2026-11-29T04:32:39.518214+00:00",
+  "organized_at": "2026-11-29T04:33:28.144913+00:00",
+  "status": "published"
+}

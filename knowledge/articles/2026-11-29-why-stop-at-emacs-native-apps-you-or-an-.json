@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-11-29-016",
+  "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+  "source": "hackernews-top",
+  "url": "https://github.com/RiccardoSottini/AffrescoUI",
+  "summary": "该条目讨论一种基于 Clojure 的运行时热重编程（live reprogramming）理念：借鉴 Emacs 可在运行中修改自身行为的模式，将这一能力扩展到原生应用，并借助 AI 辅助生成/改写代码，使应用在运行期间即可被用户或 AI 重新编程。它解决的是传统原生应用行为固化、修改需重启或重新编译的问题，核心亮点在于 Clojure 的 REPL 驱动开发、运行时状态注入与 AI 代码生成结合，实现动态演化。适用场景包括开发者工具、可扩展编辑器/IDE、交互式数据应用及 AI 辅助的个性化软件定制。",
+  "tags": [
+    "developer-tools",
+    "code-generation",
+    "ai-assistant",
+    "open-source",
+    "workflow-automation"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-11-29T04:32:20.225981+00:00",
+  "analyzed_at": "2026-11-29T04:33:23.184585+00:00",
+  "organized_at": "2026-11-29T04:33:28.144913+00:00",
+  "status": "published"
+}

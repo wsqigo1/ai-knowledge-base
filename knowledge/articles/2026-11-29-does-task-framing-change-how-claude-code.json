@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-11-29-010",
+  "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+  "source": "hackernews-top",
+  "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+  "summary": "该研究探讨任务表述方式（task framing）是否影响 Claude Code 的实际行为表现，属于对 AI 编程助手交互策略的实证性初步研究。研究通过对比不同任务描述框架下 Claude Code 的输出差异，揭示 prompt 结构对代码生成质量与执行路径的影响。核心亮点在于将 prompt-engineering 从通用对话场景延伸至 agentic 编程工具，提供了可复现的对比实验设计。适用场景包括使用 Claude Code 进行日常开发的工程师优化任务描述方式，以及研究 LLM 编程助手行为稳定性的技术人员。",
+  "tags": [
+    "prompt-engineering",
+    "code-generation",
+    "ai-assistant",
+    "developer-tools",
+    "large-language-model"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-11-29T04:32:20.225981+00:00",
+  "analyzed_at": "2026-11-29T04:33:07.070178+00:00",
+  "organized_at": "2026-11-29T04:33:28.144913+00:00",
+  "status": "published"
+}

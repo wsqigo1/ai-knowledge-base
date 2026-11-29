@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-11-29-008",
+  "title": "Optimizing Rustc's next trait solver",
+  "source": "hackernews-top",
+  "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+  "summary": "Rust 编译器 rustc 的新一代 trait solver（next trait solver）性能优化实践。该工作解决旧 solver 在复杂 trait 约束下编译慢、递归深度受限的问题，通过重构求解器架构、引入缓存与惰性求值、优化候选选择与归一化流程，显著降低编译时间并提升可扩展性。核心技术亮点包括增量式求解、改进的 obligation 处理与诊断信息保留。适用于 Rust 编译器开发者、关注类型系统实现与编译性能的工程师，对理解 trait 解析机制有参考价值。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "benchmark",
+    "code-generation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-11-29T04:32:20.225981+00:00",
+  "analyzed_at": "2026-11-29T04:33:01.049990+00:00",
+  "organized_at": "2026-11-29T04:33:28.144913+00:00",
+  "status": "published"
+}

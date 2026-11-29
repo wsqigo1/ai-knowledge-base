@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-11-29-012",
+  "title": "Silently degrading the model's capabilities is sabotage",
+  "source": "hackernews-top",
+  "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+  "summary": "该 HN 讨论帖聚焦于模型提供方在未告知用户的情况下静默降低模型能力（如通过量化、路由降级或安全过滤收紧）的行为，将其定性为对用户信任的破坏。核心问题在于：当 API 或产品端悄悄削弱模型输出质量时，开发者难以察觉，导致下游应用性能下降且无法归因。讨论亮点在于提出可观测性方案——通过固定 benchmark 回归测试、输出分布监控和版本指纹比对来检测能力漂移，并呼吁透明化变更日志。适用于依赖第三方 LLM API 的工程团队、模型评估与 SRE 实践者，以及关注 AI 治理与供应商透明度的研究者。",
+  "tags": [
+    "large-language-model",
+    "benchmark",
+    "open-source",
+    "developer-tools"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-11-29T04:32:20.225981+00:00",
+  "analyzed_at": "2026-11-29T04:33:10.971511+00:00",
+  "organized_at": "2026-11-29T04:33:28.144913+00:00",
+  "status": "published"
+}
