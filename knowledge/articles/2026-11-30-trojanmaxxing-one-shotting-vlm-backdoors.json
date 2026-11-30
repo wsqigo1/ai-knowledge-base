@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-11-30-016",
+  "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+  "source": "hackernews-top",
+  "url": "https://arxiv.org/abs/2611.27425",
+  "summary": "TrojanMaxxing 提出一种针对视觉语言模型（VLM）的一次性后门注入方法，通过权重空间编程（weight-space programming）直接修改模型参数，无需传统的数据投毒或微调流程即可植入后门。其核心亮点在于将后门攻击从数据层面转移到权重层面，实现高效、低成本的单次攻击，并可能绕过常规数据审查机制。该研究对理解 VLM 安全边界、评估模型供应链风险具有实际意义，适用于 AI 安全研究、模型可信度评估及红队测试场景。",
+  "tags": [
+    "multimodal",
+    "large-language-model",
+    "benchmark",
+    "open-source"
+  ],
+  "score": 7.5,
+  "collected_at": "2026-11-30T05:01:24.720078+00:00",
+  "analyzed_at": "2026-11-30T05:02:26.884582+00:00",
+  "organized_at": "2026-11-30T05:02:50.324695+00:00",
+  "status": "published"
+}

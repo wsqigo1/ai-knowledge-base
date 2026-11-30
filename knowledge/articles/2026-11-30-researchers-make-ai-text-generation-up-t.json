@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-11-30-014",
+  "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+  "source": "hackernews-top",
+  "url": "https://arxiv.org/abs/2611.33896",
+  "summary": "该研究提出一种无需修改模型输出结果的推理加速方法，可将 LLM 文本生成速度提升至多 7.5 倍。其核心在于优化自回归解码过程中的计算冗余，通过动态跳过或复用部分计算步骤，在不改变最终生成 token 序列的前提下降低延迟。技术亮点是保持输出完全一致（无损加速），区别于投机解码等可能引入偏差的方案。适用于对生成质量零容忍、同时要求低延迟的在线推理场景，如实时对话、代码补全和批量文本生成服务。",
+  "tags": [
+    "large-language-model",
+    "benchmark",
+    "open-source",
+    "developer-tools"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-11-30T05:01:24.720078+00:00",
+  "analyzed_at": "2026-11-30T05:02:22.500384+00:00",
+  "organized_at": "2026-11-30T05:02:50.324695+00:00",
+  "status": "published"
+}

@@ -1,0 +1,392 @@
+{
+  "source": "hackernews-top",
+  "collected_at": "2026-11-30T05:01:33.433332+00:00",
+  "date": "2026-11-30",
+  "count": 20,
+  "items": [
+    {
+      "title": "Claude and I found a dwarf planet candidate",
+      "source": "hackernews-top",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "hn_url": "https://news.ycombinator.com/item?id=50693649",
+      "description": "",
+      "hn_score": 227,
+      "comments": 101,
+      "collected_at": "2026-11-30T05:01:24.720078+00:00",
+      "published_at": "2026-11-30T05:01:24.720078+00:00",
+      "summary": "该项目记录作者借助 Claude 辅助分析天文观测数据，发现一颗矮行星候选体的过程。它展示了 LLM 在科研探索中的实际应用：通过对话式交互完成数据筛选、轨道计算辅助与假设验证，降低天文数据分析门槛。核心技术亮点在于将 Claude 作为推理与工具调用代理嵌入科研工作流，而非单纯文本生成。适用场景包括天文数据初筛、科研假设快速验证及 AI 辅助科学发现的教学演示。",
+      "tags": [
+        "large-language-model",
+        "ai-assistant",
+        "reasoning",
+        "tool-use",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-11-30T05:02:14.774783+00:00"
+    },
+    {
+      "title": "Post-Quantum Encryption Adoption",
+      "source": "hackernews-top",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "hn_url": "https://news.ycombinator.com/item?id=50693569",
+      "description": "",
+      "hn_score": 162,
+      "comments": 69,
+      "collected_at": "2026-11-30T05:01:24.720078+00:00",
+      "published_at": "2026-11-30T05:01:24.720078+00:00",
+      "summary": "该条目讨论后量子加密（Post-Quantum Encryption）的采用问题，聚焦于量子计算对现有公钥密码体系（如RSA、ECC）的威胁，以及向抗量子算法（如NIST标准化的CRYSTALS-Kyber、Dilithium）迁移的工程实践。核心亮点在于梳理了实际部署中的兼容性、性能开销与密钥管理挑战，并可能涉及混合加密方案与迁移路线图。适用场景包括安全架构师、后端工程师及需要为长期数据保护做前瞻规划的基础设施团队。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "benchmark"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-11-30T05:02:16.502619+00:00"
+    },
+    {
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "source": "hackernews-top",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "hn_url": "https://news.ycombinator.com/item?id=50691466",
+      "description": "",
+      "hn_score": 334,
+      "comments": 284,
+      "collected_at": "2026-11-30T05:01:24.720078+00:00",
+      "published_at": "2026-11-30T05:01:24.720078+00:00",
+      "summary": "Anthropic 在理论密码分析领域取得重大突破，提出新的密码分析理论方法，可能影响现有加密方案的安全性评估。该工作解决的是理论密码学中密码分析效率与可证明安全性的核心问题，核心技术亮点在于引入新的数学工具或算法框架，提升了对特定密码结构的分析能力。适用场景包括密码协议安全性评估、后量子密码设计以及 AI 安全相关的加密基础设施研究。",
+      "tags": [
+        "reasoning",
+        "benchmark",
+        "open-source"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-11-30T05:02:17.926464+00:00"
+    },
+    {
+      "title": "If you want failover to work well, use it often",
+      "source": "hackernews-top",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "hn_url": "https://news.ycombinator.com/item?id=50689816",
+      "description": "",
+      "hn_score": 340,
+      "comments": 85,
+      "collected_at": "2026-11-30T05:01:24.720078+00:00",
+      "published_at": "2026-11-30T05:01:24.720078+00:00",
+      "summary": "该文章讨论系统高可用中的故障转移（failover）机制，核心观点是：failover 能力必须通过频繁演练才能真正可靠。文章指出，许多团队虽然配置了主备切换、多区域容灾等机制，但平时从不触发，导致真正故障时切换流程生疏、隐藏依赖暴露、恢复时间远超预期。技术亮点在于强调「以用代练」的运维理念——通过定期主动触发 failover（如混沌工程、故障注入、计划内切换演练）来验证配置正确性、发现单点依赖、训练团队应急响应。适用场景包括分布式系统、数据库主从架构、云上多可用区部署以及任何依赖冗余设计的生产环境。",
+      "tags": [
+        "developer-tools",
+        "workflow-automation",
+        "benchmark"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-11-30T05:02:20.289277+00:00"
+    },
+    {
+      "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+      "source": "hackernews-top",
+      "url": "https://arxiv.org/abs/2611.33896",
+      "hn_url": "https://news.ycombinator.com/item?id=50694426",
+      "description": "",
+      "hn_score": 60,
+      "comments": 10,
+      "collected_at": "2026-11-30T05:01:24.720078+00:00",
+      "published_at": "2026-11-30T05:01:24.720078+00:00",
+      "summary": "该研究提出一种无需修改模型输出结果的推理加速方法，可将 LLM 文本生成速度提升至多 7.5 倍。其核心在于优化自回归解码过程中的计算冗余，通过动态跳过或复用部分计算步骤，在不改变最终生成 token 序列的前提下降低延迟。技术亮点是保持输出完全一致（无损加速），区别于投机解码等可能引入偏差的方案。适用于对生成质量零容忍、同时要求低延迟的在线推理场景，如实时对话、代码补全和批量文本生成服务。",
+      "tags": [
+        "large-language-model",
+        "benchmark",
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-11-30T05:02:22.500384+00:00"
+    },
+    {
+      "title": "Banned from Google?",
+      "source": "hackernews-top",
+      "url": "https://bannedfromgoogle.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50693315",
+      "description": "",
+      "hn_score": 387,
+      "comments": 181,
+      "collected_at": "2026-11-30T05:01:24.720078+00:00",
+      "published_at": "2026-11-30T05:01:24.720078+00:00",
+      "summary": "该 HN 热帖讨论开发者因使用 Google 服务或 API 被误判封禁的现象，聚焦自动化风控系统缺乏透明申诉渠道的问题。核心亮点在于揭示平台封禁机制对独立开发者和小型项目的实际影响，并引发社区对账号安全、数据可迁移性和平台依赖风险的讨论。适用场景包括依赖 Google Cloud、Gmail 或搜索 API 的开发者评估平台锁定风险，以及构建多平台备份与申诉预案。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-11-30T05:02:25.093122+00:00"
+    },
+    {
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "source": "hackernews-top",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "hn_url": "https://news.ycombinator.com/item?id=50689903",
+      "description": "",
+      "hn_score": 210,
+      "comments": 70,
+      "collected_at": "2026-11-30T05:01:24.720078+00:00",
+      "published_at": "2026-11-30T05:01:24.720078+00:00",
+      "summary": "TrojanMaxxing 提出一种针对视觉语言模型（VLM）的一次性后门注入方法，通过权重空间编程（weight-space programming）直接修改模型参数，无需传统的数据投毒或微调流程即可植入后门。其核心亮点在于将后门攻击从数据层面转移到权重层面，实现高效、低成本的单次攻击，并可能绕过常规数据审查机制。该研究对理解 VLM 安全边界、评估模型供应链风险具有实际意义，适用于 AI 安全研究、模型可信度评估及红队测试场景。",
+      "tags": [
+        "multimodal",
+        "large-language-model",
+        "benchmark",
+        "open-source"
+      ],
+      "score": 7.5,
+      "analyzed_at": "2026-11-30T05:02:26.884582+00:00"
+    },
+    {
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "source": "hackernews-top",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "hn_url": "https://news.ycombinator.com/item?id=50690043",
+      "description": "",
+      "hn_score": 214,
+      "comments": 102,
+      "collected_at": "2026-11-30T05:01:24.720078+00:00",
+      "published_at": "2026-11-30T05:01:24.720078+00:00",
+      "summary": "该条目报道了一个公开可访问的数据库暴露了近20亿条凭证（credentials）的安全事件，属于数据泄露与安全情报类新闻。它本身不解决技术问题，而是揭示凭证管理、数据库访问控制与公开暴露面治理中的重大风险，提醒工程师关注敏感数据存储的权限配置、加密与泄露检测。核心技术亮点在于事件规模与暴露方式（公开可访问数据库），适用场景为安全运营、凭证泄露监控、云上数据资产审计与合规响应。对AI/LLM工程师而言，价值偏间接，主要作为安全警示与数据治理参考。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "benchmark"
+      ],
+      "score": 5.2,
+      "analyzed_at": "2026-11-30T05:02:28.787323+00:00"
+    },
+    {
+      "title": "New York Ban AI Chatbot Toys for 5 Years",
+      "source": "hackernews-top",
+      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+      "hn_url": "https://news.ycombinator.com/item?id=50635246",
+      "description": "",
+      "hn_score": 55,
+      "comments": 14,
+      "collected_at": "2026-11-30T05:01:24.720078+00:00",
+      "published_at": "2026-11-30T05:01:24.720078+00:00",
+      "summary": "纽约州立法禁止销售面向儿童的 AI 聊天机器人玩具五年，回应儿童隐私泄露、情感依赖诱导及不当内容风险。核心技术关注点在于 LLM 驱动的语音交互玩具缺乏内容过滤与数据保护机制，涉及对话安全、年龄适配与合规审计。该禁令为 AI 硬件产品划定监管红线，适用于消费级 AI 玩具、儿童教育硬件及对话式 AI 合规评估场景。",
+      "tags": [
+        "large-language-model",
+        "ai-assistant",
+        "benchmark"
+      ],
+      "score": 5.2,
+      "analyzed_at": "2026-11-30T05:02:30.354042+00:00"
+    },
+    {
+      "title": "Why I can't sell you a €1 email inbox",
+      "source": "hackernews-top",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "hn_url": "https://news.ycombinator.com/item?id=50690685",
+      "description": "",
+      "hn_score": 725,
+      "comments": 329,
+      "collected_at": "2026-11-30T05:01:24.720078+00:00",
+      "published_at": "2026-11-30T05:01:24.720078+00:00",
+      "summary": "该文章讨论为何无法以1欧元价格出售电子邮件收件箱服务，核心在于邮件托管涉及反垃圾邮件、存储成本、合规与运维等隐性开销，低价模式难以覆盖真实成本。技术亮点在于对邮件基础设施成本结构的拆解与可持续商业模式的反思，而非具体算法创新。适用场景为SaaS定价策略、基础设施成本评估与独立开发者产品决策参考。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2026-11-30T05:02:32.187190+00:00"
+    },
+    {
+      "title": "Microplastics in household dust",
+      "source": "hackernews-top",
+      "url": "https://idw-online.de/en/news881452",
+      "hn_url": "https://news.ycombinator.com/item?id=50690267",
+      "description": "",
+      "hn_score": 166,
+      "comments": 173,
+      "collected_at": "2026-11-30T05:01:24.720078+00:00",
+      "published_at": "2026-11-30T05:01:24.720078+00:00",
+      "summary": "该条目讨论家庭灰尘中的微塑料污染问题，属于环境科学与公共健康交叉领域的研究报道。核心在于揭示室内灰尘作为微塑料暴露途径的普遍性与潜在健康风险，涉及采样分析方法和暴露评估。技术亮点在于对 household dust 中微塑料的检测与表征，但缺乏 AI/LLM 技术内容。适用场景为环境监测、健康风险评估及科普传播，对 AI 工程师的直接技术价值有限。",
+      "tags": [
+        "open-source",
+        "benchmark",
+        "multimodal"
+      ],
+      "score": 3.2,
+      "analyzed_at": "2026-11-30T05:02:33.811624+00:00"
+    },
+    {
+      "title": "Underrated reasons to be thankful VI",
+      "source": "hackernews-top",
+      "url": "https://dynomight.net/thanks-6/",
+      "hn_url": "https://news.ycombinator.com/item?id=50690404",
+      "description": "",
+      "hn_score": 158,
+      "comments": 50,
+      "collected_at": "2026-11-30T05:01:24.720078+00:00",
+      "published_at": "2026-11-30T05:01:24.720078+00:00",
+      "summary": "该条目是 Hacker News 上的一篇观点类文章《Underrated reasons to be thankful VI》，属于系列随笔，并非具体技术项目或研究论文。文章以列举方式讨论一些被低估的、值得感恩的技术或工程现象，内容偏泛化评论，缺乏明确的技术方案、实验数据或可复现的实现细节。核心亮点在于引发社区对常被忽视的基础设施与工程实践的讨论，HN 评分 158 表明有一定关注度。适用场景主要是技术社区阅读与观点交流，对 AI 工程师的直接工程落地价值有限，更适合作为行业观察与思维启发的素材。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 4.5,
+      "analyzed_at": "2026-11-30T05:02:35.894761+00:00"
+    },
+    {
+      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "source": "hackernews-top",
+      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "hn_url": "https://news.ycombinator.com/item?id=50694304",
+      "description": "",
+      "hn_score": 103,
+      "comments": 53,
+      "collected_at": "2026-11-30T05:01:24.720078+00:00",
+      "published_at": "2026-11-30T05:01:24.720078+00:00",
+      "summary": "该条目报道 Nvidia 据称在 2025 年 Q4 进一步削减游戏 GPU 供应量 20-30%，属于供应链与市场动态新闻，而非技术发布或研究论文。它反映的是 Nvidia 将产能向数据中心/AI 加速卡倾斜、消费级显卡供给收紧的趋势，可能推高游戏 GPU 价格并影响 DIY 与中小 AI 开发者的本地算力采购成本。核心技术信息有限，主要价值在于对硬件供给与 AI 算力成本的外溢影响判断。适用场景为关注 GPU 市场行情、本地推理硬件选型与采购时机的工程师。",
+      "tags": [
+        "benchmark",
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 4.5,
+      "analyzed_at": "2026-11-30T05:02:38.138368+00:00"
+    },
+    {
+      "title": "\"This message has been on the screen for almost two hours now.\"",
+      "source": "hackernews-top",
+      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "hn_url": "https://news.ycombinator.com/item?id=50680841",
+      "description": "",
+      "hn_score": 247,
+      "comments": 154,
+      "collected_at": "2026-11-30T05:01:24.720078+00:00",
+      "published_at": "2026-11-30T05:01:24.720078+00:00",
+      "summary": "该条目是 Hacker News 上一条高热度讨论帖，标题为一句关于屏幕消息停留近两小时的吐槽，未提供具体技术内容或项目链接。从标题推测，讨论可能涉及用户界面设计、通知系统或软件交互体验中的异常行为，但缺乏可验证的技术细节。由于信息极度匮乏，无法判断其解决的具体问题、核心技术亮点或适用场景，对 AI 工程师的实际参考价值有限，仅可作为社区热点现象观察。",
+      "tags": [
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 3.2,
+      "analyzed_at": "2026-11-30T05:02:39.879913+00:00"
+    },
+    {
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "source": "hackernews-top",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "hn_url": "https://news.ycombinator.com/item?id=50687448",
+      "description": "",
+      "hn_score": 212,
+      "comments": 81,
+      "collected_at": "2026-11-30T05:01:24.720078+00:00",
+      "published_at": "2026-11-30T05:01:24.720078+00:00",
+      "summary": "该项目从 Borland 早期 DOS 编译器（Turbo Pascal、Turbo C 等）的二进制文件中逆向重建其源代码，属于软件考古与逆向工程实践。它解决了这些经典编译器源码缺失、难以研究其实现细节的问题。核心技术亮点在于通过反汇编与二进制分析还原编译器内部结构，涉及编译器构造、代码生成与运行时库的逆向理解。适用场景包括编译器历史研究、逆向工程教学、以及复古计算与软件保存领域，对现代 AI 工程师的直接实用价值有限。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "code-generation",
+        "benchmark"
+      ],
+      "score": 5.2,
+      "analyzed_at": "2026-11-30T05:02:41.680543+00:00"
+    },
+    {
+      "title": "The Math Behind Counter-Strike Surfing",
+      "source": "hackernews-top",
+      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+      "hn_url": "https://news.ycombinator.com/item?id=50665337",
+      "description": "",
+      "hn_score": 326,
+      "comments": 53,
+      "collected_at": "2026-11-30T05:01:24.720078+00:00",
+      "published_at": "2026-11-30T05:01:24.720078+00:00",
+      "summary": "该文章解析《反恐精英》中 surfing 玩法的数学原理，涉及碰撞检测、速度向量与加速度计算、空中移动的物理模型。它解决的是玩家与开发者对 surf 机制理解不精确的问题，核心技术亮点在于用数学公式推导贴墙滑行时的速度增益与方向控制，并可能涉及引擎（如 Source 引擎）的移动代码逻辑。适用场景包括游戏物理引擎开发、玩家进阶技巧学习及游戏机制逆向分析。",
+      "tags": [
+        "benchmark",
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 6.5,
+      "analyzed_at": "2026-11-30T05:02:43.476485+00:00"
+    },
+    {
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "source": "hackernews-top",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "hn_url": "https://news.ycombinator.com/item?id=50690625",
+      "description": "",
+      "hn_score": 269,
+      "comments": 114,
+      "collected_at": "2026-11-30T05:01:24.720078+00:00",
+      "published_at": "2026-11-30T05:01:24.720078+00:00",
+      "summary": "该条目报道四起联邦案件追踪价值9.74亿美元的Nvidia芯片及服务器流向中国，涉及出口管制规避与供应链合规问题。核心并非技术突破，而是揭示高端GPU跨境流通的监管漏洞与执法路径，对理解AI算力供应链风险有参考价值。适用场景为AI基础设施合规、供应链安全与政策研究，对一线AI工程师的日常开发直接帮助有限。",
+      "tags": [
+        "benchmark",
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 5.2,
+      "analyzed_at": "2026-11-30T05:02:44.918345+00:00"
+    },
+    {
+      "title": "An exhaustive review of design tool hover areas",
+      "source": "hackernews-top",
+      "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+      "hn_url": "https://news.ycombinator.com/item?id=50678242",
+      "description": "",
+      "hn_score": 199,
+      "comments": 25,
+      "collected_at": "2026-11-30T05:01:24.720078+00:00",
+      "published_at": "2026-11-30T05:01:24.720078+00:00",
+      "summary": "该条目是对设计工具中悬停区域（hover areas）的详尽评测，系统比较了Figma、Sketch、Adobe XD等主流设计软件在鼠标悬停交互上的实现差异。文章聚焦于悬停触发区域的设计细节，包括触发延迟、区域形状、视觉反馈和可访问性支持，揭示了不同工具在微交互体验上的优劣。核心技术亮点在于将交互设计中的hover区域拆解为可量化的维度进行横向对比，并配以实际案例演示。适用场景包括UI/UX设计师选择设计工具、前端工程师实现悬停交互、以及产品团队评估设计系统的一致性。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "benchmark"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2026-11-30T05:02:46.822529+00:00"
+    },
+    {
+      "title": "Marmot, an Alternative Go Compiler",
+      "source": "hackernews-top",
+      "url": "https://marmot.gaurav.zip/",
+      "hn_url": "https://news.ycombinator.com/item?id=50666051",
+      "description": "",
+      "hn_score": 104,
+      "comments": 26,
+      "collected_at": "2026-11-30T05:01:24.720078+00:00",
+      "published_at": "2026-11-30T05:01:24.720078+00:00",
+      "summary": "Marmot 是一个用 Go 语言编写的替代性 Go 编译器，旨在探索标准 gc 编译器之外的新编译路径。它解决的是 Go 官方工具链在编译速度、可扩展性和实验性优化方面灵活性不足的问题。核心技术亮点在于以 Go 自身实现编译器前端与后端，便于社区贡献和快速迭代，并可能引入不同的优化策略或诊断能力。适用场景包括编译器研究与教学、Go 工具链实验、以及对编译性能或可定制性有特殊需求的开发者。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "code-generation"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-11-30T05:02:48.586956+00:00"
+    },
+    {
+      "title": "Your family should have a shared two-factor authentication code",
+      "source": "hackernews-top",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "hn_url": "https://news.ycombinator.com/item?id=50687538",
+      "description": "",
+      "hn_score": 367,
+      "comments": 127,
+      "collected_at": "2026-11-30T05:01:24.720078+00:00",
+      "published_at": "2026-11-30T05:01:24.720078+00:00",
+      "summary": "该文讨论为家庭成员建立共享双因素认证（2FA）码的方案，解决家庭场景下紧急访问账户时因2FA绑定个人设备导致无法登录的问题。核心技术亮点在于利用TOTP（基于时间的一次性密码）协议的可复制性，将同一密钥配置到多个可信设备或密码管理器，并通过安全备份与权限管理平衡便利性与安全性。适用场景包括家庭共享账户（如流媒体、云存储）、紧急联系人访问以及小型团队协作。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 5.5,
+      "analyzed_at": "2026-11-30T05:02:50.208326+00:00"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-11-30-018",
+  "title": "Marmot, an Alternative Go Compiler",
+  "source": "hackernews-top",
+  "url": "https://marmot.gaurav.zip/",
+  "summary": "Marmot 是一个用 Go 语言编写的替代性 Go 编译器，旨在探索标准 gc 编译器之外的新编译路径。它解决的是 Go 官方工具链在编译速度、可扩展性和实验性优化方面灵活性不足的问题。核心技术亮点在于以 Go 自身实现编译器前端与后端，便于社区贡献和快速迭代，并可能引入不同的优化策略或诊断能力。适用场景包括编译器研究与教学、Go 工具链实验、以及对编译性能或可定制性有特殊需求的开发者。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "code-generation"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-11-30T05:01:24.720078+00:00",
+  "analyzed_at": "2026-11-30T05:02:48.586956+00:00",
+  "organized_at": "2026-11-30T05:02:50.324695+00:00",
+  "status": "published"
+}

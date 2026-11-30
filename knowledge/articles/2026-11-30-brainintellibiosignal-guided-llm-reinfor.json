@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-11-30-008",
+  "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+  "source": "github-trending",
+  "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+  "summary": "该项目将类器官神经记录（organoid neural recordings）作为离线生物信号输入，用于引导 LLM agent 的策略学习，并在 Godot 生存游戏中构建配对评估环境。它解决的是 LLM agent 如何利用非文本、非视觉的生理/神经信号进行决策的问题，核心亮点在于将 electrophysiology 数据与 reinforcement learning 策略结合，并设计可复现的配对评估流程。适用场景包括神经接口驱动的 agent 研究、生物信号条件化策略学习以及游戏环境中的多模态决策实验。",
+  "tags": [
+    "large-language-model",
+    "agent",
+    "multimodal",
+    "open-source",
+    "benchmark"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-11-30T05:01:24.241487+00:00",
+  "analyzed_at": "2026-11-30T05:02:10.882308+00:00",
+  "organized_at": "2026-11-30T05:02:50.324695+00:00",
+  "status": "published"
+}

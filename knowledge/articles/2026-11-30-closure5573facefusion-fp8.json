@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-11-30-004",
+  "title": "closure5573/facefusion-fp8",
+  "source": "github-trending",
+  "url": "https://github.com/closure5573/facefusion-fp8",
+  "summary": "FaceFusion 的 Windows 独立部署封装项目，将人脸替换/换脸推理引擎打包为 Windows 10/11 x64 本地运行器与便携 WebUI 工作区。它解决的是原版 FaceFusion 在 Windows 上依赖配置繁琐、CUDA 环境搭建困难的问题，通过预置 CUDA 12.8、FP8 量化与 GGUF 模型加载，降低本地部署门槛并提升推理效率。核心亮点在于 FP8 低精度推理加速、GGUF 格式模型兼容以及与 ComfyUI 生态的衔接。适用场景为本地人脸替换创作、视频后期处理、AI 图像/视频生成工作流集成，以及需要离线隐私保护的换脸实验。",
+  "tags": [
+    "open-source",
+    "multimodal",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-11-30T05:01:24.241487+00:00",
+  "analyzed_at": "2026-11-30T05:01:54.432176+00:00",
+  "organized_at": "2026-11-30T05:02:50.324695+00:00",
+  "status": "published"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-11-30-013",
+  "title": "If you want failover to work well, use it often",
+  "source": "hackernews-top",
+  "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+  "summary": "该文章讨论系统高可用中的故障转移（failover）机制，核心观点是：failover 能力必须通过频繁演练才能真正可靠。文章指出，许多团队虽然配置了主备切换、多区域容灾等机制，但平时从不触发，导致真正故障时切换流程生疏、隐藏依赖暴露、恢复时间远超预期。技术亮点在于强调「以用代练」的运维理念——通过定期主动触发 failover（如混沌工程、故障注入、计划内切换演练）来验证配置正确性、发现单点依赖、训练团队应急响应。适用场景包括分布式系统、数据库主从架构、云上多可用区部署以及任何依赖冗余设计的生产环境。",
+  "tags": [
+    "developer-tools",
+    "workflow-automation",
+    "benchmark"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-11-30T05:01:24.720078+00:00",
+  "analyzed_at": "2026-11-30T05:02:20.289277+00:00",
+  "organized_at": "2026-11-30T05:02:50.324695+00:00",
+  "status": "published"
+}
