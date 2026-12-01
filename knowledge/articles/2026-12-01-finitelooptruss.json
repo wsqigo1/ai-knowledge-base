@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-01-004",
+  "title": "finiteloop/truss",
+  "source": "github-trending",
+  "url": "https://github.com/finiteloop/truss",
+  "summary": "Truss 是一门专为 agent 编写软件而设计的编程语言，用 Rust 实现。它解决的核心问题是：现有通用语言（Python/JS 等）并非为 LLM agent 生成代码而优化，agent 写出的代码在可验证性、约束表达和安全性上缺乏语言级支持。Truss 试图在语言层面内建对 agent 生成代码的约束、类型安全与可检查性，让 agent 产出的程序更可靠、更易审计。技术亮点在于将编程语言设计与 agent 工作流结合，而非仅做 prompt 或框架层封装。适用场景包括 agent 自动生成可执行逻辑、需要强约束的自动化工作流，以及研究 agent-native 编程范式的实验项目。当前项目较新、星数有限，生态尚待验证。",
+  "tags": [
+    "agent",
+    "code-generation",
+    "developer-tools",
+    "open-source",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-01T12:57:07.023215+00:00",
+  "analyzed_at": "2026-12-01T12:57:33.448940+00:00",
+  "organized_at": "2026-12-01T12:58:19.954206+00:00",
+  "status": "published"
+}

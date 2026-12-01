@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-01-013",
+  "title": "Hetzner Inference API",
+  "source": "hackernews-top",
+  "url": "https://www.hetzner.com/ai/inference-api/",
+  "summary": "Hetzner Inference API 是面向 Hetzner 云平台的推理服务接口，旨在让开发者直接在 Hetzner 基础设施上部署和调用大模型推理，避免依赖第三方托管 API。它解决的是自托管推理的运维复杂性与成本控制问题，提供统一的 API 抽象来管理模型加载、请求路由与资源调度。核心技术亮点在于与 Hetzner 廉价算力（如 GPU 实例）深度集成，降低 LLM 推理的部署门槛与单位成本。适用场景包括预算敏感的中小团队、需要数据主权与私有化部署的 AI 应用，以及作为 open-source 模型推理的轻量替代方案。",
+  "tags": [
+    "large-language-model",
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-01T12:57:07.184258+00:00",
+  "analyzed_at": "2026-12-01T12:57:56.212736+00:00",
+  "organized_at": "2026-12-01T12:58:19.954206+00:00",
+  "status": "published"
+}

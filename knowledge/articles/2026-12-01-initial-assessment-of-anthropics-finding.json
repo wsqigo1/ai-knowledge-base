@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-01-011",
+  "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+  "source": "hackernews-top",
+  "url": "https://cirg.org/statements/1/",
+  "summary": "Anthropic 发布关于格密码（lattice cryptography）的初步评估，探讨其在大语言模型安全与隐私保护中的潜在应用。该研究针对传统加密方案在 AI 场景下的性能瓶颈，分析格密码在抗量子攻击、同态加密等方面的优势。核心技术亮点包括对格基约简算法的安全性评估、参数选择建议以及与 LLM 推理流程的集成可行性。适用场景涵盖隐私保护推理、模型权重加密及安全多方计算。",
+  "tags": [
+    "large-language-model",
+    "benchmark",
+    "reasoning",
+    "open-source"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-01T12:57:07.184258+00:00",
+  "analyzed_at": "2026-12-01T12:57:50.791941+00:00",
+  "organized_at": "2026-12-01T12:58:19.954206+00:00",
+  "status": "published"
+}

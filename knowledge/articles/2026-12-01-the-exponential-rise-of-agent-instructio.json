@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-01-016",
+  "title": "The Exponential Rise of Agent Instruction Files",
+  "source": "hackernews-top",
+  "url": "https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html",
+  "summary": "Agent Instruction Files（如 CLAUDE.md、AGENTS.md、.cursorrules）正呈指数级增长，成为 AI 编码代理的标准化配置载体。这类文件为 LLM agent 提供项目级上下文、编码规范与工具约束，解决代理在陌生代码库中行为不可控、重复解释成本高的问题。核心技术亮点在于以纯文本约定替代复杂配置，支持多代理共享、版本化管理，并与 IDE/CLI 工具链深度集成。适用场景包括 AI 辅助编码、多 agent 协作开发、团队规范统一及开源项目代理友好化改造。",
+  "tags": [
+    "agent",
+    "prompt-engineering",
+    "developer-tools",
+    "code-generation",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-01T12:57:07.184258+00:00",
+  "analyzed_at": "2026-12-01T12:58:03.187909+00:00",
+  "organized_at": "2026-12-01T12:58:19.954206+00:00",
+  "status": "published"
+}

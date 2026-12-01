@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-01-022",
+  "title": "A Visual Guide to Agent Harnesses",
+  "source": "hackernews-top",
+  "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+  "summary": "该条目是一篇面向 AI 工程师的视觉化指南，系统拆解 Agent Harness（智能体运行框架）的组成与工作流。它解决的是开发者在构建 LLM Agent 时对编排层、工具调用、状态管理和错误恢复等机制理解碎片化的问题。核心技术亮点在于用图解方式呈现 harness 如何衔接模型推理与外部工具、如何管理多轮交互与上下文，以及如何组织 multi-agent 协作与 tool-use 流程。适用场景包括 Agent 系统架构设计、框架选型对比、以及教学与团队知识同步。",
+  "tags": [
+    "agent",
+    "large-language-model",
+    "tool-use",
+    "multi-agent",
+    "developer-tools"
+  ],
+  "score": 7.5,
+  "collected_at": "2026-12-01T12:57:07.184258+00:00",
+  "analyzed_at": "2026-12-01T12:58:17.782743+00:00",
+  "organized_at": "2026-12-01T12:58:19.954206+00:00",
+  "status": "published"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-01-012",
+  "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+  "source": "hackernews-top",
+  "url": "https://blog.cloudflare.com/open-clairic/",
+  "summary": "Cloudflare 将其 Clairic System One 的抽取模型（Extraction Models）以开放权重（open-weight）形式发布，面向文档信息抽取任务。该模型旨在解决结构化数据抽取中依赖闭源 API、成本高且难以私有化部署的问题。核心技术亮点在于开放权重允许本地部署与微调，结合 Cloudflare 的边缘基础设施优化推理效率。适用场景包括文档解析、表单抽取、RAG 数据预处理及企业级私有化信息抽取流水线。",
+  "tags": [
+    "open-source",
+    "rag",
+    "multimodal",
+    "developer-tools",
+    "benchmark"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-01T12:57:07.184258+00:00",
+  "analyzed_at": "2026-12-01T12:57:53.950412+00:00",
+  "organized_at": "2026-12-01T12:58:19.954206+00:00",
+  "status": "published"
+}

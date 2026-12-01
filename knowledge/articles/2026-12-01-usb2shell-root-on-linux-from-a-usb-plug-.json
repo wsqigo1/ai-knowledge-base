@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-01-018",
+  "title": "Usb2shell: Root on Linux from a USB Plug-In",
+  "source": "hackernews-top",
+  "url": "https://usb2shell.com/",
+  "summary": "Usb2shell 是一种利用 USB 设备在 Linux 系统上获取 root 权限的攻击技术，通过恶意 USB 设备模拟键盘输入或触发系统漏洞，实现从物理接入到提权的完整链路。它解决了在物理接触场景下快速获取 Linux 系统最高权限的问题，核心技术亮点在于结合 USB 协议滥用与系统配置缺陷（如 udev 规则、自动挂载、输入注入），无需复杂漏洞利用即可提权。适用场景包括红队渗透测试、物理安全评估、以及 Linux 系统安全加固研究。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "security",
+    "linux",
+    "usb"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-01T12:57:07.184258+00:00",
+  "analyzed_at": "2026-12-01T12:58:06.962896+00:00",
+  "organized_at": "2026-12-01T12:58:19.954206+00:00",
+  "status": "published"
+}

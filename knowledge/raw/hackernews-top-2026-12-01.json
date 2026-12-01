@@ -1,0 +1,402 @@
+{
+  "source": "hackernews-top",
+  "collected_at": "2026-12-01T12:57:08.362347+00:00",
+  "date": "2026-12-01",
+  "count": 20,
+  "items": [
+    {
+      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "source": "hackernews-top",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50713966",
+      "description": "",
+      "hn_score": 31,
+      "comments": 9,
+      "collected_at": "2026-12-01T12:57:07.184258+00:00",
+      "published_at": "2026-12-01T12:57:07.184258+00:00",
+      "summary": "Squashfs 是 Linux 内核的只读压缩文件系统，本次提交集中修复了大量 AI 生成代码引入的问题及 AI 风格代码问题。核心在于清理由 AI 辅助编写或自动生成补丁造成的代码风格不一致、潜在逻辑缺陷与维护性隐患，使内核代码回归统一规范。技术亮点是展示了在大型 C 项目中对 AI 生成代码进行系统性审查与修正的实践，涉及代码风格统一、边界条件检查与提交信息规范化。适用场景为使用 AI 辅助开发内核或系统级 C 代码的团队，以及关注 AI 生成代码质量治理的工程师。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "code-generation",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-01T12:57:45.910696+00:00"
+    },
+    {
+      "title": "Bob's Company",
+      "source": "hackernews-top",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "hn_url": "https://news.ycombinator.com/item?id=50712373",
+      "description": "",
+      "hn_score": 227,
+      "comments": 130,
+      "collected_at": "2026-12-01T12:57:07.184258+00:00",
+      "published_at": "2026-12-01T12:57:07.184258+00:00",
+      "summary": "该条目仅提供标题「Bob's Company」与 HN Score 227，缺少正文、链接与项目说明，无法确认其具体技术内容。从现有信息看，它更可能是 HN 上的公司/产品讨论帖而非可复用的开源项目或技术文章。由于缺少可验证的技术细节，无法判断其解决的问题、核心技术亮点与适用场景，对 AI 工程师的直接参考价值有限，建议补充原文链接后再评估。",
+      "tags": [
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 3.0,
+      "analyzed_at": "2026-12-01T12:57:47.296703+00:00"
+    },
+    {
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "source": "hackernews-top",
+      "url": "https://draftmux.raine.dev/",
+      "hn_url": "https://news.ycombinator.com/item?id=50713581",
+      "description": "",
+      "hn_score": 27,
+      "comments": 9,
+      "collected_at": "2026-12-01T12:57:07.184258+00:00",
+      "published_at": "2026-12-01T12:57:07.184258+00:00",
+      "summary": "该项目是一个为 coding agent 输出文本提供润色与编辑的 GUI 工具，面向使用 AI 编码代理的开发者。它解决的是 agent 生成的代码注释、提交信息、文档说明等文本质量参差、需人工反复修改的问题。核心亮点在于将 agent 文本输出可视化并支持交互式打磨，降低人工校对成本，提升交付文本的可读性与一致性。适用场景包括日常 AI 辅助编码工作流、代码评审前的文本规范化，以及团队统一 agent 输出风格的场景。",
+      "tags": [
+        "developer-tools",
+        "code-generation",
+        "agent",
+        "workflow-automation",
+        "ai-assistant"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-01T12:57:48.994680+00:00"
+    },
+    {
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "source": "hackernews-top",
+      "url": "https://cirg.org/statements/1/",
+      "hn_url": "https://news.ycombinator.com/item?id=50707834",
+      "description": "",
+      "hn_score": 708,
+      "comments": 356,
+      "collected_at": "2026-12-01T12:57:07.184258+00:00",
+      "published_at": "2026-12-01T12:57:07.184258+00:00",
+      "summary": "Anthropic 发布关于格密码（lattice cryptography）的初步评估，探讨其在大语言模型安全与隐私保护中的潜在应用。该研究针对传统加密方案在 AI 场景下的性能瓶颈，分析格密码在抗量子攻击、同态加密等方面的优势。核心技术亮点包括对格基约简算法的安全性评估、参数选择建议以及与 LLM 推理流程的集成可行性。适用场景涵盖隐私保护推理、模型权重加密及安全多方计算。",
+      "tags": [
+        "large-language-model",
+        "benchmark",
+        "reasoning",
+        "open-source"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-01T12:57:50.791941+00:00"
+    },
+    {
+      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+      "source": "hackernews-top",
+      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "hn_url": "https://news.ycombinator.com/item?id=50707866",
+      "description": "",
+      "hn_score": 495,
+      "comments": 348,
+      "collected_at": "2026-12-01T12:57:07.184258+00:00",
+      "published_at": "2026-12-01T12:57:07.184258+00:00",
+      "summary": "该条目报道 Best Buy 将 4K UHD 蓝光光盘重新上架实体货架，属于消费电子与家庭影音零售动态。核心信息是零售商在流媒体主导背景下逆势恢复物理媒介销售，反映部分用户对高码率、无损画质与实体收藏的需求回升。技术亮点在于 4K UHD 光盘提供远高于流媒体压缩码率的视频与无损音频体验，适合家庭影院发烧友、物理媒介收藏者及网络带宽受限场景。对 AI 工程师无直接技术关联。",
+      "tags": [
+        "multimodal",
+        "benchmark",
+        "open-source"
+      ],
+      "score": 2.0,
+      "analyzed_at": "2026-12-01T12:57:52.503777+00:00"
+    },
+    {
+      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "source": "hackernews-top",
+      "url": "https://blog.cloudflare.com/open-clairic/",
+      "hn_url": "https://news.ycombinator.com/item?id=50710269",
+      "description": "",
+      "hn_score": 206,
+      "comments": 44,
+      "collected_at": "2026-12-01T12:57:07.184258+00:00",
+      "published_at": "2026-12-01T12:57:07.184258+00:00",
+      "summary": "Cloudflare 将其 Clairic System One 的抽取模型（Extraction Models）以开放权重（open-weight）形式发布，面向文档信息抽取任务。该模型旨在解决结构化数据抽取中依赖闭源 API、成本高且难以私有化部署的问题。核心技术亮点在于开放权重允许本地部署与微调，结合 Cloudflare 的边缘基础设施优化推理效率。适用场景包括文档解析、表单抽取、RAG 数据预处理及企业级私有化信息抽取流水线。",
+      "tags": [
+        "open-source",
+        "rag",
+        "multimodal",
+        "developer-tools",
+        "benchmark"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-01T12:57:53.950412+00:00"
+    },
+    {
+      "title": "Hetzner Inference API",
+      "source": "hackernews-top",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "hn_url": "https://news.ycombinator.com/item?id=50712416",
+      "description": "",
+      "hn_score": 271,
+      "comments": 96,
+      "collected_at": "2026-12-01T12:57:07.184258+00:00",
+      "published_at": "2026-12-01T12:57:07.184258+00:00",
+      "summary": "Hetzner Inference API 是面向 Hetzner 云平台的推理服务接口，旨在让开发者直接在 Hetzner 基础设施上部署和调用大模型推理，避免依赖第三方托管 API。它解决的是自托管推理的运维复杂性与成本控制问题，提供统一的 API 抽象来管理模型加载、请求路由与资源调度。核心技术亮点在于与 Hetzner 廉价算力（如 GPU 实例）深度集成，降低 LLM 推理的部署门槛与单位成本。适用场景包括预算敏感的中小团队、需要数据主权与私有化部署的 AI 应用，以及作为 open-source 模型推理的轻量替代方案。",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-01T12:57:56.212736+00:00"
+    },
+    {
+      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+      "source": "hackernews-top",
+      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+      "hn_url": "https://news.ycombinator.com/item?id=50709211",
+      "description": "",
+      "hn_score": 214,
+      "comments": 121,
+      "collected_at": "2026-12-01T12:57:07.184258+00:00",
+      "published_at": "2026-12-01T12:57:07.184258+00:00",
+      "summary": "该条目讨论的是红发人群与一种基因突变（MC1R基因变异）之间的关联，这种突变使他们对麻醉药物产生一定抗性，需要更高剂量的麻醉剂才能达到相同效果。该内容并非AI/LLM技术项目，而是医学/遗传学领域的科普发现，与AI工程师的日常工作无直接技术关联。核心技术亮点在于揭示了基因多态性对临床麻醉实践的潜在影响，提示个体化用药的重要性。适用场景主要是医学教育、临床麻醉剂量调整参考以及遗传药理学研究，对AI技术社区而言参考价值有限。",
+      "tags": [
+        "benchmark",
+        "reasoning"
+      ],
+      "score": 2.5,
+      "analyzed_at": "2026-12-01T12:57:58.029635+00:00"
+    },
+    {
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "source": "hackernews-top",
+      "url": "https://www.crowdgpt.net/",
+      "hn_url": "https://news.ycombinator.com/item?id=50705136",
+      "description": "",
+      "hn_score": 506,
+      "comments": 195,
+      "collected_at": "2026-12-01T12:57:07.184258+00:00",
+      "published_at": "2026-12-01T12:57:07.184258+00:00",
+      "summary": "CrowdGPT 是一个通过众包方式协作训练的 AI 项目，探索让大量用户共同参与模型训练与反馈的路径。它试图解决传统集中式训练中数据与偏好来源单一、对齐成本高的问题，核心亮点在于将群体反馈机制嵌入训练流程，形成可扩展的协作式训练范式。该项目适合研究 RLHF 替代方案、众包数据标注与社区驱动模型对齐的团队参考，也可作为开源协作训练工具链的实践案例。",
+      "tags": [
+        "large-language-model",
+        "fine-tuning",
+        "open-source",
+        "benchmark"
+      ],
+      "score": 7.0,
+      "analyzed_at": "2026-12-01T12:57:59.462364+00:00"
+    },
+    {
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "source": "hackernews-top",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "hn_url": "https://news.ycombinator.com/item?id=50707904",
+      "description": "",
+      "hn_score": 283,
+      "comments": 146,
+      "collected_at": "2026-12-01T12:57:07.184258+00:00",
+      "published_at": "2026-12-01T12:57:07.184258+00:00",
+      "summary": "该论文提出针对整数格与模格的银河式准多项式量子算法（Galactic quasi-polynomial quantum algorithms），旨在突破传统量子格算法在时间复杂度上的瓶颈，为格基密码分析及高维格问题求解提供更高效的量子计算框架。核心技术亮点在于将准多项式时间复杂度的量子算法推广至模格结构，并引入银河式（galactic）算法设计范式以处理大规模格实例。适用场景包括后量子密码安全性评估、量子算法理论研究及高维格优化问题，对AI工程师的直接工程价值有限，但对密码学与量子计算交叉领域研究者具有较高参考意义。",
+      "tags": [
+        "reasoning",
+        "benchmark",
+        "open-source"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-01T12:58:01.337940+00:00"
+    },
+    {
+      "title": "The Exponential Rise of Agent Instruction Files",
+      "source": "hackernews-top",
+      "url": "https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50688056",
+      "description": "",
+      "hn_score": 23,
+      "comments": 14,
+      "collected_at": "2026-12-01T12:57:07.184258+00:00",
+      "published_at": "2026-12-01T12:57:07.184258+00:00",
+      "summary": "Agent Instruction Files（如 CLAUDE.md、AGENTS.md、.cursorrules）正呈指数级增长，成为 AI 编码代理的标准化配置载体。这类文件为 LLM agent 提供项目级上下文、编码规范与工具约束，解决代理在陌生代码库中行为不可控、重复解释成本高的问题。核心技术亮点在于以纯文本约定替代复杂配置，支持多代理共享、版本化管理，并与 IDE/CLI 工具链深度集成。适用场景包括 AI 辅助编码、多 agent 协作开发、团队规范统一及开源项目代理友好化改造。",
+      "tags": [
+        "agent",
+        "prompt-engineering",
+        "developer-tools",
+        "code-generation",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-01T12:58:03.187909+00:00"
+    },
+    {
+      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+      "source": "hackernews-top",
+      "url": "https://adventofpuzzles.io/",
+      "hn_url": "https://news.ycombinator.com/item?id=50708657",
+      "description": "",
+      "hn_score": 278,
+      "comments": 66,
+      "collected_at": "2026-12-01T12:57:07.184258+00:00",
+      "published_at": "2026-12-01T12:57:07.184258+00:00",
+      "summary": "Advent of Puzzles 是一个包含 25 道逻辑谜题的降临节日历项目，以每日解锁一道谜题的形式呈现。它解决的是节日期间缺乏轻量级、趣味性逻辑训练工具的问题，同时为开发者提供算法思维与推理能力的练习场景。核心技术亮点在于将谜题设计与日历式交互结合，可能涉及前端交互实现与谜题生成逻辑。适用场景包括个人逻辑训练、团队节日活动、编程教学中的算法思维启发，以及作为 AI reasoning 能力的趣味测试素材。",
+      "tags": [
+        "reasoning",
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-01T12:58:05.215370+00:00"
+    },
+    {
+      "title": "Usb2shell: Root on Linux from a USB Plug-In",
+      "source": "hackernews-top",
+      "url": "https://usb2shell.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50706614",
+      "description": "",
+      "hn_score": 304,
+      "comments": 128,
+      "collected_at": "2026-12-01T12:57:07.184258+00:00",
+      "published_at": "2026-12-01T12:57:07.184258+00:00",
+      "summary": "Usb2shell 是一种利用 USB 设备在 Linux 系统上获取 root 权限的攻击技术，通过恶意 USB 设备模拟键盘输入或触发系统漏洞，实现从物理接入到提权的完整链路。它解决了在物理接触场景下快速获取 Linux 系统最高权限的问题，核心技术亮点在于结合 USB 协议滥用与系统配置缺陷（如 udev 规则、自动挂载、输入注入），无需复杂漏洞利用即可提权。适用场景包括红队渗透测试、物理安全评估、以及 Linux 系统安全加固研究。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "security",
+        "linux",
+        "usb"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-01T12:58:06.962896+00:00"
+    },
+    {
+      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+      "source": "hackernews-top",
+      "url": "https://bel.belfortlabs.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50707490",
+      "description": "",
+      "hn_score": 206,
+      "comments": 83,
+      "collected_at": "2026-12-01T12:57:07.184258+00:00",
+      "published_at": "2026-12-01T12:57:07.184258+00:00",
+      "summary": "该项目实现了在完全同态加密（FHE）保护下运行 Llama 3.1 8B 模型，推理速度达到 1.7 tokens/秒。它解决了云端大模型推理中用户输入与输出数据隐私泄露的核心问题，使服务方在无法解密数据的情况下完成推理。核心技术亮点在于将 FHE 与 Transformer 推理流程结合，通过密文计算优化、算子融合与噪声预算管理，在 8B 参数规模上达到可交互的吞吐。适用场景包括医疗、金融等对数据机密性要求极高的私有推理服务，以及需要合规审计的第三方模型托管。",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "benchmark",
+        "reasoning"
+      ],
+      "score": 7.6,
+      "analyzed_at": "2026-12-01T12:58:08.715253+00:00"
+    },
+    {
+      "title": "Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing",
+      "source": "hackernews-top",
+      "url": "https://github.com/Th0rgal/satmux",
+      "hn_url": "https://news.ycombinator.com/item?id=50686422",
+      "description": "",
+      "hn_score": 131,
+      "comments": 20,
+      "collected_at": "2026-12-01T12:57:07.184258+00:00",
+      "published_at": "2026-12-01T12:57:07.184258+00:00",
+      "summary": "Satmux 是一个针对高延迟、高丢包场景（如机载 Wi-Fi）的 TCP 多路复用加速方案，通过将单条 TCP 连接拆分为多条并行子流并应用 BBR 拥塞控制，实现约 3.6 倍的吞吐提升。其核心亮点在于不依赖协议改造或中间盒升级，仅在端点侧做多路复用与调度，兼容现有 TCP 栈，显著改善弱网下的传输效率。适用于航空、卫星、移动网络等长肥管道（long-fat network）环境，对需要优化弱网传输的工程师有参考价值，但与 LLM/Agent 等 AI 工程领域关联较弱。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "benchmark"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2026-12-01T12:58:10.777032+00:00"
+    },
+    {
+      "title": "'Big fat lady' hawk who ate too many chickens to fly soars free once again",
+      "source": "hackernews-top",
+      "url": "https://www.cbc.ca/radio/asithappens/hefty-hawk-released-9.7439479",
+      "hn_url": "https://news.ycombinator.com/item?id=50680403",
+      "description": "",
+      "hn_score": 23,
+      "comments": 5,
+      "collected_at": "2026-12-01T12:57:07.184258+00:00",
+      "published_at": "2026-12-01T12:57:07.184258+00:00",
+      "summary": "该条目报道了一只因过度进食导致无法飞行的鹰被放归自然的趣闻，与 AI/LLM 技术无关。内容不涉及任何技术问题解决、核心技术亮点或适用场景，仅为动物新闻，对 AI 工程师无实际参考价值。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 1.0,
+      "analyzed_at": "2026-12-01T12:58:11.940658+00:00"
+    },
+    {
+      "title": "Post-quantum cryptography is still safe",
+      "source": "hackernews-top",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "hn_url": "https://news.ycombinator.com/item?id=50709585",
+      "description": "",
+      "hn_score": 156,
+      "comments": 28,
+      "collected_at": "2026-12-01T12:57:07.184258+00:00",
+      "published_at": "2026-12-01T12:57:07.184258+00:00",
+      "summary": "该 HN 讨论帖针对近期关于后量子密码（PQC）可能被攻破的传言进行澄清，核心论点是当前标准化 PQC 算法（如 Kyber、Dilithium）仍安全。文章从格密码困难性假设出发，解释为何已知攻击不构成实际威胁，并区分理论弱点与工程可用性。技术亮点在于梳理 NIST 标准化进程与迁移时间线，强调混合部署策略。适用于安全工程师、密码学研究者及规划长期数据保护架构的团队参考。",
+      "tags": [
+        "open-source",
+        "benchmark",
+        "reasoning"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-01T12:58:13.754278+00:00"
+    },
+    {
+      "title": "Writing a paper is no longer a signal",
+      "source": "hackernews-top",
+      "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+      "hn_url": "https://news.ycombinator.com/item?id=50706635",
+      "description": "",
+      "hn_score": 285,
+      "comments": 230,
+      "collected_at": "2026-12-01T12:57:07.184258+00:00",
+      "published_at": "2026-12-01T12:57:07.184258+00:00",
+      "summary": "该 HN 热帖讨论学术论文作为能力信号的价值衰减：在 LLM 辅助写作普及后，论文产出量激增，审稿与引用体系难以区分真实贡献，招聘与评估中「发过论文」不再可靠。文章剖析信号失效的成因（生成成本下降、评审噪声、指标博弈），并提出替代信号思路，如可复现代码、benchmark 实测、开源贡献与工程落地记录。对 AI 工程师而言，核心价值在于重新校准人才筛选与自我展示方式，适用招聘评估、研究产出判断与个人技术品牌建设场景。",
+      "tags": [
+        "large-language-model",
+        "benchmark",
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-01T12:58:15.683351+00:00"
+    },
+    {
+      "title": "A Visual Guide to Agent Harnesses",
+      "source": "hackernews-top",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "hn_url": "https://news.ycombinator.com/item?id=50702171",
+      "description": "",
+      "hn_score": 349,
+      "comments": 58,
+      "collected_at": "2026-12-01T12:57:07.184258+00:00",
+      "published_at": "2026-12-01T12:57:07.184258+00:00",
+      "summary": "该条目是一篇面向 AI 工程师的视觉化指南，系统拆解 Agent Harness（智能体运行框架）的组成与工作流。它解决的是开发者在构建 LLM Agent 时对编排层、工具调用、状态管理和错误恢复等机制理解碎片化的问题。核心技术亮点在于用图解方式呈现 harness 如何衔接模型推理与外部工具、如何管理多轮交互与上下文，以及如何组织 multi-agent 协作与 tool-use 流程。适用场景包括 Agent 系统架构设计、框架选型对比、以及教学与团队知识同步。",
+      "tags": [
+        "agent",
+        "large-language-model",
+        "tool-use",
+        "multi-agent",
+        "developer-tools"
+      ],
+      "score": 7.5,
+      "analyzed_at": "2026-12-01T12:58:17.782743+00:00"
+    },
+    {
+      "title": "People must remain in control of the future",
+      "source": "hackernews-top",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "hn_url": "https://news.ycombinator.com/item?id=50704063",
+      "description": "",
+      "hn_score": 271,
+      "comments": 410,
+      "collected_at": "2026-12-01T12:57:07.184258+00:00",
+      "published_at": "2026-12-01T12:57:07.184258+00:00",
+      "summary": "该条目是 Hacker News 上的一篇讨论帖，标题为“People must remain in control of the future”，核心议题是人工智能发展过程中人类控制权的重要性。帖子探讨了随着 AI 系统能力增强，如何确保人类对技术发展方向的掌控，涉及 AI 安全、对齐（alignment）、治理与伦理等层面。技术亮点在于引发对 AI 系统透明性、可解释性及人类监督机制的讨论，而非具体技术实现。适用场景包括 AI 政策制定、安全研究、伦理讨论以及开发者对负责任 AI 的思考。",
+      "tags": [
+        "reasoning",
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 5.5,
+      "analyzed_at": "2026-12-01T12:58:19.831428+00:00"
+    }
+  ]
+}

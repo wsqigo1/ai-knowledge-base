@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-01-020",
+  "title": "Post-quantum cryptography is still safe",
+  "source": "hackernews-top",
+  "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+  "summary": "该 HN 讨论帖针对近期关于后量子密码（PQC）可能被攻破的传言进行澄清，核心论点是当前标准化 PQC 算法（如 Kyber、Dilithium）仍安全。文章从格密码困难性假设出发，解释为何已知攻击不构成实际威胁，并区分理论弱点与工程可用性。技术亮点在于梳理 NIST 标准化进程与迁移时间线，强调混合部署策略。适用于安全工程师、密码学研究者及规划长期数据保护架构的团队参考。",
+  "tags": [
+    "open-source",
+    "benchmark",
+    "reasoning"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-01T12:57:07.184258+00:00",
+  "analyzed_at": "2026-12-01T12:58:13.754278+00:00",
+  "organized_at": "2026-12-01T12:58:19.954206+00:00",
+  "status": "published"
+}

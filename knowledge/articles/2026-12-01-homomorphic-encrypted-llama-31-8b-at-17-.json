@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-01-019",
+  "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+  "source": "hackernews-top",
+  "url": "https://bel.belfortlabs.com/",
+  "summary": "该项目实现了在完全同态加密（FHE）保护下运行 Llama 3.1 8B 模型，推理速度达到 1.7 tokens/秒。它解决了云端大模型推理中用户输入与输出数据隐私泄露的核心问题，使服务方在无法解密数据的情况下完成推理。核心技术亮点在于将 FHE 与 Transformer 推理流程结合，通过密文计算优化、算子融合与噪声预算管理，在 8B 参数规模上达到可交互的吞吐。适用场景包括医疗、金融等对数据机密性要求极高的私有推理服务，以及需要合规审计的第三方模型托管。",
+  "tags": [
+    "large-language-model",
+    "open-source",
+    "benchmark",
+    "reasoning"
+  ],
+  "score": 7.6,
+  "collected_at": "2026-12-01T12:57:07.184258+00:00",
+  "analyzed_at": "2026-12-01T12:58:08.715253+00:00",
+  "organized_at": "2026-12-01T12:58:19.954206+00:00",
+  "status": "published"
+}

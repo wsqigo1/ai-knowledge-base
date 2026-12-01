@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-01-009",
+  "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+  "source": "hackernews-top",
+  "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+  "summary": "Squashfs 是 Linux 内核的只读压缩文件系统，本次提交集中修复了大量 AI 生成代码引入的问题及 AI 风格代码问题。核心在于清理由 AI 辅助编写或自动生成补丁造成的代码风格不一致、潜在逻辑缺陷与维护性隐患，使内核代码回归统一规范。技术亮点是展示了在大型 C 项目中对 AI 生成代码进行系统性审查与修正的实践，涉及代码风格统一、边界条件检查与提交信息规范化。适用场景为使用 AI 辅助开发内核或系统级 C 代码的团队，以及关注 AI 生成代码质量治理的工程师。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "code-generation",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-01T12:57:07.184258+00:00",
+  "analyzed_at": "2026-12-01T12:57:45.910696+00:00",
+  "organized_at": "2026-12-01T12:58:19.954206+00:00",
+  "status": "published"
+}
