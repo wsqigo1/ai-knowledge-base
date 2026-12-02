@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-02-013",
+  "title": "SubQSavant: 4M Context Window LLM",
+  "source": "hackernews-top",
+  "url": "https://subq.ai/",
+  "summary": "SubQSavant 是一个宣称支持 4M token 上下文窗口的 LLM 项目，旨在突破现有大模型在超长文本处理上的长度限制，使模型能够在单次推理中处理整本书籍、大型代码库或海量文档集合。其核心技术亮点在于超长上下文窗口的实现方案，可能涉及稀疏注意力、位置编码外推或分块检索与聚合等机制，从而在保持推理效率的同时扩展有效上下文长度。适用场景包括长文档问答、大规模代码理解与生成、多文档 RAG 以及需要全局信息整合的复杂推理任务。不过 HN 热度仅 15 分，社区关注度较低，实际效果与工程成熟度仍需进一步验证。",
+  "tags": [
+    "large-language-model",
+    "rag",
+    "reasoning",
+    "open-source",
+    "benchmark"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-02T19:04:59.655382+00:00",
+  "analyzed_at": "2026-12-02T19:05:55.914234+00:00",
+  "organized_at": "2026-12-02T19:06:10.225989+00:00",
+  "status": "published"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-02-002",
+  "title": "itsthecsguy/ratchet",
+  "source": "github-trending",
+  "url": "https://github.com/itsthecsguy/ratchet",
+  "summary": "ratchet 是一个用 Rust 编写的 CLI 工具，将 CLAUDE.md、AGENTS.md、SKILL.md 中的自然语言护栏（guardrails）转化为跨 coding-agent harness 的确定性类型检查规则。它解决的核心问题是：coding agent 的指令文件缺乏可验证性，规则容易漂移、被忽略或在不同 harness（Claude Code、Codex、Cursor）间行为不一致。技术亮点在于用 Rust 实现静态规则引擎，把 prompt 层面的软约束升级为可执行、可复现的 typecheck 式校验。适用场景包括多 agent 工作流治理、团队级 agent 配置的 CI 检查，以及需要跨 harness 统一行为规范的 AI 工程团队。",
+  "tags": [
+    "agent",
+    "developer-tools",
+    "code-generation",
+    "open-source",
+    "workflow-automation"
+  ],
+  "score": 7.4,
+  "collected_at": "2026-12-02T19:04:59.540117+00:00",
+  "analyzed_at": "2026-12-02T19:05:22.302967+00:00",
+  "organized_at": "2026-12-02T19:06:10.225989+00:00",
+  "status": "published"
+}

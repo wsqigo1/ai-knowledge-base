@@ -1,0 +1,402 @@
+{
+  "source": "hackernews-top",
+  "collected_at": "2026-12-02T19:05:00.999392+00:00",
+  "date": "2026-12-02",
+  "count": 20,
+  "items": [
+    {
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "source": "hackernews-top",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "hn_url": "https://news.ycombinator.com/item?id=50730738",
+      "description": "",
+      "hn_score": 826,
+      "comments": 527,
+      "collected_at": "2026-12-02T19:04:59.655382+00:00",
+      "published_at": "2026-12-02T19:04:59.655382+00:00",
+      "summary": "美国国家安全局（NSA）发布指南，建议政府机构及关键基础设施运营方立即启动向后量子密码学（post-quantum cryptography, PQC）的迁移，以应对未来量子计算机对现有公钥密码体系（如RSA、ECC）的破解威胁。该指南明确了迁移时间表、优先保护的高价值资产以及可采用的NIST标准化PQC算法，核心亮点在于将“先收集、后解密”的长期风险纳入当前安全决策，并给出分阶段落地路线。适用场景包括政府信息系统、金融、能源等长周期数据保密场景，对AI/LLM工程师的直接技术关联有限，但涉及模型权重、训练数据与API通信的长期机密性时值得关注。",
+      "tags": [
+        "open-source",
+        "benchmark",
+        "developer-tools"
+      ],
+      "score": 5.2,
+      "analyzed_at": "2026-12-02T19:05:37.550049+00:00"
+    },
+    {
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "source": "hackernews-top",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "hn_url": "https://news.ycombinator.com/item?id=50726701",
+      "description": "",
+      "hn_score": 513,
+      "comments": 107,
+      "collected_at": "2026-12-02T19:04:59.655382+00:00",
+      "published_at": "2026-12-02T19:04:59.655382+00:00",
+      "summary": "CellGemma 是面向癌症治疗发现的领域专用模型，旨在加速从海量生物医学数据中识别潜在治疗靶点与药物响应模式。其核心亮点在于将大模型能力迁移至细胞与分子层面，可能融合多模态数据（如基因表达、影像、文献）进行联合推理，降低传统实验筛选成本。适用场景包括药物重定位、生物标志物发现及临床前研究辅助，对计算生物学与 AI 制药团队有直接参考价值。",
+      "tags": [
+        "multimodal",
+        "open-source",
+        "reasoning",
+        "benchmark"
+      ],
+      "score": 7.8,
+      "analyzed_at": "2026-12-02T19:05:39.281650+00:00"
+    },
+    {
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "source": "hackernews-top",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "hn_url": "https://news.ycombinator.com/item?id=50731215",
+      "description": "",
+      "hn_score": 52,
+      "comments": 9,
+      "collected_at": "2026-12-02T19:04:59.655382+00:00",
+      "published_at": "2026-12-02T19:04:59.655382+00:00",
+      "summary": "该工作探索用 LLM agent 自动搜索更快的量子算法，并用形式化验证保证生成算法的正确性。它针对量子算法设计高度依赖专家、搜索空间大且难以验证的痛点，将 agent 的启发式搜索与形式化方法结合，形成可验证的算法发现流程。核心技术亮点在于 agent 驱动候选算法生成、形式化规约与验证闭环，以及搜索效率与正确性的权衡。适用场景包括量子计算算法研发、AI for Science 中的程序合成与定理证明，对关注 agent 与形式化验证结合的 AI 工程师有参考价值。",
+      "tags": [
+        "agent",
+        "reasoning",
+        "code-generation",
+        "benchmark"
+      ],
+      "score": 7.0,
+      "analyzed_at": "2026-12-02T19:05:41.026732+00:00"
+    },
+    {
+      "title": "Don't Trust People Who Talk Like This",
+      "source": "hackernews-top",
+      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+      "hn_url": "https://news.ycombinator.com/item?id=50728302",
+      "description": "",
+      "hn_score": 706,
+      "comments": 338,
+      "collected_at": "2026-12-02T19:04:59.655382+00:00",
+      "published_at": "2026-12-02T19:04:59.655382+00:00",
+      "summary": "该条目是 Hacker News 上的一篇高热度文章，标题暗示对某种特定话术或表达方式的警惕，但描述与附加信息缺失，无法确认其具体技术内容。从标题推断，文章可能讨论沟通模式识别、话术分析或批判性思维，与 AI/LLM 技术无直接关联。由于缺乏实质信息，无法评估其解决的技术问题、核心技术亮点及适用场景。HN Score 706 表明社区关注度较高，但领域匹配度低，对 AI 工程师的实际参考价值有限。",
+      "tags": [
+        "reasoning",
+        "benchmark",
+        "open-source"
+      ],
+      "score": 3.5,
+      "analyzed_at": "2026-12-02T19:05:42.607178+00:00"
+    },
+    {
+      "title": "Fortnite is now available on Linux through Proton",
+      "source": "hackernews-top",
+      "url": "https://twitter.com/FortniteStatus/status/2128130519758234032",
+      "hn_url": "https://news.ycombinator.com/item?id=50732593",
+      "description": "",
+      "hn_score": 41,
+      "comments": 10,
+      "collected_at": "2026-12-02T19:04:59.655382+00:00",
+      "published_at": "2026-12-02T19:04:59.655382+00:00",
+      "summary": "Fortnite 通过 Proton 兼容层正式在 Linux 上可运行，解决了 Linux 用户长期无法直接游玩这款热门游戏的问题。核心技术亮点在于 Valve 的 Proton（基于 Wine 和 DXVK/VKD3D）将 Windows 版游戏及其反作弊系统适配到 Linux 环境，涉及图形 API 转换与系统调用兼容。适用场景包括 Linux 桌面用户游戏娱乐、Proton 兼容性验证，以及对跨平台游戏运行方案感兴趣的开发者参考。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 5.2,
+      "analyzed_at": "2026-12-02T19:05:44.097382+00:00"
+    },
+    {
+      "title": "Gemini 4 Live and Gemini 4 Live Translate",
+      "source": "hackernews-top",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "hn_url": "https://news.ycombinator.com/item?id=50732125",
+      "description": "",
+      "hn_score": 63,
+      "comments": 6,
+      "collected_at": "2026-12-02T19:04:59.655382+00:00",
+      "published_at": "2026-12-02T19:04:59.655382+00:00",
+      "summary": "Gemini 4 Live 与 Gemini 4 Live Translate 是 Google 推出的实时多模态交互与实时翻译能力，面向低延迟语音对话与跨语言沟通场景。其核心在于将流式语音识别、实时翻译与生成式对话整合到同一 Live 会话中，支持边说边译、上下文保持与多轮交互，降低传统级联 ASR→MT→TTS 管线的延迟与误差累积。技术亮点包括端到端流式处理、多语言实时切换与对话状态管理，适用于跨国会议、旅行沟通、客服实时翻译及语音助手等场景。",
+      "tags": [
+        "multimodal",
+        "ai-assistant",
+        "large-language-model",
+        "developer-tools"
+      ],
+      "score": 7.0,
+      "analyzed_at": "2026-12-02T19:05:45.731657+00:00"
+    },
+    {
+      "title": "AI 'prepping' for the medium term",
+      "source": "hackernews-top",
+      "url": "https://anil.recoil.org/notes/ai-prepping",
+      "hn_url": "https://news.ycombinator.com/item?id=50730923",
+      "description": "",
+      "hn_score": 112,
+      "comments": 134,
+      "collected_at": "2026-12-02T19:04:59.655382+00:00",
+      "published_at": "2026-12-02T19:04:59.655382+00:00",
+      "summary": "该条目是 Hacker News 上的一篇讨论帖，主题为面向中期时间尺度的 AI 'prepping'（预备/准备），即探讨个人与组织应如何为未来 1-3 年 AI 能力演进做前瞻性布局。帖子并非具体技术方案，而是围绕模型能力增长节奏、基础设施与工具链准备、风险与治理等议题展开社区讨论，核心价值在于汇集一线工程师对 AI 中期趋势的判断与经验。适用场景为技术战略规划、团队技术选型与个人学习路线设计。",
+      "tags": [
+        "large-language-model",
+        "ai-assistant",
+        "workflow-automation",
+        "developer-tools"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-02T19:05:47.591986+00:00"
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "source": "hackernews-top",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "hn_url": "https://news.ycombinator.com/item?id=50724017",
+      "description": "",
+      "hn_score": 429,
+      "comments": 194,
+      "collected_at": "2026-12-02T19:04:59.655382+00:00",
+      "published_at": "2026-12-02T19:04:59.655382+00:00",
+      "summary": "该 HN 讨论主张用代码（如 SVG、TikZ、Mermaid、D3）驱动生成技术插图，比图像生成模型产出的位图更实用。它解决的是图像模型在精确性、可编辑性、可复现性和版本控制上的短板：代码插图可参数化、可 diff、可嵌入文档流水线，且能保证标注与结构准确。核心亮点在于将插图视为可编程资产，借助 LLM 生成或修改绘图代码，实现与文档、CI 的自动化集成。适用场景包括技术博客、架构图、论文配图、教学材料和需频繁迭代的工程文档。",
+      "tags": [
+        "code-generation",
+        "developer-tools",
+        "workflow-automation",
+        "multimodal",
+        "open-source"
+      ],
+      "score": 7.4,
+      "analyzed_at": "2026-12-02T19:05:49.365406+00:00"
+    },
+    {
+      "title": "Advent of Code 2026",
+      "source": "hackernews-top",
+      "url": "https://adventofcode.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50698717",
+      "description": "",
+      "hn_score": 692,
+      "comments": 652,
+      "collected_at": "2026-12-02T19:04:59.655382+00:00",
+      "published_at": "2026-12-02T19:04:59.655382+00:00",
+      "summary": "Advent of Code 2026 是年度编程解谜活动的最新一届，在 Hacker News 获得 692 分高热讨论。该活动通过每日发布算法谜题，为开发者提供系统性编程训练与社区协作解题场景。核心技术亮点在于题目覆盖算法设计、数据结构、字符串处理与性能优化等通用编程能力，并借助大规模参与者提交形成天然的 benchmark 与代码生成评测素材。适用场景包括 AI 工程师评估 LLM 的 code-generation 与 reasoning 能力、构建编程基准测试集，以及开发者日常算法训练与社区互动。",
+      "tags": [
+        "benchmark",
+        "code-generation",
+        "reasoning",
+        "developer-tools",
+        "open-source"
+      ],
+      "score": 7.0,
+      "analyzed_at": "2026-12-02T19:05:50.906210+00:00"
+    },
+    {
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "source": "hackernews-top",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "hn_url": "https://news.ycombinator.com/item?id=50729675",
+      "description": "",
+      "hn_score": 168,
+      "comments": 154,
+      "collected_at": "2026-12-02T19:04:59.655382+00:00",
+      "published_at": "2026-12-02T19:04:59.655382+00:00",
+      "summary": "游戏引擎 GameMaker 宣布采纳 Godot 的 AI 政策，旨在统一开源游戏引擎社区对 AI 生成内容的使用规范。该政策主要解决 AI 辅助开发中代码与素材版权归属、开源许可证兼容性及社区信任问题。核心亮点在于跨引擎政策对齐，为开发者提供一致的 AI 工具使用边界，降低合规风险。适用场景包括游戏开发团队、开源引擎维护者及 AI 辅助内容创作流程。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "code-generation",
+        "workflow-automation"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-02T19:05:52.178538+00:00"
+    },
+    {
+      "title": "TinyGo 0.45.0",
+      "source": "hackernews-top",
+      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "hn_url": "https://news.ycombinator.com/item?id=50724771",
+      "description": "",
+      "hn_score": 287,
+      "comments": 44,
+      "collected_at": "2026-12-02T19:04:59.655382+00:00",
+      "published_at": "2026-12-02T19:04:59.655382+00:00",
+      "summary": "TinyGo 0.45.0 是面向微控制器和 WebAssembly 的 Go 编译器新版本，通过 LLVM 后端将 Go 代码编译为极小二进制，解决嵌入式与边缘场景中 Go 运行时体积大、资源受限设备难以部署的问题。核心亮点包括更完善的 WebAssembly 支持、标准库覆盖提升、GC 与调度优化，以及对 ESP32、RP2040 等主流芯片的适配改进。适用于嵌入式开发、WASM 插件、IoT 边缘计算等场景。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-02T19:05:54.183832+00:00"
+    },
+    {
+      "title": "SubQSavant: 4M Context Window LLM",
+      "source": "hackernews-top",
+      "url": "https://subq.ai/",
+      "hn_url": "https://news.ycombinator.com/item?id=50731233",
+      "description": "",
+      "hn_score": 15,
+      "comments": 2,
+      "collected_at": "2026-12-02T19:04:59.655382+00:00",
+      "published_at": "2026-12-02T19:04:59.655382+00:00",
+      "summary": "SubQSavant 是一个宣称支持 4M token 上下文窗口的 LLM 项目，旨在突破现有大模型在超长文本处理上的长度限制，使模型能够在单次推理中处理整本书籍、大型代码库或海量文档集合。其核心技术亮点在于超长上下文窗口的实现方案，可能涉及稀疏注意力、位置编码外推或分块检索与聚合等机制，从而在保持推理效率的同时扩展有效上下文长度。适用场景包括长文档问答、大规模代码理解与生成、多文档 RAG 以及需要全局信息整合的复杂推理任务。不过 HN 热度仅 15 分，社区关注度较低，实际效果与工程成熟度仍需进一步验证。",
+      "tags": [
+        "large-language-model",
+        "rag",
+        "reasoning",
+        "open-source",
+        "benchmark"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-02T19:05:55.914234+00:00"
+    },
+    {
+      "title": "The Bitter Lesson Ate Your AI Factory",
+      "source": "hackernews-top",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "hn_url": "https://news.ycombinator.com/item?id=50727922",
+      "description": "",
+      "hn_score": 307,
+      "comments": 247,
+      "collected_at": "2026-12-02T19:04:59.655382+00:00",
+      "published_at": "2026-12-02T19:04:59.655382+00:00",
+      "summary": "该文借Sutton的'The Bitter Lesson'论点，剖析当前AI工程中过度依赖人工编排的'AI工厂'（复杂pipeline、手工规则、领域特化workflow）为何在算力与通用方法扩张下逐渐失效。核心观点是：随着模型能力提升，围绕LLM搭建的繁复工程脚手架会被更简单、更通用的方案取代，工程师应把精力投向可扩展的数据与算力杠杆，而非脆弱的定制编排。文章对agent、RAG、workflow-automation类项目的长期架构选型有警示意义，适合AI平台与基础设施团队参考。",
+      "tags": [
+        "large-language-model",
+        "agent",
+        "workflow-automation",
+        "developer-tools"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-02T19:05:57.776445+00:00"
+    },
+    {
+      "title": "OpenMono: The open-source mono font",
+      "source": "hackernews-top",
+      "url": "https://openmono.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50724381",
+      "description": "",
+      "hn_score": 341,
+      "comments": 106,
+      "collected_at": "2026-12-02T19:04:59.655382+00:00",
+      "published_at": "2026-12-02T19:04:59.655382+00:00",
+      "summary": "OpenMono 是一款开源等宽字体，面向开发者与终端用户，解决商业等宽字体授权受限、免费字体字形与可读性不足的问题。其核心技术亮点在于针对编程场景优化字符区分度（如 0/O、1/l/I）、等宽对齐与多语言字形覆盖，并采用开放许可便于自由分发与二次修改。适用场景包括代码编辑器、终端、日志查看与文档排版，对 AI 工程师的日常开发环境配置有直接实用价值，但与模型、训练、推理等 AI 技术栈关联较弱。",
+      "tags": [
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2026-12-02T19:05:59.327718+00:00"
+    },
+    {
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "source": "hackernews-top",
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "hn_url": "https://news.ycombinator.com/item?id=50720734",
+      "description": "",
+      "hn_score": 372,
+      "comments": 125,
+      "collected_at": "2026-12-02T19:04:59.655382+00:00",
+      "published_at": "2026-12-02T19:04:59.655382+00:00",
+      "summary": "该条目报道了一项通过公民科学游戏（gamers参与）辅助识别与炎症性肠病（IBD）相关的细菌的研究。研究利用玩家在游戏中的交互数据，加速了微生物组数据的分析，从而锁定潜在致病菌。核心技术亮点在于将游戏化众包与生物信息学分析结合，降低人工标注成本并提升发现效率。适用场景包括微生物组研究、疾病标志物发现及公民科学项目。",
+      "tags": [
+        "open-source",
+        "benchmark",
+        "multimodal",
+        "workflow-automation"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-02T19:06:01.094114+00:00"
+    },
+    {
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "source": "hackernews-top",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "hn_url": "https://news.ycombinator.com/item?id=50718402",
+      "description": "",
+      "hn_score": 1752,
+      "comments": 672,
+      "collected_at": "2026-12-02T19:04:59.655382+00:00",
+      "published_at": "2026-12-02T19:04:59.655382+00:00",
+      "summary": "Amazon 发布的 Ergo 是一款开源权重（open-weights）模型，主打推理速度快与部署成本低。它面向需要高吞吐、低延迟的 LLM 推理场景，通过架构与训练层面的优化在保持可用效果的同时降低算力开销。核心技术亮点在于 open-weights 可自托管、成本效益突出，适合对推理成本和响应速度敏感的工程落地。适用场景包括批量文本处理、在线服务后端、资源受限环境下的模型部署，以及需要本地化或私有化推理的开发者与企业。",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "benchmark",
+        "developer-tools"
+      ],
+      "score": 7.6,
+      "analyzed_at": "2026-12-02T19:06:03.077077+00:00"
+    },
+    {
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "source": "hackernews-top",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "hn_url": "https://news.ycombinator.com/item?id=50718594",
+      "description": "",
+      "hn_score": 261,
+      "comments": 209,
+      "collected_at": "2026-12-02T19:04:59.655382+00:00",
+      "published_at": "2026-12-02T19:04:59.655382+00:00",
+      "summary": "Michael Levin 提出的 Platonic Space Hypothesis 试图解释生物系统中的 emergent behavior，即复杂形态和智能如何从简单规则中涌现。该假说认为生物体通过认知性地导航一个抽象的\"柏拉图空间\"来解决问题，而非依赖预设的硬编码机制。核心技术亮点在于将认知科学、发育生物学与信息论结合，提出形态发生过程可视为一种分布式计算和问题求解。适用场景包括理解生物智能的本质、启发 novel AI 架构设计（如 morphogenetic computing 和 basal cognition 相关模型），以及为 emergent behavior 研究提供理论框架。",
+      "tags": [
+        "reasoning",
+        "multi-agent",
+        "open-source"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-02T19:06:04.905336+00:00"
+    },
+    {
+      "title": "Paprika Powers This Village in Serbia",
+      "source": "hackernews-top",
+      "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50690049",
+      "description": "",
+      "hn_score": 122,
+      "comments": 61,
+      "collected_at": "2026-12-02T19:04:59.655382+00:00",
+      "published_at": "2026-12-02T19:04:59.655382+00:00",
+      "summary": "该条目报道塞尔维亚某村庄利用 Paprika 这一工具/技术进行实际应用，但描述信息缺失，仅知其在 Hacker News 获得 122 分。从标题推测，Paprika 可能是一种开源软件或自动化方案，用于解决乡村场景下的特定问题（如农业管理、社区协作或资源调度）。核心技术亮点尚不明确，可能涉及轻量级部署或本地化适配。适用场景偏向非技术领域的实际落地案例，对 AI 工程师的直接参考价值有限，但可作为技术普惠或边缘计算应用的启发。",
+      "tags": [
+        "open-source",
+        "workflow-automation",
+        "developer-tools"
+      ],
+      "score": 4.5,
+      "analyzed_at": "2026-12-02T19:06:06.805233+00:00"
+    },
+    {
+      "title": "The Moat Is Sinking",
+      "source": "hackernews-top",
+      "url": "https://sharamp.com/personal/moat/",
+      "hn_url": "https://news.ycombinator.com/item?id=50721809",
+      "description": "",
+      "hn_score": 278,
+      "comments": 304,
+      "collected_at": "2026-12-02T19:04:59.655382+00:00",
+      "published_at": "2026-12-02T19:04:59.655382+00:00",
+      "summary": "该 HN 热帖讨论 AI 时代企业护城河（moat）正在瓦解的现象，核心论点是传统依赖数据积累、专有模型或规模效应的竞争壁垒，在开源大模型能力快速逼近、推理成本骤降的背景下迅速失效。文章剖析了模型能力商品化如何压缩差异化空间，并指出真正的壁垒转向工作流集成、领域数据闭环与分发渠道。对 AI 工程师而言，这提示技术选型应关注可替换性与系统集成深度，而非押注单一模型优势。",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "benchmark",
+        "developer-tools"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-02T19:06:08.395719+00:00"
+    },
+    {
+      "title": "ATProto's private data protocol is now in beta",
+      "source": "hackernews-top",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "hn_url": "https://news.ycombinator.com/item?id=50719485",
+      "description": "",
+      "hn_score": 397,
+      "comments": 158,
+      "collected_at": "2026-12-02T19:04:59.655382+00:00",
+      "published_at": "2026-12-02T19:04:59.655382+00:00",
+      "summary": "ATProto（Authentic Trust Protocol，即 Bluesky 的底层协议）的私有数据协议进入 beta 阶段，旨在解决去中心化社交网络中用户私密数据（如私信、受限可见内容）无法安全存储与共享的问题。核心技术亮点在于将私有数据与公开的 PDS（Personal Data Server）分离，通过端到端加密和访问控制机制，使数据仅在授权方之间解密，同时保持协议的去中心化与可组合性。该协议适用于去中心化社交应用、私密消息系统以及需要细粒度数据共享控制的场景，为开发者构建隐私优先的分布式应用提供了新基础设施。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-02T19:06:10.174008+00:00"
+    }
+  ]
+}

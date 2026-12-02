@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-02-012",
+  "title": "TinyGo 0.45.0",
+  "source": "hackernews-top",
+  "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+  "summary": "TinyGo 0.45.0 是面向微控制器和 WebAssembly 的 Go 编译器新版本，通过 LLVM 后端将 Go 代码编译为极小二进制，解决嵌入式与边缘场景中 Go 运行时体积大、资源受限设备难以部署的问题。核心亮点包括更完善的 WebAssembly 支持、标准库覆盖提升、GC 与调度优化，以及对 ESP32、RP2040 等主流芯片的适配改进。适用于嵌入式开发、WASM 插件、IoT 边缘计算等场景。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-02T19:04:59.655382+00:00",
+  "analyzed_at": "2026-12-02T19:05:54.183832+00:00",
+  "organized_at": "2026-12-02T19:06:10.225989+00:00",
+  "status": "published"
+}

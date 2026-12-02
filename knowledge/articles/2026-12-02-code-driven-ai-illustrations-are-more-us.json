@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-02-009",
+  "title": "Code-driven AI illustrations are more useful than images from image models",
+  "source": "hackernews-top",
+  "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+  "summary": "该 HN 讨论主张用代码（如 SVG、TikZ、Mermaid、D3）驱动生成技术插图，比图像生成模型产出的位图更实用。它解决的是图像模型在精确性、可编辑性、可复现性和版本控制上的短板：代码插图可参数化、可 diff、可嵌入文档流水线，且能保证标注与结构准确。核心亮点在于将插图视为可编程资产，借助 LLM 生成或修改绘图代码，实现与文档、CI 的自动化集成。适用场景包括技术博客、架构图、论文配图、教学材料和需频繁迭代的工程文档。",
+  "tags": [
+    "code-generation",
+    "developer-tools",
+    "workflow-automation",
+    "multimodal",
+    "open-source"
+  ],
+  "score": 7.4,
+  "collected_at": "2026-12-02T19:04:59.655382+00:00",
+  "analyzed_at": "2026-12-02T19:05:49.365406+00:00",
+  "organized_at": "2026-12-02T19:06:10.225989+00:00",
+  "status": "published"
+}

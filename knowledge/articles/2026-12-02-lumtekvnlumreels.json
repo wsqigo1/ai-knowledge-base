@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-02-003",
+  "title": "lumtekvn/lumreels",
+  "source": "github-trending",
+  "url": "https://github.com/lumtekvn/lumreels",
+  "summary": "lumtekvn/lumreels 是一个将文本自动转化为竖屏短视频的开源工具，支持 100+ 视觉风格。它解决的是 AI 生成短视频时场景构建与渲染流程割裂的问题：由 LLM 为每个场景生成 HTML/SVG/WebGL 代码，再统一渲染为带音乐和英/越语配音的 9:16 MP4。核心亮点在于把 code-generation 与多媒体渲染管线结合，并通过 MCP、CLI 和 REST 三种接口暴露给 AI agent 调用，便于集成到自动化工作流。适合内容创作者、短视频批量生产场景，以及需要为 agent 赋予视频生成能力的开发者。",
+  "tags": [
+    "mcp",
+    "code-generation",
+    "multimodal",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-02T19:04:59.540117+00:00",
+  "analyzed_at": "2026-12-02T19:05:24.177138+00:00",
+  "organized_at": "2026-12-02T19:06:10.225989+00:00",
+  "status": "published"
+}

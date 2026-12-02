@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-02-014",
+  "title": "The Bitter Lesson Ate Your AI Factory",
+  "source": "hackernews-top",
+  "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+  "summary": "该文借Sutton的'The Bitter Lesson'论点，剖析当前AI工程中过度依赖人工编排的'AI工厂'（复杂pipeline、手工规则、领域特化workflow）为何在算力与通用方法扩张下逐渐失效。核心观点是：随着模型能力提升，围绕LLM搭建的繁复工程脚手架会被更简单、更通用的方案取代，工程师应把精力投向可扩展的数据与算力杠杆，而非脆弱的定制编排。文章对agent、RAG、workflow-automation类项目的长期架构选型有警示意义，适合AI平台与基础设施团队参考。",
+  "tags": [
+    "large-language-model",
+    "agent",
+    "workflow-automation",
+    "developer-tools"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-02T19:04:59.655382+00:00",
+  "analyzed_at": "2026-12-02T19:05:57.776445+00:00",
+  "organized_at": "2026-12-02T19:06:10.225989+00:00",
+  "status": "published"
+}

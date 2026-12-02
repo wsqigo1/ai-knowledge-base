@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-02-016",
+  "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+  "source": "hackernews-top",
+  "url": "https://www.aboutamazon.com/amazon-ergo",
+  "summary": "Amazon 发布的 Ergo 是一款开源权重（open-weights）模型，主打推理速度快与部署成本低。它面向需要高吞吐、低延迟的 LLM 推理场景，通过架构与训练层面的优化在保持可用效果的同时降低算力开销。核心技术亮点在于 open-weights 可自托管、成本效益突出，适合对推理成本和响应速度敏感的工程落地。适用场景包括批量文本处理、在线服务后端、资源受限环境下的模型部署，以及需要本地化或私有化推理的开发者与企业。",
+  "tags": [
+    "large-language-model",
+    "open-source",
+    "benchmark",
+    "developer-tools"
+  ],
+  "score": 7.6,
+  "collected_at": "2026-12-02T19:04:59.655382+00:00",
+  "analyzed_at": "2026-12-02T19:06:03.077077+00:00",
+  "organized_at": "2026-12-02T19:06:10.225989+00:00",
+  "status": "published"
+}

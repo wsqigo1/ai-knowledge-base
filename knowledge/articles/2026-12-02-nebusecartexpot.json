@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-02-001",
+  "title": "NebuSec/ArtexPot",
+  "source": "github-trending",
+  "url": "https://github.com/NebuSec/ArtexPot",
+  "summary": "ArtexPot 是一套用 Python 编写的蜜罐系统，其核心思路是在攻击者入侵后反向攻击其攻击代理（hacking agent）。它针对自动化攻击工具和 AI 驱动的攻击 agent 日益增多的现状，通过部署诱饵服务捕获攻击行为，并利用会话劫持、命令注入回传、伪造响应等手段对攻击方实施反制，使攻击者自身的基础设施或 agent 暴露甚至被控制。技术亮点在于将传统被动蜜罐升级为主动反制型蜜罐，并针对 agent 类攻击者设计交互陷阱。适用于安全研究、红蓝对抗演练、威胁情报采集，以及对 AI agent 攻击面进行防御验证的场景。",
+  "tags": [
+    "agent",
+    "open-source",
+    "developer-tools",
+    "security"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-02T19:04:59.540117+00:00",
+  "analyzed_at": "2026-12-02T19:05:20.249055+00:00",
+  "organized_at": "2026-12-02T19:06:10.225989+00:00",
+  "status": "published"
+}

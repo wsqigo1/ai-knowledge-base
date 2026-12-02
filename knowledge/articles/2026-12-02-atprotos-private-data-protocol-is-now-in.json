@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-02-019",
+  "title": "ATProto's private data protocol is now in beta",
+  "source": "hackernews-top",
+  "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+  "summary": "ATProto（Authentic Trust Protocol，即 Bluesky 的底层协议）的私有数据协议进入 beta 阶段，旨在解决去中心化社交网络中用户私密数据（如私信、受限可见内容）无法安全存储与共享的问题。核心技术亮点在于将私有数据与公开的 PDS（Personal Data Server）分离，通过端到端加密和访问控制机制，使数据仅在授权方之间解密，同时保持协议的去中心化与可组合性。该协议适用于去中心化社交应用、私密消息系统以及需要细粒度数据共享控制的场景，为开发者构建隐私优先的分布式应用提供了新基础设施。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-02T19:04:59.655382+00:00",
+  "analyzed_at": "2026-12-02T19:06:10.174008+00:00",
+  "organized_at": "2026-12-02T19:06:10.225989+00:00",
+  "status": "published"
+}
