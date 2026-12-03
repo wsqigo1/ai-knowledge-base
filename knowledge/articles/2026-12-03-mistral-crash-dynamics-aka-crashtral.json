@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-03-015",
+  "title": "Mistral Crash Dynamics, aka Crashtral",
+  "source": "hackernews-top",
+  "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+  "summary": "该条目讨论 Mistral 模型在推理或训练过程中出现的崩溃动力学（Crash Dynamics），即模型输出异常、服务不稳定或性能骤降的现象。它试图解释这些崩溃的触发条件与内在机制，帮助工程师理解模型鲁棒性边界。核心技术亮点在于对崩溃模式进行系统化归因，可能涉及量化误差、长上下文退化或采样策略缺陷。适用场景包括模型部署稳定性评估、推理服务运维以及鲁棒性测试。",
+  "tags": [
+    "large-language-model",
+    "benchmark",
+    "open-source",
+    "reasoning"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-03T22:46:11.690735+00:00",
+  "analyzed_at": "2026-12-03T22:46:59.597516+00:00",
+  "organized_at": "2026-12-03T22:47:06.011192+00:00",
+  "status": "published"
+}

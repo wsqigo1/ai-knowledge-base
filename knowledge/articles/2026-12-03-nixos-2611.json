@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-03-005",
+  "title": "NixOS 26.11",
+  "source": "hackernews-top",
+  "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+  "summary": "NixOS 26.11 是 NixOS 的下一个发行版本，基于纯函数式包管理 Nix，提供可复现、声明式的系统配置能力。它解决传统 Linux 发行版升级不可预测、依赖冲突和环境漂移的问题，核心亮点包括声明式系统配置、原子化升级与回滚、可复现构建以及模块化服务定义。该版本在 HN 获得 259 分，反映开发者社区对可复现基础设施的持续关注。适用场景为需要稳定可复现环境的开发运维、CI/CD 构建、服务器部署以及追求系统配置版本化的工程师。对 AI 工程师而言，可用于搭建可复现的训练与推理环境，但与 LLM 技术栈直接关联较弱。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 6.3,
+  "collected_at": "2026-12-03T22:46:11.690735+00:00",
+  "analyzed_at": "2026-12-03T22:46:43.405593+00:00",
+  "organized_at": "2026-12-03T22:47:06.011192+00:00",
+  "status": "published"
+}

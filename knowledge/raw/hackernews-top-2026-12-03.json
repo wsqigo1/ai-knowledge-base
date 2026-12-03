@@ -1,0 +1,396 @@
+{
+  "source": "hackernews-top",
+  "collected_at": "2026-12-03T22:46:13.898071+00:00",
+  "date": "2026-12-03",
+  "count": 20,
+  "items": [
+    {
+      "title": "Prelude 9B open European model",
+      "source": "hackernews-top",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "hn_url": "https://news.ycombinator.com/item?id=50749376",
+      "description": "",
+      "hn_score": 660,
+      "comments": 162,
+      "collected_at": "2026-12-03T22:46:11.690735+00:00",
+      "published_at": "2026-12-03T22:46:11.690735+00:00",
+      "summary": "Prelude 9B 是一款面向欧洲市场的开源大语言模型，参数规模为90亿，旨在为欧洲开发者提供符合本地语言与合规要求的 LLM 基座。该模型解决非英语欧洲语言支持不足及数据主权问题，核心技术亮点包括多语言预训练、开源权重发布以及针对欧洲语言优化的 tokenizer 与训练数据配比。适用场景涵盖欧洲本地化 AI 应用开发、多语言内容生成、学术研究及对数据隐私有严格要求的企业部署。",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "multimodal",
+        "benchmark"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-03T22:46:41.979565+00:00"
+    },
+    {
+      "title": "NixOS 26.11",
+      "source": "hackernews-top",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "hn_url": "https://news.ycombinator.com/item?id=50751083",
+      "description": "",
+      "hn_score": 259,
+      "comments": 103,
+      "collected_at": "2026-12-03T22:46:11.690735+00:00",
+      "published_at": "2026-12-03T22:46:11.690735+00:00",
+      "summary": "NixOS 26.11 是 NixOS 的下一个发行版本，基于纯函数式包管理 Nix，提供可复现、声明式的系统配置能力。它解决传统 Linux 发行版升级不可预测、依赖冲突和环境漂移的问题，核心亮点包括声明式系统配置、原子化升级与回滚、可复现构建以及模块化服务定义。该版本在 HN 获得 259 分，反映开发者社区对可复现基础设施的持续关注。适用场景为需要稳定可复现环境的开发运维、CI/CD 构建、服务器部署以及追求系统配置版本化的工程师。对 AI 工程师而言，可用于搭建可复现的训练与推理环境，但与 LLM 技术栈直接关联较弱。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.3,
+      "analyzed_at": "2026-12-03T22:46:43.405593+00:00"
+    },
+    {
+      "title": "How Far Behind Are Open-Weight Models?",
+      "source": "hackernews-top",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50748168",
+      "description": "",
+      "hn_score": 435,
+      "comments": 354,
+      "collected_at": "2026-12-03T22:46:11.690735+00:00",
+      "published_at": "2026-12-03T22:46:11.690735+00:00",
+      "summary": "该条目讨论开源权重模型（open-weight models）与闭源前沿模型之间的能力差距。核心问题在于：开源模型是否已追平商业模型，以及差距体现在哪些维度。文章通过基准对比与实测分析，量化了开源模型在推理、代码、多语言等任务上的落后程度，并探讨了差距缩小趋势与影响因素（如训练数据、算力、对齐策略）。技术亮点在于提供可复现的对比框架与分维度差距评估，而非单一总分。适用场景包括模型选型、开源生态评估、AI 基础设施投资决策与研究者追踪前沿进展。",
+      "tags": [
+        "large-language-model",
+        "benchmark",
+        "open-source",
+        "reasoning"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-03T22:46:44.674558+00:00"
+    },
+    {
+      "title": "Rex is now available to everyone",
+      "source": "hackernews-top",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "hn_url": "https://news.ycombinator.com/item?id=50749139",
+      "description": "",
+      "hn_score": 524,
+      "comments": 200,
+      "collected_at": "2026-12-03T22:46:11.690735+00:00",
+      "published_at": "2026-12-03T22:46:11.690735+00:00",
+      "summary": "Rex 是一款面向开发者的 AI 工具，现已向所有用户开放。它主要解决 AI 应用开发中工具调用与工作流编排的复杂性问题，通过提供统一的接口和运行时环境，简化 LLM 与外部工具、API 的集成流程。核心技术亮点包括对 tool-use 的原生支持、可组合的工作流定义以及开箱即用的开发者工具链。适用场景涵盖构建 AI assistant、自动化任务处理以及多步骤 agent 工作流的快速原型与部署。",
+      "tags": [
+        "developer-tools",
+        "tool-use",
+        "workflow-automation",
+        "ai-assistant",
+        "open-source"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-03T22:46:45.806513+00:00"
+    },
+    {
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "source": "hackernews-top",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "hn_url": "https://news.ycombinator.com/item?id=50750276",
+      "description": "",
+      "hn_score": 226,
+      "comments": 36,
+      "collected_at": "2026-12-03T22:46:11.690735+00:00",
+      "published_at": "2026-12-03T22:46:11.690735+00:00",
+      "summary": "Tailscale v1.106 在 WireGuard 隧道中引入后量子密钥交换（post-quantum key exchange），采用混合密钥交换机制，将经典 X25519 与后量子算法（如 ML-KEM）结合，抵御未来量子计算机对现有密钥交换的破解威胁。核心技术亮点在于向后兼容的平滑升级路径、混合密钥协商设计以及在生产级 VPN 产品中的实际落地，而非停留在实验阶段。适用场景包括对长期数据机密性有要求的远程访问、零信任网络和分布式团队组网，尤其适合需要提前应对「先存储后解密」攻击的企业与开发者。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-03T22:46:47.270722+00:00"
+    },
+    {
+      "title": "Laravel for COBOL",
+      "source": "hackernews-top",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "hn_url": "https://news.ycombinator.com/item?id=50748433",
+      "description": "",
+      "hn_score": 339,
+      "comments": 110,
+      "collected_at": "2026-12-03T22:46:11.690735+00:00",
+      "published_at": "2026-12-03T22:46:11.690735+00:00",
+      "summary": "Laravel for COBOL 是一个将现代 PHP 框架 Laravel 的开发范式引入 COBOL 生态的实验性项目，旨在解决传统 COBOL 系统缺乏现代 Web 开发工具链与工程化实践的问题。其核心技术亮点在于为 COBOL 提供类似 Laravel 的路由、ORM 与 MVC 结构，降低遗留系统现代化改造的门槛。适用场景包括银行、保险等仍依赖 COBOL 的企业进行渐进式 Web 化与 API 化改造，对 AI 工程师的直接实用价值有限，但作为跨范式工程化案例具有参考意义。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 5.2,
+      "analyzed_at": "2026-12-03T22:46:48.533575+00:00"
+    },
+    {
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "source": "hackernews-top",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "hn_url": "https://news.ycombinator.com/item?id=50744609",
+      "description": "",
+      "hn_score": 704,
+      "comments": 391,
+      "collected_at": "2026-12-03T22:46:11.690735+00:00",
+      "published_at": "2026-12-03T22:46:11.690735+00:00",
+      "summary": "Cloudflare 宣布将于 2027 年实现全面后量子（post-quantum）加密，即在其全球边缘网络中默认启用抗量子密码算法。该计划解决的是量子计算成熟后现有公钥密码体系（如 RSA、ECC）被破解的风险，属于“先收集、后解密”威胁的前瞻性防御。核心技术亮点在于将后量子密钥交换与签名算法集成到 TLS 及内部服务链路，并推动大规模部署与性能优化。适用场景包括 Web 流量加密、API 安全、零信任架构及对长期数据保密性要求高的企业客户。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "benchmark"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-03T22:46:49.885991+00:00"
+    },
+    {
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+      "source": "hackernews-top",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "hn_url": "https://news.ycombinator.com/item?id=50747624",
+      "description": "",
+      "hn_score": 366,
+      "comments": 127,
+      "collected_at": "2026-12-03T22:46:11.690735+00:00",
+      "published_at": "2026-12-03T22:46:11.690735+00:00",
+      "summary": "MiniMax-M4 是 MiniMax 发布的开源权重、原生多模态 MoE 大模型，旨在以较低推理成本提供统一的多模态理解与生成能力。其核心亮点在于原生多模态架构与 MoE 稀疏激活设计相结合，在保持参数规模的同时显著降低单次推理的算力开销，并开放权重便于社区微调与本地部署。该模型适用于多模态对话、图文理解、内容生成及需要私有化部署的 AI 应用场景，对关注开源多模态基座的工程师具有较高参考价值。",
+      "tags": [
+        "multimodal",
+        "open-source",
+        "large-language-model",
+        "benchmark"
+      ],
+      "score": 7.6,
+      "analyzed_at": "2026-12-03T22:46:51.165018+00:00"
+    },
+    {
+      "title": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
+      "source": "hackernews-top",
+      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+      "hn_url": "https://news.ycombinator.com/item?id=50736151",
+      "description": "",
+      "hn_score": 117,
+      "comments": 74,
+      "collected_at": "2026-12-03T22:46:11.690735+00:00",
+      "published_at": "2026-12-03T22:46:11.690735+00:00",
+      "summary": "一名开发者将1994款Jeep Cherokee与ChatGPT连接，通过车载接口和语音交互让LLM参与驾驶场景。该项目解决老旧车辆缺乏智能交互能力的问题，核心亮点在于硬件改造与API集成，将ChatGPT的语音识别和生成能力嵌入车载系统，实现自然语言控制或对话。技术深度有限，更多是创意DIY，适用场景为复古车智能化改造、车载AI助手原型验证。",
+      "tags": [
+        "large-language-model",
+        "ai-assistant",
+        "tool-use",
+        "developer-tools"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-03T22:46:52.336254+00:00"
+    },
+    {
+      "title": "Redmond WA Police secretly implemented AI mass surveillance",
+      "source": "hackernews-top",
+      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+      "hn_url": "https://news.ycombinator.com/item?id=50752383",
+      "description": "",
+      "hn_score": 145,
+      "comments": 105,
+      "collected_at": "2026-12-03T22:46:11.690735+00:00",
+      "published_at": "2026-12-03T22:46:11.690735+00:00",
+      "summary": "该条目报道美国华盛顿州雷德蒙德市警方秘密部署AI大规模监控系统，涉及对公共空间视频流进行实时人脸识别与行为分析。核心问题在于执法机构未经公开审议即引入高敏感AI监控能力，缺乏透明度与问责机制。技术层面涉及计算机视觉、实时视频分析及边缘推理部署，但条目本身未披露具体模型架构或数据治理细节。适用场景为公共安全监控、隐私合规审查及AI伦理治理讨论，对AI工程师理解监控技术落地边界与合规风险具有参考价值。",
+      "tags": [
+        "multimodal",
+        "benchmark",
+        "open-source"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-03T22:46:53.574997+00:00"
+    },
+    {
+      "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+      "source": "hackernews-top",
+      "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50713045",
+      "description": "",
+      "hn_score": 134,
+      "comments": 42,
+      "collected_at": "2026-12-03T22:46:11.690735+00:00",
+      "published_at": "2026-12-03T22:46:11.690735+00:00",
+      "summary": "该条目讲述斯特勒海牛（Steller's sea cow）作为首个因人类活动而灭绝的海洋哺乳动物的历史事件，属于科学史与生态保护领域的科普内容。它不涉及任何软件技术、算法或工程实践，核心价值在于提供生物灭绝案例与人类活动影响的史料，适合对自然史、物种保护或科学传播感兴趣的读者。对 AI 工程师而言，该内容与日常技术工作无直接关联，仅可作为跨领域知识拓展。",
+      "tags": [
+        "open-source",
+        "benchmark"
+      ],
+      "score": 2.1,
+      "analyzed_at": "2026-12-03T22:46:54.700217+00:00"
+    },
+    {
+      "title": "Launching S3 Wormhole",
+      "source": "hackernews-top",
+      "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50736311",
+      "description": "",
+      "hn_score": 132,
+      "comments": 36,
+      "collected_at": "2026-12-03T22:46:11.690735+00:00",
+      "published_at": "2026-12-03T22:46:11.690735+00:00",
+      "summary": "S3 Wormhole 是一个面向 S3 兼容对象存储的轻量级数据迁移/同步工具，旨在解决跨云或跨区域 S3 存储桶之间高效搬运数据的问题。其核心技术亮点在于利用 S3 原生分片上传与并发传输机制，实现高吞吐、低成本的桶间复制，并可能支持增量同步与断点续传。该工具适用于多云架构下的数据迁移、备份容灾以及跨区域数据分发等场景，对需要频繁操作对象存储的 AI 工程师具有实用价值。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-03T22:46:55.814786+00:00"
+    },
+    {
+      "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+      "source": "hackernews-top",
+      "url": "https://playground.archlang.uk/",
+      "hn_url": "https://news.ycombinator.com/item?id=50706368",
+      "description": "",
+      "hn_score": 169,
+      "comments": 54,
+      "collected_at": "2026-12-03T22:46:11.690735+00:00",
+      "published_at": "2026-12-03T22:46:11.690735+00:00",
+      "summary": "ArchLang 是一个将平面图以代码形式描述并编译输出为 SVG/DXF/PDF 的开源领域特定语言（DSL）项目。它解决传统 CAD 绘图难以版本化、参数化和程序化生成的问题，让建筑平面图可以像代码一样被 diff、复用和自动化构建。核心技术亮点在于自定义语言解析器与多格式渲染后端，将声明式几何描述转换为矢量图形与工程交换格式。适用于建筑方案快速迭代、程序化户型生成、CAD 自动化流水线及设计工具集成等场景。",
+      "tags": [
+        "open-source",
+        "code-generation",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-03T22:46:57.000308+00:00"
+    },
+    {
+      "title": "All software sucks (2007)",
+      "source": "hackernews-top",
+      "url": "https://harmful.cat-v.org/software/",
+      "hn_url": "https://news.ycombinator.com/item?id=50745164",
+      "description": "",
+      "hn_score": 166,
+      "comments": 197,
+      "collected_at": "2026-12-03T22:46:11.690735+00:00",
+      "published_at": "2026-12-03T22:46:11.690735+00:00",
+      "summary": "这是一篇2007年的经典软件工程随笔，核心论点是所有软件都存在缺陷，问题根源在于软件复杂度随规模非线性增长、需求持续变化以及人类认知局限。文章提出通过模块化设计、防御性编程、持续测试与迭代交付来管理而非消除缺陷，强调工程实践中接受不完美并建立容错机制。技术亮点在于以系统化视角剖析软件腐化机制，而非提供具体工具或框架。适用于软件架构设计、代码评审文化建设和工程团队质量意识培养等场景，对AI工程师理解系统可靠性设计仍有参考价值，但缺乏可直接落地的现代技术方案。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2026-12-03T22:46:58.421339+00:00"
+    },
+    {
+      "title": "Mistral Crash Dynamics, aka Crashtral",
+      "source": "hackernews-top",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "hn_url": "https://news.ycombinator.com/item?id=50745806",
+      "description": "",
+      "hn_score": 125,
+      "comments": 10,
+      "collected_at": "2026-12-03T22:46:11.690735+00:00",
+      "published_at": "2026-12-03T22:46:11.690735+00:00",
+      "summary": "该条目讨论 Mistral 模型在推理或训练过程中出现的崩溃动力学（Crash Dynamics），即模型输出异常、服务不稳定或性能骤降的现象。它试图解释这些崩溃的触发条件与内在机制，帮助工程师理解模型鲁棒性边界。核心技术亮点在于对崩溃模式进行系统化归因，可能涉及量化误差、长上下文退化或采样策略缺陷。适用场景包括模型部署稳定性评估、推理服务运维以及鲁棒性测试。",
+      "tags": [
+        "large-language-model",
+        "benchmark",
+        "open-source",
+        "reasoning"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-03T22:46:59.597516+00:00"
+    },
+    {
+      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "source": "hackernews-top",
+      "url": "https://github.com/giovantenne/nixorium",
+      "hn_url": "https://news.ycombinator.com/item?id=50746009",
+      "description": "",
+      "hn_score": 109,
+      "comments": 39,
+      "collected_at": "2026-12-03T22:46:11.690735+00:00",
+      "published_at": "2026-12-03T22:46:11.690735+00:00",
+      "summary": "Nixorium 是一个基于 NixOS 的集群/设备群管理工具，作者在其学校实验室日常使用。它解决多台 NixOS 机器配置分发、状态一致性与批量运维的问题，核心亮点是声明式配置管理、可复现部署与轻量级 fleet 编排，适合教育机构、小型 IT 团队及需要可复现基础设施的运维场景。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-03T22:47:00.648507+00:00"
+    },
+    {
+      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "source": "hackernews-top",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "hn_url": "https://news.ycombinator.com/item?id=50742379",
+      "description": "",
+      "hn_score": 245,
+      "comments": 80,
+      "collected_at": "2026-12-03T22:46:11.690735+00:00",
+      "published_at": "2026-12-03T22:46:11.690735+00:00",
+      "summary": "misa77 是一个开源压缩/解压工具，宣称解压速度最高可达 zstd 的 3 倍，同时压缩率更优。它针对数据密集型场景中解压吞吐成为瓶颈的问题，通过优化解压算法路径与数据布局实现性能提升。核心技术亮点在于在保持甚至改善压缩比的前提下显著提高解压速度，对读多写少的负载尤为有利。适用场景包括日志处理、数据库存储、备份恢复及大数据管道等需要高频解压的工程环境。",
+      "tags": [
+        "open-source",
+        "benchmark",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-03T22:47:01.875219+00:00"
+    },
+    {
+      "title": "I wish we’d stop talking about how we’re going to cure cancer",
+      "source": "hackernews-top",
+      "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+      "hn_url": "https://news.ycombinator.com/item?id=50744748",
+      "description": "",
+      "hn_score": 1219,
+      "comments": 734,
+      "collected_at": "2026-12-03T22:46:11.690735+00:00",
+      "published_at": "2026-12-03T22:46:11.690735+00:00",
+      "summary": "该条目是 Hacker News 上一篇高热度观点文章，讨论为何应停止空谈\"治愈癌症\"的宏大叙事。文章指出，笼统的\"cure cancer\"口号掩盖了癌症作为数百种异质性疾病的复杂性，导致公众预期错位、科研资源分配失真，并削弱对渐进式临床进展的认可。核心论点在于呼吁以更精确的疾病分类、可衡量的阶段性目标（如特定癌种的五年生存率、早筛技术落地）替代口号式承诺，强调转化医学与真实世界证据的价值。适用场景为科研传播、生物医学政策讨论及 AI 医疗方向从业者理解领域话语体系。",
+      "tags": [
+        "open-source",
+        "benchmark",
+        "reasoning"
+      ],
+      "score": 4.2,
+      "analyzed_at": "2026-12-03T22:47:03.427437+00:00"
+    },
+    {
+      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+      "source": "hackernews-top",
+      "url": "https://www.grilled.media/feed-a-bee/",
+      "hn_url": "https://news.ycombinator.com/item?id=50746447",
+      "description": "",
+      "hn_score": 478,
+      "comments": 147,
+      "collected_at": "2026-12-03T22:46:11.690735+00:00",
+      "published_at": "2026-12-03T22:46:11.690735+00:00",
+      "summary": "该条目报道拜耳公司'Feed a Bee'公益营销活动被用于游说反对蜜蜂保护法规，揭示企业以环保名义进行政策干预的公关策略。核心问题在于企业社会责任（CSR）与公共政策之间的利益冲突，以及如何识别'绿色洗白'（greenwashing）行为。技术亮点不涉及AI或工程技术，而是通过调查性报道与公开文件分析，追踪企业资金流向与政策游说路径。适用场景包括科技伦理讨论、企业透明度评估、政策监管研究，以及AI工程师在评估合作方或数据来源时的背景调查参考。",
+      "tags": [
+        "open-source",
+        "benchmark",
+        "workflow-automation"
+      ],
+      "score": 3.2,
+      "analyzed_at": "2026-12-03T22:47:04.677374+00:00"
+    },
+    {
+      "title": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
+      "source": "hackernews-top",
+      "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
+      "hn_url": "https://news.ycombinator.com/item?id=50747415",
+      "description": "",
+      "hn_score": 278,
+      "comments": 195,
+      "collected_at": "2026-12-03T22:46:11.690735+00:00",
+      "published_at": "2026-12-03T22:46:11.690735+00:00",
+      "summary": "Adobe 宣布停止支持 Acrobat Pro 2020 永久授权版本，用户将无法获得安全更新与技术支持，需转向订阅制 Creative Cloud。该条目本身不涉及 AI 技术，核心议题是商业软件授权模式从永久买断向订阅制的迁移，以及由此带来的长期成本、合规与数据安全风险。技术亮点在于引发对软件生命周期管理、离线部署与替代方案（如开源 PDF 工具链）的讨论。适用场景为关注企业软件采购策略、IT 资产管理与文档处理工具选型的工程师与决策者。",
+      "tags": [
+        "developer-tools",
+        "workflow-automation",
+        "open-source"
+      ],
+      "score": 3.5,
+      "analyzed_at": "2026-12-03T22:47:05.959468+00:00"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-03-013",
+  "title": "Launching S3 Wormhole",
+  "source": "hackernews-top",
+  "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+  "summary": "S3 Wormhole 是一个面向 S3 兼容对象存储的轻量级数据迁移/同步工具，旨在解决跨云或跨区域 S3 存储桶之间高效搬运数据的问题。其核心技术亮点在于利用 S3 原生分片上传与并发传输机制，实现高吞吐、低成本的桶间复制，并可能支持增量同步与断点续传。该工具适用于多云架构下的数据迁移、备份容灾以及跨区域数据分发等场景，对需要频繁操作对象存储的 AI 工程师具有实用价值。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-03T22:46:11.690735+00:00",
+  "analyzed_at": "2026-12-03T22:46:55.814786+00:00",
+  "organized_at": "2026-12-03T22:47:06.011192+00:00",
+  "status": "published"
+}

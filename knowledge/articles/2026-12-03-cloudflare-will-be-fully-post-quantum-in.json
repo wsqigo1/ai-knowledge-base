@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-03-009",
+  "title": "Cloudflare will be fully post-quantum in 2027",
+  "source": "hackernews-top",
+  "url": "https://blog.cloudflare.com/project-quantum-leap/",
+  "summary": "Cloudflare 宣布将于 2027 年实现全面后量子（post-quantum）加密，即在其全球边缘网络中默认启用抗量子密码算法。该计划解决的是量子计算成熟后现有公钥密码体系（如 RSA、ECC）被破解的风险，属于“先收集、后解密”威胁的前瞻性防御。核心技术亮点在于将后量子密钥交换与签名算法集成到 TLS 及内部服务链路，并推动大规模部署与性能优化。适用场景包括 Web 流量加密、API 安全、零信任架构及对长期数据保密性要求高的企业客户。",
+  "tags": [
+    "developer-tools",
+    "open-source",
+    "benchmark"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-03T22:46:11.690735+00:00",
+  "analyzed_at": "2026-12-03T22:46:49.885991+00:00",
+  "organized_at": "2026-12-03T22:47:06.011192+00:00",
+  "status": "published"
+}

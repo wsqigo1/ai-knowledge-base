@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-03-006",
+  "title": "How Far Behind Are Open-Weight Models?",
+  "source": "hackernews-top",
+  "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+  "summary": "该条目讨论开源权重模型（open-weight models）与闭源前沿模型之间的能力差距。核心问题在于：开源模型是否已追平商业模型，以及差距体现在哪些维度。文章通过基准对比与实测分析，量化了开源模型在推理、代码、多语言等任务上的落后程度，并探讨了差距缩小趋势与影响因素（如训练数据、算力、对齐策略）。技术亮点在于提供可复现的对比框架与分维度差距评估，而非单一总分。适用场景包括模型选型、开源生态评估、AI 基础设施投资决策与研究者追踪前沿进展。",
+  "tags": [
+    "large-language-model",
+    "benchmark",
+    "open-source",
+    "reasoning"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-03T22:46:11.690735+00:00",
+  "analyzed_at": "2026-12-03T22:46:44.674558+00:00",
+  "organized_at": "2026-12-03T22:47:06.011192+00:00",
+  "status": "published"
+}

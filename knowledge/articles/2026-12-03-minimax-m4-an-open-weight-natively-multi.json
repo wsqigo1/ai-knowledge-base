@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-03-010",
+  "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+  "source": "hackernews-top",
+  "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+  "summary": "MiniMax-M4 是 MiniMax 发布的开源权重、原生多模态 MoE 大模型，旨在以较低推理成本提供统一的多模态理解与生成能力。其核心亮点在于原生多模态架构与 MoE 稀疏激活设计相结合，在保持参数规模的同时显著降低单次推理的算力开销，并开放权重便于社区微调与本地部署。该模型适用于多模态对话、图文理解、内容生成及需要私有化部署的 AI 应用场景，对关注开源多模态基座的工程师具有较高参考价值。",
+  "tags": [
+    "multimodal",
+    "open-source",
+    "large-language-model",
+    "benchmark"
+  ],
+  "score": 7.6,
+  "collected_at": "2026-12-03T22:46:11.690735+00:00",
+  "analyzed_at": "2026-12-03T22:46:51.165018+00:00",
+  "organized_at": "2026-12-03T22:47:06.011192+00:00",
+  "status": "published"
+}

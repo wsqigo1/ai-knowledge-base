@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-03-002",
+  "title": "JamesDimachkie/make-the-film",
+  "source": "github-trending",
+  "url": "https://github.com/JamesDimachkie/make-the-film",
+  "summary": "该项目是面向 coding agent 的 Agent skill，让 Claude Code、Codex、Cursor 等编码代理根据开放式 brief 自动制作短片与动态影像，并实现画面与声音同步。它解决的是 AI 生成视频中音画脱节、缺乏可复用工作流的问题，把分镜、素材生成、音轨对齐等步骤封装为 agent 可调用的技能。核心技术亮点在于以 skill 形式将创意编码流程结构化，依托 agent 的 tool-use 能力编排多模态生成与时间轴同步。适用场景包括短视频创作、动态设计原型、创意编码教学及 agent 工作流自动化演示。",
+  "tags": [
+    "agent",
+    "multimodal",
+    "tool-use",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-03T22:46:11.458378+00:00",
+  "analyzed_at": "2026-12-03T22:46:25.702293+00:00",
+  "organized_at": "2026-12-03T22:47:06.011192+00:00",
+  "status": "published"
+}

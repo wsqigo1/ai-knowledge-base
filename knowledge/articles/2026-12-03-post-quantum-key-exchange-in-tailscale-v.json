@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-03-008",
+  "title": "Post-quantum key exchange in Tailscale v1.106",
+  "source": "hackernews-top",
+  "url": "https://tailscale.com/blog/pqc-key-exchange",
+  "summary": "Tailscale v1.106 在 WireGuard 隧道中引入后量子密钥交换（post-quantum key exchange），采用混合密钥交换机制，将经典 X25519 与后量子算法（如 ML-KEM）结合，抵御未来量子计算机对现有密钥交换的破解威胁。核心技术亮点在于向后兼容的平滑升级路径、混合密钥协商设计以及在生产级 VPN 产品中的实际落地，而非停留在实验阶段。适用场景包括对长期数据机密性有要求的远程访问、零信任网络和分布式团队组网，尤其适合需要提前应对「先存储后解密」攻击的企业与开发者。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-03T22:46:11.690735+00:00",
+  "analyzed_at": "2026-12-03T22:46:47.270722+00:00",
+  "organized_at": "2026-12-03T22:47:06.011192+00:00",
+  "status": "published"
+}

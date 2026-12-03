@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-03-017",
+  "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+  "source": "hackernews-top",
+  "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+  "summary": "misa77 是一个开源压缩/解压工具，宣称解压速度最高可达 zstd 的 3 倍，同时压缩率更优。它针对数据密集型场景中解压吞吐成为瓶颈的问题，通过优化解压算法路径与数据布局实现性能提升。核心技术亮点在于在保持甚至改善压缩比的前提下显著提高解压速度，对读多写少的负载尤为有利。适用场景包括日志处理、数据库存储、备份恢复及大数据管道等需要高频解压的工程环境。",
+  "tags": [
+    "open-source",
+    "benchmark",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-03T22:46:11.690735+00:00",
+  "analyzed_at": "2026-12-03T22:47:01.875219+00:00",
+  "organized_at": "2026-12-03T22:47:06.011192+00:00",
+  "status": "published"
+}
