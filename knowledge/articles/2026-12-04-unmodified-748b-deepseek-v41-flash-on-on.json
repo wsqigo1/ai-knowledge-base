@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-04-009",
+  "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+  "source": "hackernews-top",
+  "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+  "summary": "该条目讨论在单张 RTX 4090（24GB 显存）上运行未经修改的 748B 参数 DeepSeek-v4.1-Flash 模型，核心挑战在于显存容量与模型规模之间的巨大鸿沟。技术亮点可能涉及模型量化、CPU/GPU 混合推理、内存映射或分页加载等策略，使超大模型在消费级硬件上可运行。适用场景包括个人开发者本地部署超大模型、低成本推理实验及边缘设备上的大模型可行性验证。",
+  "tags": [
+    "large-language-model",
+    "open-source",
+    "benchmark",
+    "developer-tools"
+  ],
+  "score": 7.5,
+  "collected_at": "2026-12-04T11:59:33.338088+00:00",
+  "analyzed_at": "2026-12-04T12:00:34.017519+00:00",
+  "organized_at": "2026-12-04T12:00:59.355474+00:00",
+  "status": "published"
+}

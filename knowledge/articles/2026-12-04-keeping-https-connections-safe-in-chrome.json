@@ -1,0 +1,16 @@
+{
+  "id": "kb-2026-12-04-005",
+  "title": "Keeping HTTPS Connections Safe in Chrome",
+  "source": "hackernews-top",
+  "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+  "summary": "Chrome 团队关于 HTTPS 连接安全机制的技术说明，聚焦浏览器如何验证与维护 TLS 连接的安全性。文章剖析证书验证、连接状态判定及潜在降级风险的处理逻辑，并介绍 Chrome 在 HTTPS 连接保护上的工程实践与防御策略。核心技术亮点在于对连接安全边界的系统性梳理与浏览器侧防护设计。适用于 Web 安全工程师、浏览器开发者及关注传输层安全的后端研发人员参考。",
+  "tags": [
+    "developer-tools",
+    "open-source"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-04T11:59:33.338088+00:00",
+  "analyzed_at": "2026-12-04T12:00:17.522290+00:00",
+  "organized_at": "2026-12-04T12:00:59.355474+00:00",
+  "status": "published"
+}

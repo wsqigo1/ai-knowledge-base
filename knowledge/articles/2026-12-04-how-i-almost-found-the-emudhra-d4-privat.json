@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-04-004",
+  "title": "How I almost found the eMudhra d=4 Private Key",
+  "source": "hackernews-top",
+  "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+  "summary": "该文章记录作者尝试通过分析 eMudhra 证书链中 d=4 的 RSA 私钥参数，探索弱密钥生成漏洞的实践过程。核心在于利用 RSA 模数分解与私钥指数 d 的数学特性，结合证书透明度日志和公开数据，尝试还原私钥。技术亮点包括对 d 值异常小的私钥进行可行性分析，以及使用数论方法（如 Wiener 攻击变体）进行攻击模拟。适用场景为密码学安全审计、PKI 漏洞研究和证书链安全评估，对 AI 工程师在安全相关模型或数据隐私场景有间接参考价值。",
+  "tags": [
+    "open-source",
+    "benchmark",
+    "developer-tools"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-04T11:59:33.338088+00:00",
+  "analyzed_at": "2026-12-04T12:00:14.370846+00:00",
+  "organized_at": "2026-12-04T12:00:59.355474+00:00",
+  "status": "published"
+}

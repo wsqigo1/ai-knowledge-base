@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-04-010",
+  "title": "Qwen4-35B-A3B",
+  "source": "hackernews-top",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "summary": "Qwen4-35B-A3B 是阿里通义千问系列的新一代开源大语言模型，采用 35B 总参数、A3B 激活参数（推测为 MoE 稀疏架构，每次推理仅激活约 3B 参数）。它主要解决大模型在推理成本与能力之间难以兼顾的问题：通过稀疏激活在保持较强能力的同时大幅降低显存占用与推理延迟，使中等规模部署更可行。核心技术亮点在于 MoE 架构带来的高参数效率与推理经济性，适合本地化部署、成本敏感型应用、Agent 与工具调用等场景，也便于社区进行 fine-tuning 与二次开发。",
+  "tags": [
+    "large-language-model",
+    "open-source",
+    "reasoning",
+    "agent",
+    "fine-tuning"
+  ],
+  "score": 7.5,
+  "collected_at": "2026-12-04T11:59:33.338088+00:00",
+  "analyzed_at": "2026-12-04T12:00:39.235732+00:00",
+  "organized_at": "2026-12-04T12:00:59.355474+00:00",
+  "status": "published"
+}
