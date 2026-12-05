@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-05-020",
+  "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+  "source": "hackernews-top",
+  "url": "https://github.com/weavon/weavon",
+  "summary": "Weavon 是 Rust 重写的 Pandoc 兼容文档转换工具，实现 99.93% 的 Pandoc 功能覆盖，体积仅 9.3 MB，转换速度提升 15-50 倍，并支持无需 TeX 环境直接生成 PDF。它解决了原版 Pandoc 依赖 Haskell 运行时、体积庞大、PDF 输出需安装 TeX 发行版等痛点。核心技术亮点包括 Rust 高性能实现、高兼容性解析器与内置 PDF 渲染后端。适用于文档流水线、CI/CD 中的格式转换、以及需要轻量级部署的文档处理场景。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "workflow-automation",
+    "benchmark"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-05T05:08:07.831354+00:00",
+  "analyzed_at": "2026-12-05T05:09:03.783399+00:00",
+  "organized_at": "2026-12-05T05:09:03.902526+00:00",
+  "status": "published"
+}

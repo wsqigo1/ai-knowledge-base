@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-05-019",
+  "title": "An OS with no threads: The Actor Model",
+  "source": "hackernews-top",
+  "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+  "summary": "该文章探讨以 Actor Model 构建无操作系统线程的运行时，核心是用轻量级 actor 替代传统线程模型，通过消息传递实现并发，避免共享内存锁竞争与线程调度开销。技术亮点在于将并发原语下沉到 OS/运行时层，actor 间隔离、异步消息驱动，天然适配分布式与容错场景。对 AI 工程师而言，其价值在于为 agent 系统、多智能体协作与高并发推理服务提供并发架构参考，尤其适合需要大量独立任务并行、状态隔离的 LLM 应用后端设计。",
+  "tags": [
+    "multi-agent",
+    "agent",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 7.0,
+  "collected_at": "2026-12-05T05:08:07.831354+00:00",
+  "analyzed_at": "2026-12-05T05:09:00.982514+00:00",
+  "organized_at": "2026-12-05T05:09:03.902526+00:00",
+  "status": "published"
+}

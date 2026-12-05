@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-05-008",
+  "title": "xikhar/pixelcore",
+  "source": "github-trending",
+  "url": "https://github.com/xikhar/pixelcore",
+  "summary": "pixelcore 是一个面向 AI Agent 的 Skill，用于生成像素风游戏与动画，以 JavaScript 实现。它解决的是通用 LLM 在像素艺术创作中缺乏结构化生成能力的问题：通过封装像素网格、调色板、精灵帧与动画序列等约束，让 Agent 能稳定产出可直接用于游戏引擎的资产。核心技术亮点在于将像素艺术规则（如有限色板、整数坐标、帧对齐）编码为 Agent 可调用的工具接口，降低生成结果的随机性与不可用性。适用场景包括独立游戏原型快速迭代、像素动画素材批量生成、以及游戏开发工作流中的 AI 辅助资产管线。",
+  "tags": [
+    "agent",
+    "code-generation",
+    "developer-tools",
+    "open-source",
+    "multimodal"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-05T05:08:07.642757+00:00",
+  "analyzed_at": "2026-12-05T05:08:34.402699+00:00",
+  "organized_at": "2026-12-05T05:09:03.902526+00:00",
+  "status": "published"
+}

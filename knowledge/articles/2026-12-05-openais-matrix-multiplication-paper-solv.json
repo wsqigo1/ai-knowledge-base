@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-05-013",
+  "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+  "source": "hackernews-top",
+  "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+  "summary": "该条目讨论OpenAI关于矩阵乘法（matrix multiplication）的研究论文，指出其实际解决了一个更难的计算机科学问题。矩阵乘法是深度学习训练与推理的核心计算瓶颈，传统算法复杂度长期停留在O(n^2.81)量级。该工作可能涉及算法复杂度理论或硬件协同优化层面的突破，而非单纯的工程加速。核心技术亮点在于将矩阵乘法问题与更广泛的计算机科学难题（如组合优化或计算复杂性）建立联系，可能为AI训练效率带来理论级改进。适用场景包括大规模模型训练加速、高性能计算库设计以及算法理论研究。",
+  "tags": [
+    "benchmark",
+    "reasoning",
+    "open-source"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-05T05:08:07.831354+00:00",
+  "analyzed_at": "2026-12-05T05:08:45.577951+00:00",
+  "organized_at": "2026-12-05T05:09:03.902526+00:00",
+  "status": "published"
+}

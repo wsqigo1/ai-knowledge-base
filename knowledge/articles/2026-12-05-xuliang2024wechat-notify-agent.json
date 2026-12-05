@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-05-002",
+  "title": "xuliang2024/wechat-notify-agent",
+  "source": "github-trending",
+  "url": "https://github.com/xuliang2024/wechat-notify-agent",
+  "summary": "wechat-notify-agent 是一个自托管的微信/企业微信通知推送网关，定位为 Server酱、PushPlus 的开源替代方案。它解决 AI Agent 与 Claude Code 等编码工具在运行过程中无法便捷触达个人微信的问题，通过一条 HTTP 请求即可将消息推送到微信。核心技术亮点在于自托管架构、Docker 部署支持，并针对 AI Agent 场景做了适配，可作为工具调用链中的通知节点。适用场景包括 Claude Code、Cursor、Codex 等 AI 编码工作流的任务完成提醒、长任务状态推送，以及个人自建轻量消息通知服务。",
+  "tags": [
+    "agent",
+    "tool-use",
+    "developer-tools",
+    "workflow-automation",
+    "open-source"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-05T05:08:07.642757+00:00",
+  "analyzed_at": "2026-12-05T05:08:21.169894+00:00",
+  "organized_at": "2026-12-05T05:09:03.902526+00:00",
+  "status": "published"
+}

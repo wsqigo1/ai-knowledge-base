@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-05-015",
+  "title": "Claude still falls for old jailbreak exploits",
+  "source": "hackernews-top",
+  "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+  "summary": "该 HN 热帖讨论 Claude 模型仍会被旧式 jailbreak 攻击绕过，揭示当前 LLM 安全对齐的脆弱性。问题核心在于：尽管厂商持续迭代安全训练，历史 jailbreak prompt 依然有效，说明防御机制存在泛化不足。技术亮点在于通过复现旧攻击验证模型鲁棒性边界，为红队测试与安全评估提供实证。适用场景包括 LLM 安全研究、对齐训练评估、企业部署前的越狱风险审计，以及 prompt-engineering 中的防御策略设计。",
+  "tags": [
+    "large-language-model",
+    "prompt-engineering",
+    "benchmark",
+    "ai-assistant"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-05T05:08:07.831354+00:00",
+  "analyzed_at": "2026-12-05T05:08:49.870423+00:00",
+  "organized_at": "2026-12-05T05:09:03.902526+00:00",
+  "status": "published"
+}

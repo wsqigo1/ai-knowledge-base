@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-05-018",
+  "title": "The spectrum between coding and vibe coding",
+  "source": "hackernews-top",
+  "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+  "summary": "该文章探讨了从传统编码到「vibe coding」（依赖自然语言与AI协作、弱化显式代码结构的开发方式）之间的连续谱系，试图为AI辅助软件开发提供一套定位框架。它解决的核心问题是：工程师在引入LLM编码助手时，缺乏对「人机分工程度」的清晰认知，容易在过度依赖与完全手写之间摇摆。技术亮点在于将开发模式按控制权、可验证性、调试成本等维度分层，帮助团队判断何种任务适合agent式生成、何种仍需人工主导。适用场景包括AI编程工具选型、团队工程规范制定，以及评估code-generation工作流的风险边界。",
+  "tags": [
+    "code-generation",
+    "developer-tools",
+    "ai-assistant",
+    "workflow-automation",
+    "large-language-model"
+  ],
+  "score": 7.0,
+  "collected_at": "2026-12-05T05:08:07.831354+00:00",
+  "analyzed_at": "2026-12-05T05:08:59.600288+00:00",
+  "organized_at": "2026-12-05T05:09:03.902526+00:00",
+  "status": "published"
+}

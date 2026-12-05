@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-05-011",
+  "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+  "source": "hackernews-top",
+  "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+  "summary": "该条目介绍如何查找并升级 SSH 与 PGP 密钥，采用 P-256、ED25519 和 Curve25519 等现代椭圆曲线算法。它解决旧密钥（如 RSA）安全性不足、算法过时的问题，核心亮点是给出从发现现有密钥到生成、替换、分发新密钥的实操流程，并对比不同曲线在兼容性与性能上的取舍。适用场景包括开发者与运维人员加固服务器访问、代码签名及加密通信的密钥管理。",
+  "tags": [
+    "developer-tools",
+    "open-source",
+    "workflow-automation"
+  ],
+  "score": 6.4,
+  "collected_at": "2026-12-05T05:08:07.831354+00:00",
+  "analyzed_at": "2026-12-05T05:08:42.851448+00:00",
+  "organized_at": "2026-12-05T05:09:03.902526+00:00",
+  "status": "published"
+}

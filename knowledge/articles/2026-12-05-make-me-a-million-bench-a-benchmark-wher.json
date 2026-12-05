@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-05-012",
+  "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+  "source": "hackernews-top",
+  "url": "https://andonlabs.com/evals/mmm-bench",
+  "summary": "Make Me a Million-Bench 是一个让 AI 在真实世界中自主构建公司并追求盈利的 benchmark，旨在评估 LLM 在开放环境下的长期规划、工具调用与商业决策能力。它解决了现有 benchmark 多局限于静态任务、缺乏真实世界反馈与多轮经济约束的问题。核心技术亮点在于将 AI agent 置于真实市场环境（如注册公司、运营业务、处理财务），以实际盈利作为可量化指标，并可能结合多-agent 协作与 tool-use 评估。适用场景包括 AI agent 能力评测、自主商业流程研究以及 LLM 在复杂开放任务中的鲁棒性分析。",
+  "tags": [
+    "benchmark",
+    "agent",
+    "multi-agent",
+    "tool-use",
+    "large-language-model"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-05T05:08:07.831354+00:00",
+  "analyzed_at": "2026-12-05T05:08:44.187449+00:00",
+  "organized_at": "2026-12-05T05:09:03.902526+00:00",
+  "status": "published"
+}

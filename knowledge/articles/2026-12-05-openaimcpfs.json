@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-05-005",
+  "title": "openai/mcpfs",
+  "source": "github-trending",
+  "url": "https://github.com/openai/mcpfs",
+  "summary": "openai/mcpfs 是 OpenAI 官方开源的 MCP（Model Context Protocol）文件系统工具集，用 Rust 实现。它解决 LLM Agent 在本地文件系统上安全、结构化读写的问题，为 MCP 生态提供标准化的文件操作接口。核心技术亮点在于用 Rust 构建高性能、内存安全的 MCP server，将文件系统能力以工具形式暴露给支持 MCP 的 AI 客户端，降低 Agent 接入本地文件的集成成本。适用场景包括 AI 编程助手、本地知识库检索、Agent 工作流中的文件读写自动化，以及需要 MCP 协议对接文件系统的开发者工具链。",
+  "tags": [
+    "mcp",
+    "tool-use",
+    "agent",
+    "open-source",
+    "developer-tools"
+  ],
+  "score": 7.4,
+  "collected_at": "2026-12-05T05:08:07.642757+00:00",
+  "analyzed_at": "2026-12-05T05:08:30.225733+00:00",
+  "organized_at": "2026-12-05T05:09:03.902526+00:00",
+  "status": "published"
+}
