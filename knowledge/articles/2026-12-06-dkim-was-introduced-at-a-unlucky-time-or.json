@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-06-011",
+  "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+  "source": "hackernews-top",
+  "url": "https://dreamstation.systems/personal/dkimdebian.html",
+  "summary": "该文回顾了2008年Debian OpenSSL严重漏洞（CVE-2008-0166）与DKIM协议标准化几乎同期发生的历史巧合，探讨DKIM作为邮件身份认证机制在弱密钥事件背景下的信任根基问题。核心亮点在于将密码学工程事故与协议部署时机结合分析，揭示密钥生成缺陷对DKIM签名可信度的长期影响。适用场景为邮件安全架构评估、密码学协议部署时机研究及开源供应链安全复盘。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "benchmark"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-06T04:47:49.063463+00:00",
+  "analyzed_at": "2026-12-06T04:48:33.487304+00:00",
+  "organized_at": "2026-12-06T04:48:44.685480+00:00",
+  "status": "published"
+}

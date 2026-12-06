@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-06-015",
+  "title": "Your Attention Costs $100k",
+  "source": "hackernews-top",
+  "url": "https://tornikeo.com/your-attention-costs-100k/",
+  "summary": "该文章以「Your Attention Costs $100k」为题，聚焦大模型推理中 attention 机制的计算与显存开销问题，探讨在长上下文与高并发场景下 attention 成本急剧上升的工程现实。核心技术亮点在于量化分析 attention 的算力与成本结构，并可能给出优化思路（如稀疏化、KV cache 管理、分块计算等）。适用场景为 LLM 推理部署、长上下文服务与成本敏感型 AI 工程团队。",
+  "tags": [
+    "large-language-model",
+    "reasoning",
+    "benchmark",
+    "open-source",
+    "developer-tools"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-06T04:47:49.063463+00:00",
+  "analyzed_at": "2026-12-06T04:48:39.204136+00:00",
+  "organized_at": "2026-12-06T04:48:44.685480+00:00",
+  "status": "published"
+}

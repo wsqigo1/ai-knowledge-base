@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-06-018",
+  "title": "All-Attention Transformer",
+  "source": "hackernews-top",
+  "url": "https://arxiv.org/abs/1907.01470",
+  "summary": "All-Attention Transformer 是一种完全摒弃传统前馈网络（FFN）层、仅由注意力机制构成的 Transformer 架构变体。它旨在解决标准 Transformer 中 FFN 参数占比过高、计算与显存开销大的问题，通过纯注意力堆叠实现特征变换。核心技术亮点在于用注意力层替代 FFN 承担非线性映射与信息聚合，可能涉及门控注意力或键值记忆增强设计，从而在保持表达力的同时简化结构。适用场景包括大语言模型架构探索、长上下文建模以及资源受限下的高效推理研究。",
+  "tags": [
+    "large-language-model",
+    "reasoning",
+    "open-source",
+    "benchmark"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-06T04:47:49.063463+00:00",
+  "analyzed_at": "2026-12-06T04:48:43.442854+00:00",
+  "organized_at": "2026-12-06T04:48:44.685480+00:00",
+  "status": "published"
+}

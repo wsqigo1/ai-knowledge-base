@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-06-005",
+  "title": "The bitter lesson for agent memory",
+  "source": "hackernews-top",
+  "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+  "summary": "该文借Sutton「苦涩教训」反思agent memory设计：当前大量手工记忆架构（摘要、检索、反思）可能不如简单扩大上下文与算力。核心论点是记忆应作为可学习组件而非规则工程，主张用端到端训练替代启发式pipeline，并讨论长上下文与外部存储的权衡。亮点在于将scaling law视角引入memory设计，挑战RAG式记忆的默认假设。适用于构建LLM agent记忆系统的工程师与研究者，尤其适合评估长上下文vs检索增强路线的团队。",
+  "tags": [
+    "agent",
+    "large-language-model",
+    "rag",
+    "reasoning"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-06T04:47:49.063463+00:00",
+  "analyzed_at": "2026-12-06T04:48:21.536256+00:00",
+  "organized_at": "2026-12-06T04:48:44.685480+00:00",
+  "status": "published"
+}

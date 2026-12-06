@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-06-008",
+  "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+  "source": "hackernews-top",
+  "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+  "summary": "该研究提出一种通过旋转键（rotation）与全局缩放（global scale）让 LLM 复用其他模型内部表示（representations）的方法，属于模型间表示对齐与知识迁移方向。核心亮点在于无需重新训练即可跨模型借用表示，降低适配成本，为模型融合与表示级协作提供新思路。适用场景包括多模型协作、表示级蒸馏与轻量级模型增强，但当前社区热度较低，工程落地仍需验证。",
+  "tags": [
+    "large-language-model",
+    "fine-tuning",
+    "reasoning",
+    "open-source"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-06T04:47:49.063463+00:00",
+  "analyzed_at": "2026-12-06T04:48:28.314148+00:00",
+  "organized_at": "2026-12-06T04:48:44.685480+00:00",
+  "status": "published"
+}

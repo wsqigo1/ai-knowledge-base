@@ -1,7 +1,278 @@
 {
   "updated_at": "2026-05-03T10:00:00Z",
-  "total_count": 3377,
+  "total_count": 3395,
   "entries": [
+    {
+      "id": "kb-2026-12-06-001",
+      "title": "ibelick/skills",
+      "source": "github-trending",
+      "url": "https://github.com/ibelick/skills",
+      "file": "2026-12-06-ibelickskills.json",
+      "tags": [
+        "agent",
+        "prompt-engineering",
+        "tool-use",
+        "developer-tools",
+        "open-source"
+      ],
+      "score": 6.4,
+      "organized_at": "2026-12-06T04:48:44.685480+00:00"
+    },
+    {
+      "id": "kb-2026-12-06-002",
+      "title": "xintu1314/screenbench",
+      "source": "github-trending",
+      "url": "https://github.com/xintu1314/screenbench",
+      "file": "2026-12-06-xintu1314screenbench.json",
+      "tags": [
+        "mcp",
+        "developer-tools",
+        "code-generation",
+        "ai-assistant",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-06T04:48:44.685480+00:00"
+    },
+    {
+      "id": "kb-2026-12-06-003",
+      "title": "suki052/unspoken-heart",
+      "source": "github-trending",
+      "url": "https://github.com/suki052/unspoken-heart",
+      "file": "2026-12-06-suki052unspoken-heart.json",
+      "tags": [
+        "agent",
+        "large-language-model",
+        "ai-assistant",
+        "open-source"
+      ],
+      "score": 6.4,
+      "organized_at": "2026-12-06T04:48:44.685480+00:00"
+    },
+    {
+      "id": "kb-2026-12-06-004",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "source": "hackernews-top",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "file": "2026-12-06-joint-statement-from-anthropic-and-opena.json",
+      "tags": [
+        "large-language-model",
+        "benchmark",
+        "reasoning",
+        "open-source"
+      ],
+      "score": 7.2,
+      "organized_at": "2026-12-06T04:48:44.685480+00:00"
+    },
+    {
+      "id": "kb-2026-12-06-005",
+      "title": "The bitter lesson for agent memory",
+      "source": "hackernews-top",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "file": "2026-12-06-the-bitter-lesson-for-agent-memory.json",
+      "tags": [
+        "agent",
+        "large-language-model",
+        "rag",
+        "reasoning"
+      ],
+      "score": 7.2,
+      "organized_at": "2026-12-06T04:48:44.685480+00:00"
+    },
+    {
+      "id": "kb-2026-12-06-006",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "source": "hackernews-top",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "file": "2026-12-06-mai-transcribe-25-the-new-frontier-of-sp.json",
+      "tags": [
+        "multimodal",
+        "benchmark",
+        "ai-assistant",
+        "developer-tools"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-06T04:48:44.685480+00:00"
+    },
+    {
+      "id": "kb-2026-12-06-007",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "source": "hackernews-top",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "file": "2026-12-06-i-gave-claude-a-100-drone-and-some-instr.json",
+      "tags": [
+        "agent",
+        "tool-use",
+        "large-language-model",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-06T04:48:44.685480+00:00"
+    },
+    {
+      "id": "kb-2026-12-06-008",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "source": "hackernews-top",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "file": "2026-12-06-platos-key-a-rotation-and-a-global-scale.json",
+      "tags": [
+        "large-language-model",
+        "fine-tuning",
+        "reasoning",
+        "open-source"
+      ],
+      "score": 6.2,
+      "organized_at": "2026-12-06T04:48:44.685480+00:00"
+    },
+    {
+      "id": "kb-2026-12-06-009",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "source": "hackernews-top",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "file": "2026-12-06-openssh-switch-default-key-type-generate.json",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.2,
+      "organized_at": "2026-12-06T04:48:44.685480+00:00"
+    },
+    {
+      "id": "kb-2026-12-06-010",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "source": "hackernews-top",
+      "url": "https://mistral.ai/products/vibe/",
+      "file": "2026-12-06-mistral-vibe-the-coding-agent-for-chonky.json",
+      "tags": [
+        "code-generation",
+        "agent",
+        "large-language-model",
+        "developer-tools",
+        "open-source"
+      ],
+      "score": 7.8,
+      "organized_at": "2026-12-06T04:48:44.685480+00:00"
+    },
+    {
+      "id": "kb-2026-12-06-011",
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "source": "hackernews-top",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "file": "2026-12-06-dkim-was-introduced-at-a-unlucky-time-or.json",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "benchmark"
+      ],
+      "score": 6.2,
+      "organized_at": "2026-12-06T04:48:44.685480+00:00"
+    },
+    {
+      "id": "kb-2026-12-06-012",
+      "title": "Yes, P-256 is probably cooked",
+      "source": "hackernews-top",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "file": "2026-12-06-yes-p-256-is-probably-cooked.json",
+      "tags": [
+        "open-source",
+        "benchmark",
+        "developer-tools"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-06T04:48:44.685480+00:00"
+    },
+    {
+      "id": "kb-2026-12-06-013",
+      "title": "RSS Still Works",
+      "source": "hackernews-top",
+      "url": "https://toolbox.rss.here.now/",
+      "file": "2026-12-06-rss-still-works.json",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.2,
+      "organized_at": "2026-12-06T04:48:44.685480+00:00"
+    },
+    {
+      "id": "kb-2026-12-06-014",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "source": "hackernews-top",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "file": "2026-12-06-claude-coke-would-al-agents-buy-cocaine-.json",
+      "tags": [
+        "agent",
+        "large-language-model",
+        "tool-use",
+        "prompt-engineering",
+        "benchmark"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-06T04:48:44.685480+00:00"
+    },
+    {
+      "id": "kb-2026-12-06-015",
+      "title": "Your Attention Costs $100k",
+      "source": "hackernews-top",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "file": "2026-12-06-your-attention-costs-100k.json",
+      "tags": [
+        "large-language-model",
+        "reasoning",
+        "benchmark",
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 7.2,
+      "organized_at": "2026-12-06T04:48:44.685480+00:00"
+    },
+    {
+      "id": "kb-2026-12-06-016",
+      "title": "Why not rewrite ESLint in Rust?",
+      "source": "hackernews-top",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "file": "2026-12-06-why-not-rewrite-eslint-in-rust.json",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "code-generation",
+        "benchmark"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-06T04:48:44.685480+00:00"
+    },
+    {
+      "id": "kb-2026-12-06-017",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "source": "hackernews-top",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "file": "2026-12-06-ai-driven-scam-economy-persuasion-knowle.json",
+      "tags": [
+        "large-language-model",
+        "ai-assistant",
+        "reasoning",
+        "benchmark"
+      ],
+      "score": 6.2,
+      "organized_at": "2026-12-06T04:48:44.685480+00:00"
+    },
+    {
+      "id": "kb-2026-12-06-018",
+      "title": "All-Attention Transformer",
+      "source": "hackernews-top",
+      "url": "https://arxiv.org/abs/1907.01470",
+      "file": "2026-12-06-all-attention-transformer.json",
+      "tags": [
+        "large-language-model",
+        "reasoning",
+        "open-source",
+        "benchmark"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-06T04:48:44.685480+00:00"
+    },
     {
       "id": "kb-2026-12-05-001",
       "title": "sarvarbekabdupattoyev/dictator-win",
@@ -50844,5 +51115,5 @@
       "score": 8.2
     }
   ],
-  "last_updated": "2026-12-05T05:09:04.288862+00:00"
+  "last_updated": "2026-12-06T04:48:45.002486+00:00"
 }

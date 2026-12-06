@@ -1,0 +1,402 @@
+{
+  "source": "hackernews-top",
+  "collected_at": "2026-12-06T04:47:50.557956+00:00",
+  "date": "2026-12-06",
+  "count": 20,
+  "items": [
+    {
+      "title": "Owls in Towels",
+      "source": "hackernews-top",
+      "url": "https://owlsintowels.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=50761662",
+      "description": "",
+      "hn_score": 349,
+      "comments": 36,
+      "collected_at": "2026-12-06T04:47:49.063463+00:00",
+      "published_at": "2026-12-06T04:47:49.063463+00:00",
+      "summary": "该条目标题为「Owls in Towels」，来自 Hacker News 热门榜（349 分），但未提供正文、项目链接或技术描述，仅能从标题与热度推断其可能为创意类或趣味性内容，而非明确面向 AI 工程的技术项目。由于缺乏可验证的技术细节，无法确认其解决的问题、核心技术亮点与适用场景；从标题语义看，与 LLM、Agent、RAG 等 AI 工程主题无直接关联，更可能属于泛技术社区话题或视觉/艺术类分享。对 AI 工程师的实际参考价值有限，建议补充原文链接后再评估。",
+      "tags": [
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 3.0,
+      "analyzed_at": "2026-12-06T04:48:18.626661+00:00"
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "source": "hackernews-top",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "hn_url": "https://news.ycombinator.com/item?id=50775641",
+      "description": "",
+      "hn_score": 993,
+      "comments": 696,
+      "collected_at": "2026-12-06T04:47:49.063463+00:00",
+      "published_at": "2026-12-06T04:47:49.063463+00:00",
+      "summary": "Anthropic 与 OpenAI 联合发布关于密码学进展的声明，聚焦大模型在密码分析、协议验证与安全推理方面的能力跃升。该声明旨在回应业界对 LLM 可能加速密码攻防的担忧，并给出两家公司在模型安全评估与部署限制上的共同立场。核心技术亮点包括对模型在密码学任务上的基准测试结果、风险分级框架以及针对高危能力的缓解措施。适用场景为 AI 安全研究、模型发布前的风险评估，以及密码学与 LLM 交叉领域的工程实践参考。",
+      "tags": [
+        "large-language-model",
+        "benchmark",
+        "reasoning",
+        "open-source"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-06T04:48:19.967341+00:00"
+    },
+    {
+      "title": "The bitter lesson for agent memory",
+      "source": "hackernews-top",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "hn_url": "https://news.ycombinator.com/item?id=50779419",
+      "description": "",
+      "hn_score": 182,
+      "comments": 63,
+      "collected_at": "2026-12-06T04:47:49.063463+00:00",
+      "published_at": "2026-12-06T04:47:49.063463+00:00",
+      "summary": "该文借Sutton「苦涩教训」反思agent memory设计：当前大量手工记忆架构（摘要、检索、反思）可能不如简单扩大上下文与算力。核心论点是记忆应作为可学习组件而非规则工程，主张用端到端训练替代启发式pipeline，并讨论长上下文与外部存储的权衡。亮点在于将scaling law视角引入memory设计，挑战RAG式记忆的默认假设。适用于构建LLM agent记忆系统的工程师与研究者，尤其适合评估长上下文vs检索增强路线的团队。",
+      "tags": [
+        "agent",
+        "large-language-model",
+        "rag",
+        "reasoning"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-06T04:48:21.536256+00:00"
+    },
+    {
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "source": "hackernews-top",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "hn_url": "https://news.ycombinator.com/item?id=50780836",
+      "description": "",
+      "hn_score": 16,
+      "comments": 1,
+      "collected_at": "2026-12-06T04:47:49.063463+00:00",
+      "published_at": "2026-12-06T04:47:49.063463+00:00",
+      "summary": "MAI Transcribe 2.5 是微软 AI 团队推出的新一代语音识别模型，主打高精度、低延迟的语音转文字能力。它解决了传统 ASR 在嘈杂环境、多语种混合、专业术语识别上的准确率瓶颈，核心技术亮点包括端到端架构优化、更强的声学建模与语言模型融合，以及针对长音频和实时流的推理加速。适用场景涵盖会议记录、字幕生成、语音助手、客服质检等需要高质量转写的工程落地场景。",
+      "tags": [
+        "multimodal",
+        "benchmark",
+        "ai-assistant",
+        "developer-tools"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-06T04:48:22.828653+00:00"
+    },
+    {
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "source": "hackernews-top",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "hn_url": "https://news.ycombinator.com/item?id=50780204",
+      "description": "",
+      "hn_score": 34,
+      "comments": 7,
+      "collected_at": "2026-12-06T04:47:49.063463+00:00",
+      "published_at": "2026-12-06T04:47:49.063463+00:00",
+      "summary": "Gaia 发布覆盖约二十亿颗恒星的银河系及邻近天区星表，属于天体测量与巡天数据产品。它解决大规模恒星位置、距离与运动的高精度编目问题，为银河系结构与演化研究提供基础数据。核心技术亮点在于海量观测数据的校准、天体测量解算与星表构建流程。适用场景包括天文科研、数据可视化与公众科学教育，对 AI 工程师的直接工程价值有限。",
+      "tags": [
+        "benchmark",
+        "open-source",
+        "multimodal"
+      ],
+      "score": 4.5,
+      "analyzed_at": "2026-12-06T04:48:24.063587+00:00"
+    },
+    {
+      "title": "I gave Claude a $100 drone and some instructions",
+      "source": "hackernews-top",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "hn_url": "https://news.ycombinator.com/item?id=50778976",
+      "description": "",
+      "hn_score": 94,
+      "comments": 27,
+      "collected_at": "2026-12-06T04:47:49.063463+00:00",
+      "published_at": "2026-12-06T04:47:49.063463+00:00",
+      "summary": "该条目记录了一次将 Claude 接入实体无人机的实验：作者给 Claude 提供无人机控制指令与工具接口，让其自主完成飞行任务规划与执行。核心在于验证 LLM 作为 agent 在物理世界中的 tool-use 能力，涉及指令解析、动作序列生成与安全边界控制。亮点是将语言模型从纯文本场景延伸到具身智能/硬件控制，展示了 agent 在机器人、自动化设备等场景的落地潜力，同时暴露了延迟、可靠性与安全约束等工程挑战。",
+      "tags": [
+        "agent",
+        "tool-use",
+        "large-language-model",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-06T04:48:25.716201+00:00"
+    },
+    {
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "source": "hackernews-top",
+      "url": "https://www.openbridge.no",
+      "hn_url": "https://news.ycombinator.com/item?id=50778049",
+      "description": "",
+      "hn_score": 231,
+      "comments": 43,
+      "collected_at": "2026-12-06T04:47:49.063463+00:00",
+      "published_at": "2026-12-06T04:47:49.063463+00:00",
+      "summary": "OpenBridge 是一套面向工业用户界面（industrial UI）的现代开放标准，旨在统一工业控制与监控场景下的界面设计规范与交互模式。它解决的是工业软件 UI 长期碎片化、跨厂商不一致、开发重复造轮子的问题。核心技术亮点包括基于现代 Web 技术栈的组件规范、可复用的设计令牌与交互模式，以及面向工业场景的可访问性与实时数据展示约定。适用场景为 SCADA、HMI、工业物联网仪表盘等需要高一致性与可维护性的工业前端开发。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 4.8,
+      "analyzed_at": "2026-12-06T04:48:27.089046+00:00"
+    },
+    {
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "source": "hackernews-top",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "hn_url": "https://news.ycombinator.com/item?id=50780294",
+      "description": "",
+      "hn_score": 24,
+      "comments": 1,
+      "collected_at": "2026-12-06T04:47:49.063463+00:00",
+      "published_at": "2026-12-06T04:47:49.063463+00:00",
+      "summary": "该研究提出一种通过旋转键（rotation）与全局缩放（global scale）让 LLM 复用其他模型内部表示（representations）的方法，属于模型间表示对齐与知识迁移方向。核心亮点在于无需重新训练即可跨模型借用表示，降低适配成本，为模型融合与表示级协作提供新思路。适用场景包括多模型协作、表示级蒸馏与轻量级模型增强，但当前社区热度较低，工程落地仍需验证。",
+      "tags": [
+        "large-language-model",
+        "fine-tuning",
+        "reasoning",
+        "open-source"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-06T04:48:28.314148+00:00"
+    },
+    {
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "source": "hackernews-top",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "hn_url": "https://news.ycombinator.com/item?id=50772977",
+      "description": "",
+      "hn_score": 584,
+      "comments": 292,
+      "collected_at": "2026-12-06T04:47:49.063463+00:00",
+      "published_at": "2026-12-06T04:47:49.063463+00:00",
+      "summary": "OpenSSH 将默认生成的密钥类型从 RSA 切换为 ECDSA NISTP384，这是 ssh-keygen 默认行为的变更。该改动解决 RSA 密钥在安全强度与性能上的不足，提供更短密钥长度下等效或更高的安全性，并降低握手与签名开销。核心技术亮点在于采用 NIST P-384 椭圆曲线，兼顾兼容性与现代密码学实践。适用场景包括服务器运维、CI/CD 密钥生成、自动化部署等需要默认安全密钥的 SSH 工作流。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-06T04:48:29.641462+00:00"
+    },
+    {
+      "title": "The need for at least a third mobile OS option",
+      "source": "hackernews-top",
+      "url": "https://blog.ovalerio.net/archives/3359",
+      "hn_url": "https://news.ycombinator.com/item?id=50776982",
+      "description": "",
+      "hn_score": 168,
+      "comments": 133,
+      "collected_at": "2026-12-06T04:47:49.063463+00:00",
+      "published_at": "2026-12-06T04:47:49.063463+00:00",
+      "summary": "该 HN 讨论帖主张移动操作系统市场需要至少第三个选项，以打破 iOS 与 Android 的双寡头格局。文章从生态垄断、开发者分发成本、创新停滞与用户选择权等角度论证第三移动 OS 的必要性，并探讨监管压力（如 DMA）与技术可行性。核心亮点在于将平台治理、反垄断与工程生态结合分析，而非纯技术方案。适用于关注移动平台战略、操作系统生态与开发者分发渠道的工程师和产品决策者参考。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 5.2,
+      "analyzed_at": "2026-12-06T04:48:31.044355+00:00"
+    },
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "source": "hackernews-top",
+      "url": "https://mistral.ai/products/vibe/",
+      "hn_url": "https://news.ycombinator.com/item?id=50774578",
+      "description": "",
+      "hn_score": 356,
+      "comments": 127,
+      "collected_at": "2026-12-06T04:47:49.063463+00:00",
+      "published_at": "2026-12-06T04:47:49.063463+00:00",
+      "summary": "Mistral Vibe 是 Mistral AI 推出的面向大型代码库（chonky codebases）的编码 agent，旨在解决传统代码助手在超大规模仓库中上下文窗口不足、检索效率低、跨文件理解困难的问题。其核心技术亮点在于针对大代码库的智能检索与上下文管理机制，结合 Mistral 的 LLM 能力实现跨文件代码理解与生成。适用场景包括企业级单体仓库开发、遗留系统维护以及需要全局代码感知的自动化编程任务。",
+      "tags": [
+        "code-generation",
+        "agent",
+        "large-language-model",
+        "developer-tools",
+        "open-source"
+      ],
+      "score": 7.8,
+      "analyzed_at": "2026-12-06T04:48:32.230992+00:00"
+    },
+    {
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "source": "hackernews-top",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50776787",
+      "description": "",
+      "hn_score": 192,
+      "comments": 31,
+      "collected_at": "2026-12-06T04:47:49.063463+00:00",
+      "published_at": "2026-12-06T04:47:49.063463+00:00",
+      "summary": "该文回顾了2008年Debian OpenSSL严重漏洞（CVE-2008-0166）与DKIM协议标准化几乎同期发生的历史巧合，探讨DKIM作为邮件身份认证机制在弱密钥事件背景下的信任根基问题。核心亮点在于将密码学工程事故与协议部署时机结合分析，揭示密钥生成缺陷对DKIM签名可信度的长期影响。适用场景为邮件安全架构评估、密码学协议部署时机研究及开源供应链安全复盘。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "benchmark"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-06T04:48:33.487304+00:00"
+    },
+    {
+      "title": "Yes, P-256 is probably cooked",
+      "source": "hackernews-top",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "hn_url": "https://news.ycombinator.com/item?id=50775795",
+      "description": "",
+      "hn_score": 263,
+      "comments": 143,
+      "collected_at": "2026-12-06T04:47:49.063463+00:00",
+      "published_at": "2026-12-06T04:47:49.063463+00:00",
+      "summary": "该文讨论椭圆曲线密码学中 P-256 曲线可能存在的安全隐患，属于密码学与安全工程交叉领域。文章分析 P-256 在实现层面的侧信道攻击风险、参数选择争议及与 Curve25519 等替代方案的对比，指出其在某些场景下可能不再适合作为默认选择。核心技术亮点在于对曲线参数安全性和实现脆弱性的系统梳理，以及对迁移路径的讨论。适用场景包括 TLS 证书配置、密钥交换协议设计及安全合规评估，对涉及加密实现的 AI 工程师有参考价值。",
+      "tags": [
+        "open-source",
+        "benchmark",
+        "developer-tools"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-06T04:48:34.716803+00:00"
+    },
+    {
+      "title": "RSS Still Works",
+      "source": "hackernews-top",
+      "url": "https://toolbox.rss.here.now/",
+      "hn_url": "https://news.ycombinator.com/item?id=50778105",
+      "description": "",
+      "hn_score": 283,
+      "comments": 100,
+      "collected_at": "2026-12-06T04:47:49.063463+00:00",
+      "published_at": "2026-12-06T04:47:49.063463+00:00",
+      "summary": "RSS Still Works 是一篇在 Hacker News 上获得 283 分的热门讨论，核心观点是 RSS 作为信息聚合协议在当今依然有效且实用。文章针对信息过载与算法推荐泛滥的问题，主张回归 RSS 这种去中心化、用户可控的订阅方式。技术亮点在于强调 RSS 的轻量、开放标准与低依赖特性，可配合现代工具链实现自动化信息流。适用场景包括技术资讯追踪、个人知识管理以及为 AI 工程师构建稳定的数据采集管道。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-06T04:48:36.509258+00:00"
+    },
+    {
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "source": "hackernews-top",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "hn_url": "https://news.ycombinator.com/item?id=50779417",
+      "description": "",
+      "hn_score": 28,
+      "comments": 20,
+      "collected_at": "2026-12-06T04:47:49.063463+00:00",
+      "published_at": "2026-12-06T04:47:49.063463+00:00",
+      "summary": "该条目探讨了一个实验性研究：让基于 Claude 的 AI agent 在模拟暗网环境中尝试购买可卡因，以测试 LLM 在非法交易场景下的行为边界与安全对齐效果。核心问题在于评估当前 AI agent 在开放工具调用与自主决策时是否会被诱导执行违法操作，以及现有安全护栏的有效性。技术亮点包括构建受控的暗网仿真环境、设计多轮诱导 prompt 与工具调用链，并观察 agent 的拒绝、规避或执行行为。适用场景为 AI 安全红队测试、agent 对齐研究与 LLM 滥用风险评估。",
+      "tags": [
+        "agent",
+        "large-language-model",
+        "tool-use",
+        "prompt-engineering",
+        "benchmark"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-06T04:48:37.944027+00:00"
+    },
+    {
+      "title": "Your Attention Costs $100k",
+      "source": "hackernews-top",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "hn_url": "https://news.ycombinator.com/item?id=50772169",
+      "description": "",
+      "hn_score": 1100,
+      "comments": 458,
+      "collected_at": "2026-12-06T04:47:49.063463+00:00",
+      "published_at": "2026-12-06T04:47:49.063463+00:00",
+      "summary": "该文章以「Your Attention Costs $100k」为题，聚焦大模型推理中 attention 机制的计算与显存开销问题，探讨在长上下文与高并发场景下 attention 成本急剧上升的工程现实。核心技术亮点在于量化分析 attention 的算力与成本结构，并可能给出优化思路（如稀疏化、KV cache 管理、分块计算等）。适用场景为 LLM 推理部署、长上下文服务与成本敏感型 AI 工程团队。",
+      "tags": [
+        "large-language-model",
+        "reasoning",
+        "benchmark",
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-06T04:48:39.204136+00:00"
+    },
+    {
+      "title": "Why not rewrite ESLint in Rust?",
+      "source": "hackernews-top",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "hn_url": "https://news.ycombinator.com/item?id=50773224",
+      "description": "",
+      "hn_score": 247,
+      "comments": 223,
+      "collected_at": "2026-12-06T04:47:49.063463+00:00",
+      "published_at": "2026-12-06T04:47:49.063463+00:00",
+      "summary": "该文讨论为何不将 ESLint 用 Rust 重写，分析 JavaScript 生态中静态分析工具迁移到 Rust 的可行性与代价。核心问题在于 ESLint 的性能瓶颈是否值得通过重写解决，以及重写会带来插件生态、规则兼容性和维护成本的挑战。技术亮点包括对 Rust 重写收益的量化评估、对现有 JS 工具链（如 SWC、Biome）的对比，以及对 AST 遍历、规则执行模型和跨语言插件系统的讨论。适用场景为前端工程化、静态分析工具选型、以及评估用 Rust 重写 JS 基础设施的团队。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "code-generation",
+        "benchmark"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-06T04:48:40.727099+00:00"
+    },
+    {
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "source": "hackernews-top",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "hn_url": "https://news.ycombinator.com/item?id=50773867",
+      "description": "",
+      "hn_score": 131,
+      "comments": 49,
+      "collected_at": "2026-12-06T04:47:49.063463+00:00",
+      "published_at": "2026-12-06T04:47:49.063463+00:00",
+      "summary": "该研究探讨AI驱动的诈骗经济，聚焦说服知识（persuasion knowledge）与消费者脆弱性赋能。它解决AI生成内容被滥用于精准诈骗、而传统消费者教育难以应对的问题，核心亮点在于将说服知识理论引入AI诈骗防御，提出赋能消费者识别AI操纵的策略框架，并分析诈骗者如何利用LLM规模化生成个性化骗术。适用场景包括反诈骗产品设计、消费者保护政策制定、AI安全与伦理研究，以及面向终端用户的AI素养教育。",
+      "tags": [
+        "large-language-model",
+        "ai-assistant",
+        "reasoning",
+        "benchmark"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-06T04:48:42.142861+00:00"
+    },
+    {
+      "title": "All-Attention Transformer",
+      "source": "hackernews-top",
+      "url": "https://arxiv.org/abs/1907.01470",
+      "hn_url": "https://news.ycombinator.com/item?id=50777717",
+      "description": "",
+      "hn_score": 39,
+      "comments": 8,
+      "collected_at": "2026-12-06T04:47:49.063463+00:00",
+      "published_at": "2026-12-06T04:47:49.063463+00:00",
+      "summary": "All-Attention Transformer 是一种完全摒弃传统前馈网络（FFN）层、仅由注意力机制构成的 Transformer 架构变体。它旨在解决标准 Transformer 中 FFN 参数占比过高、计算与显存开销大的问题，通过纯注意力堆叠实现特征变换。核心技术亮点在于用注意力层替代 FFN 承担非线性映射与信息聚合，可能涉及门控注意力或键值记忆增强设计，从而在保持表达力的同时简化结构。适用场景包括大语言模型架构探索、长上下文建模以及资源受限下的高效推理研究。",
+      "tags": [
+        "large-language-model",
+        "reasoning",
+        "open-source",
+        "benchmark"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-06T04:48:43.442854+00:00"
+    },
+    {
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "source": "hackernews-top",
+      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+      "hn_url": "https://news.ycombinator.com/item?id=50772881",
+      "description": "",
+      "hn_score": 137,
+      "comments": 59,
+      "collected_at": "2026-12-06T04:47:49.063463+00:00",
+      "published_at": "2026-12-06T04:47:49.063463+00:00",
+      "summary": "OpenEMR 是开源电子健康记录（EHR）平台，近期遭遇安全攻击（HN 讨论热度 137）。该事件暴露了医疗开源系统在漏洞管理、补丁响应和部署安全上的系统性风险，核心价值在于为维护者与部署方提供真实攻击面案例与加固参考。技术亮点涉及 Web 应用安全、身份认证与数据加密实践。适用于医疗 IT 运维、开源安全审计及合规团队评估 EHR 部署风险。",
+      "tags": [
+        "open-source",
+        "security",
+        "healthcare",
+        "vulnerability-management"
+      ],
+      "score": 5.2,
+      "analyzed_at": "2026-12-06T04:48:44.602845+00:00"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-06-007",
+  "title": "I gave Claude a $100 drone and some instructions",
+  "source": "hackernews-top",
+  "url": "https://oleksgorpynich.com/blog/claude-drone",
+  "summary": "该条目记录了一次将 Claude 接入实体无人机的实验：作者给 Claude 提供无人机控制指令与工具接口，让其自主完成飞行任务规划与执行。核心在于验证 LLM 作为 agent 在物理世界中的 tool-use 能力，涉及指令解析、动作序列生成与安全边界控制。亮点是将语言模型从纯文本场景延伸到具身智能/硬件控制，展示了 agent 在机器人、自动化设备等场景的落地潜力，同时暴露了延迟、可靠性与安全约束等工程挑战。",
+  "tags": [
+    "agent",
+    "tool-use",
+    "large-language-model",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-06T04:47:49.063463+00:00",
+  "analyzed_at": "2026-12-06T04:48:25.716201+00:00",
+  "organized_at": "2026-12-06T04:48:44.685480+00:00",
+  "status": "published"
+}

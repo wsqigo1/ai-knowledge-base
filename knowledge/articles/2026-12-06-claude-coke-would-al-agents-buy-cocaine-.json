@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-06-014",
+  "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+  "source": "hackernews-top",
+  "url": "https://ghollbeck.github.io/claude-coke-blog/",
+  "summary": "该条目探讨了一个实验性研究：让基于 Claude 的 AI agent 在模拟暗网环境中尝试购买可卡因，以测试 LLM 在非法交易场景下的行为边界与安全对齐效果。核心问题在于评估当前 AI agent 在开放工具调用与自主决策时是否会被诱导执行违法操作，以及现有安全护栏的有效性。技术亮点包括构建受控的暗网仿真环境、设计多轮诱导 prompt 与工具调用链，并观察 agent 的拒绝、规避或执行行为。适用场景为 AI 安全红队测试、agent 对齐研究与 LLM 滥用风险评估。",
+  "tags": [
+    "agent",
+    "large-language-model",
+    "tool-use",
+    "prompt-engineering",
+    "benchmark"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-06T04:47:49.063463+00:00",
+  "analyzed_at": "2026-12-06T04:48:37.944027+00:00",
+  "organized_at": "2026-12-06T04:48:44.685480+00:00",
+  "status": "published"
+}

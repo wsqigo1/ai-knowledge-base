@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-06-016",
+  "title": "Why not rewrite ESLint in Rust?",
+  "source": "hackernews-top",
+  "url": "https://github.com/eslint/eslint/discussions/21626",
+  "summary": "该文讨论为何不将 ESLint 用 Rust 重写，分析 JavaScript 生态中静态分析工具迁移到 Rust 的可行性与代价。核心问题在于 ESLint 的性能瓶颈是否值得通过重写解决，以及重写会带来插件生态、规则兼容性和维护成本的挑战。技术亮点包括对 Rust 重写收益的量化评估、对现有 JS 工具链（如 SWC、Biome）的对比，以及对 AST 遍历、规则执行模型和跨语言插件系统的讨论。适用场景为前端工程化、静态分析工具选型、以及评估用 Rust 重写 JS 基础设施的团队。",
+  "tags": [
+    "developer-tools",
+    "open-source",
+    "code-generation",
+    "benchmark"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-06T04:47:49.063463+00:00",
+  "analyzed_at": "2026-12-06T04:48:40.727099+00:00",
+  "organized_at": "2026-12-06T04:48:44.685480+00:00",
+  "status": "published"
+}

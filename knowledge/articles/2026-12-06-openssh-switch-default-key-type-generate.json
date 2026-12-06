@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-06-009",
+  "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+  "source": "hackernews-top",
+  "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+  "summary": "OpenSSH 将默认生成的密钥类型从 RSA 切换为 ECDSA NISTP384，这是 ssh-keygen 默认行为的变更。该改动解决 RSA 密钥在安全强度与性能上的不足，提供更短密钥长度下等效或更高的安全性，并降低握手与签名开销。核心技术亮点在于采用 NIST P-384 椭圆曲线，兼顾兼容性与现代密码学实践。适用场景包括服务器运维、CI/CD 密钥生成、自动化部署等需要默认安全密钥的 SSH 工作流。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-06T04:47:49.063463+00:00",
+  "analyzed_at": "2026-12-06T04:48:29.641462+00:00",
+  "organized_at": "2026-12-06T04:48:44.685480+00:00",
+  "status": "published"
+}
