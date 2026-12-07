@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-07-007",
+  "title": "ForceCarpenterHearth/freellmapi-hub",
+  "source": "github-trending",
+  "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
+  "summary": "FreeLLMAPI 的社区 fork，将 87 家免费 LLM 提供商的配额聚合为每月约 100 亿 tokens，通过单一 OpenAI 兼容的 /v1 端点统一对外服务，并打包为便携式 Windows 服务器与安装器。它解决多供应商 API 密钥管理、配额分散与接口不统一的问题，让开发者无需改动现有 OpenAI SDK 调用即可切换或负载均衡到免费模型。核心技术点包括 OpenAI 协议兼容层、多提供商路由与配额聚合、Windows 便携部署。适用于原型验证、教学演示、个人 AI 助手及对成本敏感的轻量应用快速接入 LLM 的场景。",
+  "tags": [
+    "large-language-model",
+    "open-source",
+    "developer-tools",
+    "api-gateway",
+    "ai-assistant"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-07T05:07:12.896128+00:00",
+  "analyzed_at": "2026-12-07T05:07:45.086627+00:00",
+  "organized_at": "2026-12-07T05:08:17.764146+00:00",
+  "status": "published"
+}

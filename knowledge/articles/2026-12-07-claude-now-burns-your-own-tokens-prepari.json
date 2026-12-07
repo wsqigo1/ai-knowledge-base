@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-07-017",
+  "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+  "source": "hackernews-top",
+  "url": "https://twitter.com/game00dev/status/2129709935953076495",
+  "summary": "该条目讨论 Anthropic 的 Claude 在用户提交 bug 报告时消耗用户自身 token 配额来生成报告的现象，核心问题在于 AI 助手将内部诊断与报告生成的成本转嫁给用户，而非由服务方承担。技术亮点在于揭示了 agent 式工具调用中 token 消耗的透明度与成本归属问题，涉及 prompt 设计、工具调用链与计费边界。适用场景包括 AI 产品计费策略设计、agent 成本控制与开发者对 LLM 服务透明度的评估。",
+  "tags": [
+    "large-language-model",
+    "agent",
+    "tool-use",
+    "developer-tools",
+    "ai-assistant"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-07T05:07:13.050990+00:00",
+  "analyzed_at": "2026-12-07T05:08:09.558373+00:00",
+  "organized_at": "2026-12-07T05:08:17.764146+00:00",
+  "status": "published"
+}

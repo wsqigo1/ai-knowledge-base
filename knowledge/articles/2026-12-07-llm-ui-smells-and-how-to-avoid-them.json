@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-07-015",
+  "title": "LLM UI smells and how to avoid them",
+  "source": "hackernews-top",
+  "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+  "summary": "该文章系统梳理了基于 LLM 的对话式 UI 中常见的设计反模式（UI smells），如流式输出抖动、加载状态缺失、错误提示模糊、上下文丢失等，并给出可落地的规避策略。核心亮点在于将传统前端 UX 原则与 LLM 特有的不确定性、延迟和 token 流式特性结合，提出针对流式渲染、重试机制、状态反馈和可访问性的具体模式。适用场景包括 AI 助手、聊天机器人及任何集成 LLM 的前端产品开发，帮助工程师在原型到生产阶段提升交互质量与用户信任。",
+  "tags": [
+    "large-language-model",
+    "ai-assistant",
+    "developer-tools",
+    "prompt-engineering"
+  ],
+  "score": 7.5,
+  "collected_at": "2026-12-07T05:07:13.050990+00:00",
+  "analyzed_at": "2026-12-07T05:08:02.452071+00:00",
+  "organized_at": "2026-12-07T05:08:17.764146+00:00",
+  "status": "published"
+}

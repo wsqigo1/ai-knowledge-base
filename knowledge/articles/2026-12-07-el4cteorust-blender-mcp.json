@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-07-005",
+  "title": "EL4CTEO/rust-blender-mcp",
+  "source": "github-trending",
+  "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+  "summary": "rust-blender-mcp 是用 Rust 重写的 Blender MCP 服务端，为 AI agent 提供对 Blender 3D 建模软件的工具调用接口。它解决原有 MCP 实现工具调用延迟高、吞吐低的问题，通过 Rust 的高性能与低开销实现约 20 倍的工具调用加速。核心技术亮点在于以 Rust 重构 MCP 协议层并配套 Blender addon，使 LLM/agent 能低延迟地驱动 3D 建模操作。适用场景包括 AI 辅助 3D 内容创作、自动化建模工作流，以及需要高频工具调用的 agent 系统集成。",
+  "tags": [
+    "mcp",
+    "agent",
+    "tool-use",
+    "open-source",
+    "developer-tools"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-07T05:07:12.896128+00:00",
+  "analyzed_at": "2026-12-07T05:07:39.931843+00:00",
+  "organized_at": "2026-12-07T05:08:17.764146+00:00",
+  "status": "published"
+}

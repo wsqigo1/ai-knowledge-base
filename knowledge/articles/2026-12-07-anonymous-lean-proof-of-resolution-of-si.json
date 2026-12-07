@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-07-009",
+  "title": "Anonymous Lean proof of resolution of singularities",
+  "source": "hackernews-top",
+  "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+  "summary": "匿名作者在 Lean 定理证明器中形式化验证了代数几何中的奇点消解定理，这是该领域首次以匿名方式完成的完整机器验证。该工作解决了长期存在的形式化数学难题——奇点消解定理证明极其复杂，此前无人完成 Lean 形式化。核心技术亮点包括：利用 Lean 4 的依赖类型系统和 Mathlib 库构建大规模形式化证明，涉及交换代数、代数几何和消解算法的深度编码。适用场景为形式化数学研究、定理证明器开发及 AI 辅助数学推理的基准测试。",
+  "tags": [
+    "reasoning",
+    "open-source",
+    "benchmark"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-07T05:07:13.050990+00:00",
+  "analyzed_at": "2026-12-07T05:07:50.235534+00:00",
+  "organized_at": "2026-12-07T05:08:17.764146+00:00",
+  "status": "published"
+}

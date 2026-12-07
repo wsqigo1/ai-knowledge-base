@@ -1,7 +1,300 @@
 {
   "updated_at": "2026-05-03T10:00:00Z",
-  "total_count": 3395,
+  "total_count": 3414,
   "entries": [
+    {
+      "id": "kb-2026-12-07-001",
+      "title": "HKUDS/Game-Anything",
+      "source": "github-trending",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "file": "2026-12-07-hkudsgame-anything.json",
+      "tags": [
+        "agent",
+        "open-source",
+        "benchmark",
+        "reasoning",
+        "multimodal"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-07T05:08:17.764146+00:00"
+    },
+    {
+      "id": "kb-2026-12-07-002",
+      "title": "datawhalechina/how-agentic",
+      "source": "github-trending",
+      "url": "https://github.com/datawhalechina/how-agentic",
+      "file": "2026-12-07-datawhalechinahow-agentic.json",
+      "tags": [
+        "agent",
+        "large-language-model",
+        "multi-agent",
+        "tool-use",
+        "open-source"
+      ],
+      "score": 7.3,
+      "organized_at": "2026-12-07T05:08:17.764146+00:00"
+    },
+    {
+      "id": "kb-2026-12-07-003",
+      "title": "coytx/gora",
+      "source": "github-trending",
+      "url": "https://github.com/coytx/gora",
+      "file": "2026-12-07-coytxgora.json",
+      "tags": [
+        "multi-agent",
+        "ai-assistant",
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-07T05:08:17.764146+00:00"
+    },
+    {
+      "id": "kb-2026-12-07-004",
+      "title": "sidharthrajaram/walle",
+      "source": "github-trending",
+      "url": "https://github.com/sidharthrajaram/walle",
+      "file": "2026-12-07-sidharthrajaramwalle.json",
+      "tags": [
+        "developer-tools",
+        "agent",
+        "open-source",
+        "workflow-automation",
+        "code-generation"
+      ],
+      "score": 6.3,
+      "organized_at": "2026-12-07T05:08:17.764146+00:00"
+    },
+    {
+      "id": "kb-2026-12-07-005",
+      "title": "EL4CTEO/rust-blender-mcp",
+      "source": "github-trending",
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "file": "2026-12-07-el4cteorust-blender-mcp.json",
+      "tags": [
+        "mcp",
+        "agent",
+        "tool-use",
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 7.2,
+      "organized_at": "2026-12-07T05:08:17.764146+00:00"
+    },
+    {
+      "id": "kb-2026-12-07-006",
+      "title": "nazribenla/jastxmarket",
+      "source": "github-trending",
+      "url": "https://github.com/nazribenla/jastxmarket",
+      "file": "2026-12-07-nazribenlajastxmarket.json",
+      "tags": [
+        "ai-assistant",
+        "agent",
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.2,
+      "organized_at": "2026-12-07T05:08:17.764146+00:00"
+    },
+    {
+      "id": "kb-2026-12-07-007",
+      "title": "ForceCarpenterHearth/freellmapi-hub",
+      "source": "github-trending",
+      "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
+      "file": "2026-12-07-forcecarpenterhearthfreellmapi-hub.json",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "developer-tools",
+        "api-gateway",
+        "ai-assistant"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-07T05:08:17.764146+00:00"
+    },
+    {
+      "id": "kb-2026-12-07-008",
+      "title": "Spymcconnector/hyperframes-studio-plus",
+      "source": "github-trending",
+      "url": "https://github.com/Spymcconnector/hyperframes-studio-plus",
+      "file": "2026-12-07-spymcconnectorhyperframes-studio-plus.json",
+      "tags": [
+        "open-source",
+        "multimodal",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.2,
+      "organized_at": "2026-12-07T05:08:17.764146+00:00"
+    },
+    {
+      "id": "kb-2026-12-07-009",
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "source": "hackernews-top",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "file": "2026-12-07-anonymous-lean-proof-of-resolution-of-si.json",
+      "tags": [
+        "reasoning",
+        "open-source",
+        "benchmark"
+      ],
+      "score": 7.2,
+      "organized_at": "2026-12-07T05:08:17.764146+00:00"
+    },
+    {
+      "id": "kb-2026-12-07-010",
+      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "source": "hackernews-top",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "file": "2026-12-07-i-spent-715-trying-to-claim-the-pangram-.json",
+      "tags": [
+        "large-language-model",
+        "benchmark",
+        "prompt-engineering",
+        "fine-tuning",
+        "reasoning"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-07T05:08:17.764146+00:00"
+    },
+    {
+      "id": "kb-2026-12-07-011",
+      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+      "source": "hackernews-top",
+      "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+      "file": "2026-12-07-sovereign-agents-the-pathway-to-irrevers.json",
+      "tags": [
+        "agent",
+        "reasoning",
+        "multi-agent",
+        "large-language-model"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-07T05:08:17.764146+00:00"
+    },
+    {
+      "id": "kb-2026-12-07-012",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "source": "hackernews-top",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "file": "2026-12-07-making-open-source-models-reliable-resea.json",
+      "tags": [
+        "large-language-model",
+        "reasoning",
+        "open-source",
+        "fine-tuning",
+        "tool-use"
+      ],
+      "score": 7.8,
+      "organized_at": "2026-12-07T05:08:17.764146+00:00"
+    },
+    {
+      "id": "kb-2026-12-07-013",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "source": "hackernews-top",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "file": "2026-12-07-nsa-weighing-restrictions-on-ai-powered-.json",
+      "tags": [
+        "reasoning",
+        "code-generation",
+        "open-source",
+        "benchmark"
+      ],
+      "score": 6.5,
+      "organized_at": "2026-12-07T05:08:17.764146+00:00"
+    },
+    {
+      "id": "kb-2026-12-07-014",
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "source": "hackernews-top",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "file": "2026-12-07-open-source-firmware-for-mediatek-mt7601.json",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "benchmark"
+      ],
+      "score": 6.2,
+      "organized_at": "2026-12-07T05:08:17.764146+00:00"
+    },
+    {
+      "id": "kb-2026-12-07-015",
+      "title": "LLM UI smells and how to avoid them",
+      "source": "hackernews-top",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "file": "2026-12-07-llm-ui-smells-and-how-to-avoid-them.json",
+      "tags": [
+        "large-language-model",
+        "ai-assistant",
+        "developer-tools",
+        "prompt-engineering"
+      ],
+      "score": 7.5,
+      "organized_at": "2026-12-07T05:08:17.764146+00:00"
+    },
+    {
+      "id": "kb-2026-12-07-016",
+      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+      "source": "hackernews-top",
+      "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+      "file": "2026-12-07-build-a-100-local-family-medical-compani.json",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "ai-assistant",
+        "multimodal",
+        "developer-tools"
+      ],
+      "score": 7.0,
+      "organized_at": "2026-12-07T05:08:17.764146+00:00"
+    },
+    {
+      "id": "kb-2026-12-07-017",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "source": "hackernews-top",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "file": "2026-12-07-claude-now-burns-your-own-tokens-prepari.json",
+      "tags": [
+        "large-language-model",
+        "agent",
+        "tool-use",
+        "developer-tools",
+        "ai-assistant"
+      ],
+      "score": 6.2,
+      "organized_at": "2026-12-07T05:08:17.764146+00:00"
+    },
+    {
+      "id": "kb-2026-12-07-018",
+      "title": "How fast can you break an elliptic curve?",
+      "source": "hackernews-top",
+      "url": "https://ecdlp.live/",
+      "file": "2026-12-07-how-fast-can-you-break-an-elliptic-curve.json",
+      "tags": [
+        "benchmark",
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-07T05:08:17.764146+00:00"
+    },
+    {
+      "id": "kb-2026-12-07-019",
+      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "source": "hackernews-top",
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "file": "2026-12-07-opus-55-quietly-changed-business-instruc.json",
+      "tags": [
+        "large-language-model",
+        "prompt-engineering",
+        "benchmark",
+        "ai-assistant"
+      ],
+      "score": 7.0,
+      "organized_at": "2026-12-07T05:08:17.764146+00:00"
+    },
     {
       "id": "kb-2026-12-06-001",
       "title": "ibelick/skills",
@@ -51115,5 +51408,5 @@
       "score": 8.2
     }
   ],
-  "last_updated": "2026-12-06T04:48:45.002486+00:00"
+  "last_updated": "2026-12-07T05:08:18.013697+00:00"
 }
