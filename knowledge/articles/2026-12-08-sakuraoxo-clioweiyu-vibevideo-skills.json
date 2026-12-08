@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-08-006",
+  "title": "sakuraoxo-clio/weiyu-vibevideo-skills",
+  "source": "github-trending",
+  "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
+  "summary": "该项目是面向 Claude Code 与 Codex 的 AI 视频剪辑 Skills 集合，基于 Remotion 实现程序化视频生成。它解决的是短视频创作者在批量产出「人后大字」标题卡与「圆窗关系图」等固定版式内容时，需要反复手动剪辑的问题，通过把剪辑逻辑封装成可复用的 Skill，让 AI 编码代理直接调用生成视频。核心技术亮点在于将 Remotion 的 React 视频渲染能力与 Claude Code/Codex 的 tool-use 工作流结合，形成从指令到成片的自动化链路。适用场景为个人短视频账号的模板化内容批量生产、AI 剪辑工作流原型验证，以及研究 LLM 代理如何驱动多媒体生成。",
+  "tags": [
+    "tool-use",
+    "workflow-automation",
+    "multimodal",
+    "code-generation",
+    "open-source"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-08T08:58:26.972334+00:00",
+  "analyzed_at": "2026-12-08T08:58:54.983553+00:00",
+  "organized_at": "2026-12-08T08:59:43.538797+00:00",
+  "status": "published"
+}

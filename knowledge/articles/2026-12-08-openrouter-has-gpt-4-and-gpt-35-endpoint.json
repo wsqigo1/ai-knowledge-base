@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-08-020",
+  "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+  "source": "hackernews-top",
+  "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+  "summary": "该条目揭示 OpenRouter 平台存在模型路由不透明问题：用户请求标注为 GPT-4 或 GPT-3.5 的 API 端点时，实际被路由至 GPT-4.1 mini 或 GPT-4o 等较新模型，而非所声明的版本。这解决了开发者对模型版本一致性的疑虑，核心在于暴露第三方聚合平台的模型映射与版本标识不匹配风险。技术亮点是社区通过实际调用对比发现端点行为差异，涉及 API 网关的模型别名机制。适用场景为使用 OpenRouter 等聚合服务进行 LLM 应用开发的工程师，需关注模型版本锁定与可复现性。",
+  "tags": [
+    "large-language-model",
+    "developer-tools",
+    "benchmark",
+    "open-source"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-08T08:58:27.209298+00:00",
+  "analyzed_at": "2026-12-08T08:59:36.154952+00:00",
+  "organized_at": "2026-12-08T08:59:43.538797+00:00",
+  "status": "published"
+}

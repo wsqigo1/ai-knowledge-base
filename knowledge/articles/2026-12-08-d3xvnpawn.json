@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-08-010",
+  "title": "d3xvn/pawn",
+  "source": "github-trending",
+  "url": "https://github.com/d3xvn/pawn",
+  "summary": "d3xvn/pawn 是一个仅 0.94M 参数的 chess transformer，无需传统搜索即可对弈，在 DeepMind 的棋类谜题基准上达到 74.6% 准确率。它解决了小模型在棋类推理中依赖搜索树的问题，核心亮点是极轻量参数下通过 transformer 直接预测走法，展示了纯学习式棋力。适用于棋类 AI 研究、轻量级引擎部署和 transformer 推理能力验证。",
+  "tags": [
+    "open-source",
+    "reasoning",
+    "benchmark",
+    "transformer"
+  ],
+  "score": 7.5,
+  "collected_at": "2026-12-08T08:58:26.972334+00:00",
+  "analyzed_at": "2026-12-08T08:59:01.361015+00:00",
+  "organized_at": "2026-12-08T08:59:43.538797+00:00",
+  "status": "published"
+}

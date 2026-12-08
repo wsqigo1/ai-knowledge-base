@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-08-011",
+  "title": "roboterax/Fast-RUA",
+  "source": "github-trending",
+  "url": "https://github.com/roboterax/Fast-RUA",
+  "summary": "Fast-RUA 是面向机器人操作场景的实时 Agent 官方实现，通过后训练（post-training）方式将通用大模型适配为可实时执行机器人任务的 use agent。它解决通用 LLM 在机器人控制中推理延迟高、动作输出不精确的问题，核心亮点在于后训练流程与实时推理架构的结合，使 Agent 能在闭环控制中快速决策。项目以 Python 实现，适合机器人操作研究、具身智能 Agent 开发及实时工具调用场景的工程验证。",
+  "tags": [
+    "agent",
+    "fine-tuning",
+    "multimodal",
+    "open-source",
+    "reasoning"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-08T08:58:26.972334+00:00",
+  "analyzed_at": "2026-12-08T08:59:02.707388+00:00",
+  "organized_at": "2026-12-08T08:59:43.538797+00:00",
+  "status": "published"
+}

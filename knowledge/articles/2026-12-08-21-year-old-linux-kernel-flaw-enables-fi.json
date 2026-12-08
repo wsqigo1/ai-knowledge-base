@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-08-016",
+  "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+  "source": "hackernews-top",
+  "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+  "summary": "Linux内核存在长达21年的IPv6分片处理漏洞，攻击者可构造特制IPv6数据包绕过防火墙规则。该漏洞源于netfilter对IPv6分片重组逻辑的缺陷，导致防火墙无法正确检查分片后的数据包，从而允许恶意流量穿透防护。核心技术点在于利用IPv6分片偏移与重叠分片绕过连接跟踪和过滤规则，影响所有启用IPv6防火墙的Linux系统。适用场景包括企业网络边界防护、云主机安全组及任何依赖Linux netfilter的防火墙部署，需及时打补丁或禁用IPv6分片转发。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "benchmark"
+  ],
+  "score": 7.0,
+  "collected_at": "2026-12-08T08:58:27.209298+00:00",
+  "analyzed_at": "2026-12-08T08:59:18.348465+00:00",
+  "organized_at": "2026-12-08T08:59:43.538797+00:00",
+  "status": "published"
+}

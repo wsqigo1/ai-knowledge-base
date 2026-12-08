@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-08-014",
+  "title": "Finding a zero-day RCE in Zoom's custom video codec",
+  "source": "hackernews-top",
+  "url": "https://mrbruh.com/zoom/",
+  "summary": "该文章详细披露了在 Zoom 自定义视频编解码器中发现的零日 RCE 漏洞的完整挖掘过程。作者通过逆向分析 Zoom 私有的视频编解码实现，定位到内存破坏类缺陷，并构造出可远程触发的利用链。核心技术亮点在于对闭源编解码器的逆向工程方法、模糊测试策略以及从崩溃到稳定利用的工程化路径。文章对安全研究员和音视频开发工程师具有较高参考价值，尤其适用于客户端软件漏洞挖掘、编解码器安全审计和远程攻击面分析等场景。",
+  "tags": [
+    "developer-tools",
+    "benchmark",
+    "open-source"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-08T08:58:27.209298+00:00",
+  "analyzed_at": "2026-12-08T08:59:12.383723+00:00",
+  "organized_at": "2026-12-08T08:59:43.538797+00:00",
+  "status": "published"
+}

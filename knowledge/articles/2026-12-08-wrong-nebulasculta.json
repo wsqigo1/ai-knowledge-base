@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-08-001",
+  "title": "wrong-nebula/sculta",
+  "source": "github-trending",
+  "url": "https://github.com/wrong-nebula/sculta",
+  "summary": "sculta 是 headless Blender 的纯 Rust 重写版本，体积仅 1.2 MB，面向 AI agents 提供 3D B-rep 建模引擎、CLI 与 MCP server。它解决的是传统 Blender 依赖重、难以被 agent 直接调用的问题，让 LLM 可通过 MCP 协议以轻量方式驱动 3D 建模与 CAD 操作。核心技术亮点包括纯 Rust 实现带来的小体积与低依赖、B-rep 几何内核，以及对 3MF/glTF 等格式的支持。适用场景为 AI agent 驱动的 3D 内容生成、CAD 自动化与工具链集成。",
+  "tags": [
+    "mcp",
+    "agent",
+    "tool-use",
+    "open-source",
+    "multimodal"
+  ],
+  "score": 7.4,
+  "collected_at": "2026-12-08T08:58:26.972334+00:00",
+  "analyzed_at": "2026-12-08T08:58:30.589067+00:00",
+  "organized_at": "2026-12-08T08:59:43.538797+00:00",
+  "status": "published"
+}

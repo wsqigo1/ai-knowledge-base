@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-08-013",
+  "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+  "source": "hackernews-top",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+  "summary": "Linux 内核自 4.11 起存在一个 TCP 端口劫持漏洞：非特权用户可利用 bind() 到未监听端口时的行为差异，抢占本应属于其他服务的端口。该问题源于内核在端口分配与 SO_REUSEADDR 处理上的竞态条件，攻击者可借此实施中间人攻击或服务劫持。核心技术点在于无需 root 权限即可触发，影响面覆盖大量现代 Linux 发行版。适用于系统安全评估、服务器加固与内核补丁管理场景，对运维和 AI 基础设施安全有直接参考价值。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "benchmark"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-08T08:58:27.209298+00:00",
+  "analyzed_at": "2026-12-08T08:59:06.731497+00:00",
+  "organized_at": "2026-12-08T08:59:43.538797+00:00",
+  "status": "published"
+}

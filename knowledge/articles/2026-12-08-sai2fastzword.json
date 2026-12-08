@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-08-002",
+  "title": "sai2fast/zword",
+  "source": "github-trending",
+  "url": "https://github.com/sai2fast/zword",
+  "summary": "zword 是一个用 Rust 编写的逆向工程引擎，专为 AI agent 设计，可在数秒内反编译完整二进制文件，且每个结论都可追溯到原始字节作为证据。它解决了 AI agent 在二进制分析场景中缺乏可靠、可验证逆向能力的问题，核心技术亮点在于将反编译结果与原始字节级证据绑定，提升分析可信度。适用场景包括安全研究、漏洞分析、恶意软件逆向以及需要 agent 自主完成二进制理解的自动化工作流。",
+  "tags": [
+    "agent",
+    "developer-tools",
+    "open-source",
+    "tool-use",
+    "reasoning"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-08T08:58:26.972334+00:00",
+  "analyzed_at": "2026-12-08T08:58:43.259918+00:00",
+  "organized_at": "2026-12-08T08:59:43.538797+00:00",
+  "status": "published"
+}

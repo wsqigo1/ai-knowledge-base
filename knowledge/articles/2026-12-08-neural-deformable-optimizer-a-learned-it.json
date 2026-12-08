@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-08-015",
+  "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+  "source": "hackernews-top",
+  "url": "https://zhoujingyu.com/nedo/",
+  "summary": "Neural Deformable Optimizer 是一种面向布料仿真的学习型迭代求解器，将传统物理仿真中的数值优化迭代过程用神经网络替代或加速。它解决布料仿真中高精度物理求解计算昂贵、难以实时的问题，核心亮点在于用可学习的优化器在保持物理合理性的同时大幅降低迭代成本，并具备泛化到不同布料配置的潜力。适用场景包括游戏与影视中的实时布料动画、虚拟试衣、机器人操作中的柔性物体仿真，以及需要高效物理求解的图形学与具身智能研究。",
+  "tags": [
+    "open-source",
+    "benchmark",
+    "reasoning",
+    "multimodal"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-08T08:58:27.209298+00:00",
+  "analyzed_at": "2026-12-08T08:59:16.199309+00:00",
+  "organized_at": "2026-12-08T08:59:43.538797+00:00",
+  "status": "published"
+}

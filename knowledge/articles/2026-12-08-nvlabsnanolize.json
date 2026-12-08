@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-08-012",
+  "title": "NVlabs/nanolize",
+  "source": "github-trending",
+  "url": "https://github.com/NVlabs/nanolize",
+  "summary": "Nanolize 是 NVIDIA 实验室开源的工具，借助 LLM coding agents（Claude Code、Codex 等）将任意代码仓库自动精简为 nano 版本，在保留选定行为的前提下将代码量减半。它面向代码库膨胀与维护成本问题，核心思路是让 agent 分析仓库结构、识别冗余实现，并执行有约束的重构与裁剪，同时通过行为保留验证确保功能不退化。适用于遗留项目瘦身、教学示例提炼、依赖精简及 agent 驱动的自动化重构研究场景。",
+  "tags": [
+    "code-generation",
+    "agent",
+    "developer-tools",
+    "open-source",
+    "large-language-model"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-08T08:58:26.972334+00:00",
+  "analyzed_at": "2026-12-08T08:59:04.300588+00:00",
+  "organized_at": "2026-12-08T08:59:43.538797+00:00",
+  "status": "published"
+}

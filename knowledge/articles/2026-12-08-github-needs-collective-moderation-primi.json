@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-08-023",
+  "title": "GitHub needs collective moderation primitives",
+  "source": "hackernews-top",
+  "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+  "summary": "该条目讨论 GitHub 平台缺乏集体审核原语（collective moderation primitives）的问题，主张为开源社区引入可组合的协作治理机制。核心在于解决大型仓库中维护者权限集中、垃圾 PR/issue 泛滥、恶意贡献难以协同处置等痛点，提出将审核动作抽象为可复用原语，支持多人联合决策与责任追溯。技术亮点是借鉴分布式治理与权限模型设计，强调原语的组合性与透明性。适用场景包括开源项目维护、平台治理工具开发及社区协作流程设计，对 AI 工程师参与开源协作与构建审核自动化有参考价值。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-08T08:58:27.209298+00:00",
+  "analyzed_at": "2026-12-08T08:59:43.412181+00:00",
+  "organized_at": "2026-12-08T08:59:43.538797+00:00",
+  "status": "published"
+}

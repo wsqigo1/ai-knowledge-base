@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-08-007",
+  "title": "QwinkleTee/fastsh",
+  "source": "github-trending",
+  "url": "https://github.com/QwinkleTee/fastsh",
+  "summary": "Fastsh 是一个用 Rust 编写的独立 Windows 可执行文件，集成了快速原生命令运行器、智能网页蒸馏器和 MCP server 三项功能。它解决 Windows 10/11 上命令行工具启动慢、网页内容提取繁琐以及 AI 工具与本地系统集成困难的问题。核心技术亮点在于单文件 .exe 无依赖部署、Rust 带来的高性能与低延迟，以及内置 MCP server 使 LLM 能直接调用本地命令和网页蒸馏能力。适用场景包括 AI 工程师在 Windows 上构建本地 agent 工作流、快速提取网页正文供 RAG 使用，以及通过 MCP 协议将系统命令暴露给大模型。",
+  "tags": [
+    "mcp",
+    "developer-tools",
+    "workflow-automation",
+    "tool-use",
+    "open-source"
+  ],
+  "score": 7.0,
+  "collected_at": "2026-12-08T08:58:26.972334+00:00",
+  "analyzed_at": "2026-12-08T08:58:56.390586+00:00",
+  "organized_at": "2026-12-08T08:59:43.538797+00:00",
+  "status": "published"
+}
