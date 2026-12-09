@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-09-014",
+  "title": "Windows Subsystem for macOS",
+  "source": "hackernews-top",
+  "url": "https://github.com/mxhm11cr/WSM",
+  "summary": "该项目在 macOS 上实现类似 Windows Subsystem for Linux 的子系统能力，允许在 Mac 上运行 Windows 应用或环境。它解决跨平台开发与测试中需要频繁切换操作系统的问题，核心技术亮点在于虚拟化与系统调用兼容层的设计。适用场景包括跨平台软件测试、Windows 应用在 Mac 上的轻量运行，以及开发者统一工作流。对 AI 工程师而言，若需在 Mac 上运行 Windows 专属的模型训练或推理工具链，有一定参考价值，但领域匹配度一般。",
+  "tags": [
+    "developer-tools",
+    "workflow-automation",
+    "open-source"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-09T08:29:45.453754+00:00",
+  "analyzed_at": "2026-12-09T08:30:49.254612+00:00",
+  "organized_at": "2026-12-09T08:31:09.381774+00:00",
+  "status": "published"
+}

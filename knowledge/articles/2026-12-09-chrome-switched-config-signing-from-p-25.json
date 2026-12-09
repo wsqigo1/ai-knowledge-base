@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-09-008",
+  "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+  "source": "hackernews-top",
+  "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+  "summary": "Chrome 将配置签名机制从单一 P-256 椭圆曲线升级为 ML-DSA（后量子密码算法）与 P-256 的混合方案。此举旨在应对量子计算对传统公钥密码的潜在威胁，提前为浏览器配置分发链路建立抗量子能力。核心技术亮点是混合签名：同时使用后量子 ML-DSA 和经典 P-256，任一算法被攻破仍可保证安全性，并兼容现有验证流程。该方案适用于浏览器自动更新、配置下发等需要长期安全性的软件供应链场景，对 AI 工程师在模型分发与更新签名设计上有参考价值。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-09T08:29:45.453754+00:00",
+  "analyzed_at": "2026-12-09T08:30:32.427510+00:00",
+  "organized_at": "2026-12-09T08:31:09.381774+00:00",
+  "status": "published"
+}

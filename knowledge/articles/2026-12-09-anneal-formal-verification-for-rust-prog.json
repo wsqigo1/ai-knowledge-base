@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-09-005",
+  "title": "Anneal – Formal verification for Rust programs in Lean 4",
+  "source": "hackernews-top",
+  "url": "https://github.com/google/anneal",
+  "summary": "Anneal 是一个将 Rust 程序形式化验证引入 Lean 4 的开源工具，旨在解决 Rust 代码在安全性关键场景下缺乏严格数学证明的问题。其核心技术亮点在于将 Rust 程序语义翻译到 Lean 4 定理证明器中，利用 Lean 4 的依赖类型系统和自动化策略进行验证，从而在编译期之外提供更强的正确性保证。该工具适用于对内存安全、并发正确性有高要求的系统软件、嵌入式开发及区块链智能合约等场景，帮助开发者在保持 Rust 性能优势的同时获得形式化验证能力。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "formal-verification",
+    "rust",
+    "lean4"
+  ],
+  "score": 7.5,
+  "collected_at": "2026-12-09T08:29:45.453754+00:00",
+  "analyzed_at": "2026-12-09T08:30:22.679699+00:00",
+  "organized_at": "2026-12-09T08:31:09.381774+00:00",
+  "status": "published"
+}

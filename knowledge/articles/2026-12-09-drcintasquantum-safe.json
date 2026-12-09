@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-09-003",
+  "title": "DrCintas/quantum-safe",
+  "source": "github-trending",
+  "url": "https://github.com/DrCintas/quantum-safe",
+  "summary": "DrCintas/quantum-safe 是一个面向 Claude Code 等 agent 平台的 skill，用于将任意代码库迁移到后量子密码学（PQC）。它解决现有系统在量子计算威胁下仍使用弱加密算法、且人工迁移易破坏兼容性的问题。核心技术亮点包括：自动扫描并定位弱 crypto 调用，替换为 hybrid ML-KEM、ML-DSA、SLH-DSA 等 NIST 标准算法，并通过测试与 TLS 握手检查验证迁移后系统仍可正常工作，体现 crypto-agility 设计。适用场景为需要合规或前瞻性安全加固的 Python/多语言代码库、CI 安全流水线及 agent 驱动的自动化重构。",
+  "tags": [
+    "agent",
+    "developer-tools",
+    "open-source",
+    "tool-use",
+    "workflow-automation"
+  ],
+  "score": 7.0,
+  "collected_at": "2026-12-09T08:29:45.305925+00:00",
+  "analyzed_at": "2026-12-09T08:30:18.482806+00:00",
+  "organized_at": "2026-12-09T08:31:09.381774+00:00",
+  "status": "published"
+}
