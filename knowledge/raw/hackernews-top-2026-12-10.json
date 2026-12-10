@@ -1,0 +1,396 @@
+{
+  "source": "hackernews-top",
+  "collected_at": "2026-12-10T11:59:06.144982+00:00",
+  "date": "2026-12-10",
+  "count": 20,
+  "items": [
+    {
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "source": "hackernews-top",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "hn_url": "https://news.ycombinator.com/item?id=50836021",
+      "description": "",
+      "hn_score": 286,
+      "comments": 185,
+      "collected_at": "2026-12-10T11:59:05.039107+00:00",
+      "published_at": "2026-12-10T11:59:05.039107+00:00",
+      "summary": "Cloudflare 在比利时被强制要求撤出 1.1.1.1 DNS 解析服务，起因是当地法院依据反盗版裁决要求 ISP 层屏蔽侵权网站，而 Cloudflare 的公共 DNS 被认定为规避手段。该事件涉及公共 DNS 服务与版权执法之间的法律冲突，核心技术点在于 DNS over HTTPS（DoH）和 DNS over TLS（DoT）的加密解析如何影响网络中立与内容过滤。对 AI 工程师而言，此事件提醒在构建依赖公共 DNS 的 RAG 或 agent 系统时需考虑区域合规风险与解析可用性。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2026-12-10T11:59:33.260479+00:00"
+    },
+    {
+      "title": "Run iOS 27 as an App on Android",
+      "source": "hackernews-top",
+      "url": "https://github.com/tiann/iDroid",
+      "hn_url": "https://news.ycombinator.com/item?id=50833569",
+      "description": "",
+      "hn_score": 326,
+      "comments": 120,
+      "collected_at": "2026-12-10T11:59:05.039107+00:00",
+      "published_at": "2026-12-10T11:59:05.039107+00:00",
+      "summary": "该项目展示如何在 Android 设备上以 App 形式运行 iOS 27 系统镜像，本质是跨平台虚拟化/模拟方案。它解决的是在非苹果硬件上体验或测试 iOS 环境的需求，核心技术亮点可能涉及容器化、系统级虚拟化或兼容层（如基于 QEMU 或类似方案），并针对移动端 ARM 架构做了适配。适用场景包括移动开发者的跨平台测试、系统研究、以及技术演示。但需注意此类项目通常存在性能损耗、兼容性限制和法律风险，对 AI 工程师的直接实用价值有限，更多是系统层技术探索。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "benchmark"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2026-12-10T11:59:34.629392+00:00"
+    },
+    {
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "source": "hackernews-top",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "hn_url": "https://news.ycombinator.com/item?id=50826306",
+      "description": "",
+      "hn_score": 1141,
+      "comments": 440,
+      "collected_at": "2026-12-10T11:59:05.039107+00:00",
+      "published_at": "2026-12-10T11:59:05.039107+00:00",
+      "summary": "该条目讨论互联网加密基础设施的治理问题，核心主张是互联网需要新的加密锁（即密码学协议与密钥管理机制），且不应由 NSA 等政府机构主导标准制定。它针对的是当前 TLS/PKI 体系过度依赖少数机构、存在后门与集中化信任风险的问题。技术亮点在于倡导开放、可验证、去中心化的密码学标准与实现，强调透明性与社区审计。适用场景包括网络安全协议设计、开源密码学库选型、隐私保护系统架构，以及对政府监管加密标准的政策讨论。对 AI 工程师而言，直接技术关联较弱，但在构建安全 agent 通信、RAG 数据加密与模型权重保护时可作为安全治理参考。",
+      "tags": [
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 5.2,
+      "analyzed_at": "2026-12-10T11:59:36.264963+00:00"
+    },
+    {
+      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+      "source": "hackernews-top",
+      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+      "hn_url": "https://news.ycombinator.com/item?id=50817238",
+      "description": "",
+      "hn_score": 110,
+      "comments": 58,
+      "collected_at": "2026-12-10T11:59:05.039107+00:00",
+      "published_at": "2026-12-10T11:59:05.039107+00:00",
+      "summary": "Vevo 宣布终止运营，但其音乐视频内容将继续保留在平台上。该条目并非技术项目或研究文章，而是关于流媒体音乐视频服务商业动态的新闻。核心信息在于服务停止但内容资产存续，涉及版权授权与平台迁移问题。对 AI 工程师而言，此条目缺乏技术深度与直接实用价值，仅可作为媒体行业动态参考。",
+      "tags": [
+        "open-source",
+        "multimodal",
+        "developer-tools"
+      ],
+      "score": 2.5,
+      "analyzed_at": "2026-12-10T11:59:37.151167+00:00"
+    },
+    {
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "source": "hackernews-top",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "hn_url": "https://news.ycombinator.com/item?id=50835309",
+      "description": "",
+      "hn_score": 44,
+      "comments": 13,
+      "collected_at": "2026-12-10T11:59:05.039107+00:00",
+      "published_at": "2026-12-10T11:59:05.039107+00:00",
+      "summary": "作者用约7美元成本修复了六台变砖的 Google WiFi 路由器，方法是通过与 Claude 进行\"橡皮鸭式\"对话（rubberducking）逐步排查问题。核心亮点在于将 LLM 作为调试伙伴，借助其推理能力跨越硬件、固件与网络协议的多重障碍，最终完成设备恢复。该实践展示了 LLM 在嵌入式系统与硬件故障排查中的辅助价值，适用于硬件黑客、嵌入式工程师及希望利用 AI 加速调试流程的开发者。",
+      "tags": [
+        "large-language-model",
+        "reasoning",
+        "ai-assistant",
+        "developer-tools",
+        "open-source"
+      ],
+      "score": 7.0,
+      "analyzed_at": "2026-12-10T11:59:38.361767+00:00"
+    },
+    {
+      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "source": "hackernews-top",
+      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+      "hn_url": "https://news.ycombinator.com/item?id=50807851",
+      "description": "",
+      "hn_score": 200,
+      "comments": 66,
+      "collected_at": "2026-12-10T11:59:05.039107+00:00",
+      "published_at": "2026-12-10T11:59:05.039107+00:00",
+      "summary": "该文章讨论 Linux 系统在内存压力下的应对方案，聚焦 swap、zram 与 zswap 三种机制。它解决的是物理内存不足时系统性能骤降甚至 OOM 的问题，核心亮点在于对比 zram（内存内压缩块设备）与 zswap（压缩缓存前端）的架构差异、压缩算法选择及调优参数，并给出实际配置建议。适用场景包括低内存服务器、容器密集部署环境以及 AI 工程师在本地运行大模型或数据处理任务时缓解内存瓶颈。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "benchmark"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-10T11:59:39.339246+00:00"
+    },
+    {
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "source": "hackernews-top",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "hn_url": "https://news.ycombinator.com/item?id=50832741",
+      "description": "",
+      "hn_score": 253,
+      "comments": 146,
+      "collected_at": "2026-12-10T11:59:05.039107+00:00",
+      "published_at": "2026-12-10T11:59:05.039107+00:00",
+      "summary": "Meta 发布通用脑模型（Universal Brain Model），用单一 encoder 统一处理五类脑机接口设备信号，训练数据达 113k 小时。该工作解决脑电/神经信号跨设备异构、模型难以复用的问题，核心亮点是跨设备统一表征学习与大规模多设备预训练，降低下游脑解码任务的适配成本。适用于脑机接口解码、神经科学研究及多模态生理信号建模场景。",
+      "tags": [
+        "multimodal",
+        "benchmark",
+        "open-source",
+        "reasoning"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-10T11:59:40.477118+00:00"
+    },
+    {
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "source": "hackernews-top",
+      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "hn_url": "https://news.ycombinator.com/item?id=50831882",
+      "description": "",
+      "hn_score": 189,
+      "comments": 42,
+      "collected_at": "2026-12-10T11:59:05.039107+00:00",
+      "published_at": "2026-12-10T11:59:05.039107+00:00",
+      "summary": "Fortinet 确认 FortiManager 存在认证绕过漏洞（CVSS 9.6），且已被野外利用。该漏洞允许未授权攻击者绕过身份验证，直接访问管理接口，进而可能控制企业网络设备。核心技术问题在于认证机制缺陷，攻击者可利用特制请求绕过登录校验，实现未授权操作。此事件凸显边界设备安全风险，适用于企业安全运维、漏洞管理及威胁情报场景，提醒管理员及时修补并监控异常访问。",
+      "tags": [
+        "security",
+        "vulnerability",
+        "network",
+        "exploit",
+        "fortinet"
+      ],
+      "score": 6.5,
+      "analyzed_at": "2026-12-10T11:59:41.558279+00:00"
+    },
+    {
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "source": "hackernews-top",
+      "url": "https://olo-desktop.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=50829167",
+      "description": "",
+      "hn_score": 468,
+      "comments": 229,
+      "collected_at": "2026-12-10T11:59:05.039107+00:00",
+      "published_at": "2026-12-10T11:59:05.039107+00:00",
+      "summary": "Olo 是一个面向 Linux 的完整桌面环境，设计理念致敬 BeOS，旨在为 Linux 用户提供轻量、响应迅速且具有独特交互风格的桌面体验。它解决的是现代 Linux 桌面普遍偏重、缺乏统一设计语言的问题，通过借鉴 BeOS 的简洁高效架构，实现低资源占用与流畅的多任务操作。核心技术亮点包括自研的窗口管理、桌面组件与系统集成层，强调原生性能与视觉一致性。适用场景为追求轻量高效桌面环境的 Linux 用户、复古操作系统爱好者，以及希望研究桌面环境架构的开发者。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 5.2,
+      "analyzed_at": "2026-12-10T11:59:42.833967+00:00"
+    },
+    {
+      "title": "Toaster – Turns whatever’s playing into live Strudel code",
+      "source": "hackernews-top",
+      "url": "https://toaster.locust.lol",
+      "hn_url": "https://news.ycombinator.com/item?id=50804005",
+      "description": "",
+      "hn_score": 110,
+      "comments": 18,
+      "collected_at": "2026-12-10T11:59:05.039107+00:00",
+      "published_at": "2026-12-10T11:59:05.039107+00:00",
+      "summary": "Toaster 是一个将正在播放的音频实时转换为 Strudel 代码的开源工具，Strudel 是基于 Web 的 live coding 音乐环境。它解决了音乐人从听感素材到可编辑代码的转换痛点，让用户能把任意音频片段快速转成可编程的音乐模式。核心技术亮点在于实时音频分析与 Strudel 语法映射，可能涉及音频特征提取和模式生成。适用场景包括 live coding 表演、音乐教学、创意编程和快速原型制作，对 AI 工程师而言更多是创意工具而非直接生产力工具。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "multimodal",
+        "code-generation"
+      ],
+      "score": 6.5,
+      "analyzed_at": "2026-12-10T11:59:43.999214+00:00"
+    },
+    {
+      "title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "source": "hackernews-top",
+      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "hn_url": "https://news.ycombinator.com/item?id=50828804",
+      "description": "",
+      "hn_score": 257,
+      "comments": 102,
+      "collected_at": "2026-12-10T11:59:05.039107+00:00",
+      "published_at": "2026-12-10T11:59:05.039107+00:00",
+      "summary": "微软披露 .NET Framework 高危漏洞（CVE-2025-21176 类），未经身份验证的远程攻击者可通过特制请求触发反序列化或类型混淆，在目标系统上执行任意代码。漏洞影响 .NET Framework 的 WCF、ASP.NET 等组件，攻击无需凭据即可利用，风险等级高。核心技术点在于绕过类型检查实现远程代码执行，微软已发布补丁，建议企业优先修复并限制暴露面。适用于使用 .NET Framework 构建服务端应用的企业安全团队与后端工程师。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "security"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-10T11:59:45.227943+00:00"
+    },
+    {
+      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+      "source": "hackernews-top",
+      "url": "https://github.com/apple-aiml-research/ml-simplefold",
+      "hn_url": "https://news.ycombinator.com/item?id=50834275",
+      "description": "",
+      "hn_score": 38,
+      "comments": 0,
+      "collected_at": "2026-12-10T11:59:05.039107+00:00",
+      "published_at": "2026-12-10T11:59:05.039107+00:00",
+      "summary": "Simplefold2 是面向生物分子共折叠（biomolecular co-folding）的开源 Transformer 模型，旨在高效预测蛋白质、配体等复合物的三维结构。它针对传统折叠模型计算开销大、多链/多分子场景泛化弱的问题，以 Transformer 架构替代部分几何深度学习组件，在保持精度的同时提升推理效率。核心技术亮点包括统一的共折叠建模、注意力机制驱动的分子间交互建模，以及更轻量的训练/推理流程。适用于药物发现中的蛋白-配体对接、复合物结构预测与生物信息学研究场景。",
+      "tags": [
+        "open-source",
+        "multimodal",
+        "benchmark",
+        "reasoning"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-10T11:59:46.520410+00:00"
+    },
+    {
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "source": "hackernews-top",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "hn_url": "https://news.ycombinator.com/item?id=50831338",
+      "description": "",
+      "hn_score": 188,
+      "comments": 77,
+      "collected_at": "2026-12-10T11:59:05.039107+00:00",
+      "published_at": "2026-12-10T11:59:05.039107+00:00",
+      "summary": "Cisco Secure Email Gateway 存在未认证远程代码执行漏洞（unauthenticated root RCE），目前正被活跃利用。该漏洞允许攻击者在无需认证的情况下以 root 权限执行任意代码，直接威胁邮件网关的完整性与企业内网安全。核心技术点在于漏洞利用链的未授权访问与提权机制，属于基础设施安全领域的严重威胁。适用场景包括企业安全运维团队、邮件系统管理员及漏洞应急响应人员，需立即排查并修补受影响设备。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-10T11:59:47.489231+00:00"
+    },
+    {
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "source": "hackernews-top",
+      "url": "https://weightspacelabs.ai/theta/",
+      "hn_url": "https://news.ycombinator.com/item?id=50823377",
+      "description": "",
+      "hn_score": 561,
+      "comments": 182,
+      "collected_at": "2026-12-10T11:59:05.039107+00:00",
+      "published_at": "2026-12-10T11:59:05.039107+00:00",
+      "summary": "Theta 是一个直接在神经网络权重上训练的基础模型，旨在解决传统模型依赖文本/图像等输入数据、无法直接理解或生成模型参数的问题。其核心技术亮点在于将权重视为一种新的数据模态进行建模，可能涉及权重编码、参数空间学习与跨模型泛化。该工作为模型分析、权重生成、迁移学习与模型压缩等场景提供了新思路，对 AI 工程师理解模型内部表示和开发权重级工具具有潜在价值。",
+      "tags": [
+        "large-language-model",
+        "fine-tuning",
+        "open-source",
+        "benchmark"
+      ],
+      "score": 7.5,
+      "analyzed_at": "2026-12-10T11:59:48.923649+00:00"
+    },
+    {
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "source": "hackernews-top",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "hn_url": "https://news.ycombinator.com/item?id=50828982",
+      "description": "",
+      "hn_score": 629,
+      "comments": 302,
+      "collected_at": "2026-12-10T11:59:05.039107+00:00",
+      "published_at": "2026-12-10T11:59:05.039107+00:00",
+      "summary": "该条目报道奥克兰市在教室安装空气净化器后学生缺勤率下降的公共卫生干预研究，属于环境健康与教育交叉领域的实证观察。研究通过对比安装前后缺勤数据，量化空气净化对减少因病缺课的因果效应，核心亮点在于利用真实世界准实验设计评估室内空气质量改善的健康收益。适用场景包括学校设施管理、公共卫生政策制定及环境健康研究，但与 AI/LLM 工程技术无直接关联，对 AI 工程师的参考价值有限。",
+      "tags": [
+        "benchmark",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 3.2,
+      "analyzed_at": "2026-12-10T11:59:50.141815+00:00"
+    },
+    {
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "source": "hackernews-top",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "hn_url": "https://news.ycombinator.com/item?id=50833479",
+      "description": "",
+      "hn_score": 356,
+      "comments": 253,
+      "collected_at": "2026-12-10T11:59:05.039107+00:00",
+      "published_at": "2026-12-10T11:59:05.039107+00:00",
+      "summary": "美国国会提出的一项联邦法案（PDF），旨在为前沿AI（frontier AI）建立联邦层面的监管框架。该法案试图解决前沿大模型能力快速提升而现有监管缺位的问题，核心亮点在于将高风险前沿AI系统纳入联邦监督、要求透明度与安全评估，并可能涉及模型能力阈值、报告义务与合规审查。适用场景包括AI政策研究、合规团队、模型开发者及关注监管动向的工程师，用于预判未来合规成本与技术路线约束。",
+      "tags": [
+        "large-language-model",
+        "benchmark",
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-10T11:59:51.301830+00:00"
+    },
+    {
+      "title": "GPUI Has Its Own Repository",
+      "source": "hackernews-top",
+      "url": "https://zed.dev/blog/gpui-own-repository",
+      "hn_url": "https://news.ycombinator.com/item?id=50827147",
+      "description": "",
+      "hn_score": 257,
+      "comments": 81,
+      "collected_at": "2026-12-10T11:59:05.039107+00:00",
+      "published_at": "2026-12-10T11:59:05.039107+00:00",
+      "summary": "GPUI 是 Zed 编辑器团队开发的 Rust 高性能 GPU 加速 UI 框架，现已从 Zed 主仓库独立为专属仓库。它解决的是传统 UI 框架在渲染性能和响应速度上的瓶颈，通过直接利用 GPU 进行绘制，实现低延迟、高帧率的原生界面。核心技术亮点包括基于 Rust 的零成本抽象、声明式 UI 构建、以及针对编辑器场景优化的渲染管线。适用场景包括需要高性能图形界面的桌面应用、代码编辑器、IDE 以及实时交互工具的开发。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 7.0,
+      "analyzed_at": "2026-12-10T11:59:52.420834+00:00"
+    },
+    {
+      "title": "Oil Wells Hidden in Plain Sight in L.A",
+      "source": "hackernews-top",
+      "url": "https://lamag.com/technology/hidden-oil-wells/",
+      "hn_url": "https://news.ycombinator.com/item?id=50831582",
+      "description": "",
+      "hn_score": 90,
+      "comments": 38,
+      "collected_at": "2026-12-10T11:59:05.039107+00:00",
+      "published_at": "2026-12-10T11:59:05.039107+00:00",
+      "summary": "该条目为 Hacker News 热门讨论帖，主题是洛杉矶城市环境中隐蔽的油井设施（伪装成建筑、装饰物等），属于城市环境调查与公共安全议题。帖子本身不涉及 AI/LLM 技术，核心内容为地理信息、城市基础设施隐蔽性及监管透明度问题，技术亮点在于通过实地观察与影像资料揭示被掩盖的工业设施。适用场景为城市研究、环境风险沟通与公众科普，对 AI 工程师的技术工作无直接参考价值。",
+      "tags": [
+        "open-source",
+        "benchmark",
+        "developer-tools"
+      ],
+      "score": 2.5,
+      "analyzed_at": "2026-12-10T11:59:53.862652+00:00"
+    },
+    {
+      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "source": "hackernews-top",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "hn_url": "https://news.ycombinator.com/item?id=50826766",
+      "description": "",
+      "hn_score": 1026,
+      "comments": 559,
+      "collected_at": "2026-12-10T11:59:05.039107+00:00",
+      "published_at": "2026-12-10T11:59:05.039107+00:00",
+      "summary": "该条目报道 Anthropic CEO Dario Amodei 被诉讼文件指控批准从 LibGen 种子下载 500 万本书，属版权与 AI 训练数据合规争议。核心问题在于大模型训练语料来源的合法性与企业高管责任，涉及版权法、数据获取伦理及 AI 公司内部决策透明度。技术亮点不在模型本身，而在揭示 LLM 训练数据供应链的灰色地带与法律风险。适用场景为 AI 合规研究、训练数据治理讨论及开源社区版权争议分析。",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "benchmark"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-10T11:59:55.164327+00:00"
+    },
+    {
+      "title": "Looks like the intelligence explosion will happen in 2027 after all",
+      "source": "hackernews-top",
+      "url": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion",
+      "hn_url": "https://news.ycombinator.com/item?id=50822139",
+      "description": "",
+      "hn_score": 225,
+      "comments": 347,
+      "collected_at": "2026-12-10T11:59:05.039107+00:00",
+      "published_at": "2026-12-10T11:59:05.039107+00:00",
+      "summary": "该条目是 Hacker News 上的一篇讨论帖，围绕「智能爆炸（intelligence explosion）是否会在 2027 年发生」展开，核心是对 AI 能力递归自我改进时间线的预测与争论。它本身不是技术实现或工具，而是对 AGI 发展节奏的观点性探讨，涉及 scaling law、递归自我改进、算力与算法进步等概念。技术亮点在于汇集社区对预测模型和证据的辨析，适用场景是 AI 研究者跟踪 AGI 时间线讨论、评估行业预期与风险叙事。",
+      "tags": [
+        "reasoning",
+        "benchmark",
+        "large-language-model"
+      ],
+      "score": 5.5,
+      "analyzed_at": "2026-12-10T11:59:56.332768+00:00"
+    }
+  ]
+}

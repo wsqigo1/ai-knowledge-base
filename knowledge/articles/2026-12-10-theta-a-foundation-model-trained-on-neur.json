@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-10-012",
+  "title": "Theta – A foundation model trained on neural network weights directly",
+  "source": "hackernews-top",
+  "url": "https://weightspacelabs.ai/theta/",
+  "summary": "Theta 是一个直接在神经网络权重上训练的基础模型，旨在解决传统模型依赖文本/图像等输入数据、无法直接理解或生成模型参数的问题。其核心技术亮点在于将权重视为一种新的数据模态进行建模，可能涉及权重编码、参数空间学习与跨模型泛化。该工作为模型分析、权重生成、迁移学习与模型压缩等场景提供了新思路，对 AI 工程师理解模型内部表示和开发权重级工具具有潜在价值。",
+  "tags": [
+    "large-language-model",
+    "fine-tuning",
+    "open-source",
+    "benchmark"
+  ],
+  "score": 7.5,
+  "collected_at": "2026-12-10T11:59:05.039107+00:00",
+  "analyzed_at": "2026-12-10T11:59:48.923649+00:00",
+  "organized_at": "2026-12-10T11:59:56.457260+00:00",
+  "status": "published"
+}

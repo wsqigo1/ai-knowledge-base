@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-10-011",
+  "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+  "source": "hackernews-top",
+  "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+  "summary": "Cisco Secure Email Gateway 存在未认证远程代码执行漏洞（unauthenticated root RCE），目前正被活跃利用。该漏洞允许攻击者在无需认证的情况下以 root 权限执行任意代码，直接威胁邮件网关的完整性与企业内网安全。核心技术点在于漏洞利用链的未授权访问与提权机制，属于基础设施安全领域的严重威胁。适用场景包括企业安全运维团队、邮件系统管理员及漏洞应急响应人员，需立即排查并修补受影响设备。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-10T11:59:05.039107+00:00",
+  "analyzed_at": "2026-12-10T11:59:47.489231+00:00",
+  "organized_at": "2026-12-10T11:59:56.457260+00:00",
+  "status": "published"
+}

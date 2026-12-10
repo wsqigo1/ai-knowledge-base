@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-10-007",
+  "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+  "source": "hackernews-top",
+  "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+  "summary": "Fortinet 确认 FortiManager 存在认证绕过漏洞（CVSS 9.6），且已被野外利用。该漏洞允许未授权攻击者绕过身份验证，直接访问管理接口，进而可能控制企业网络设备。核心技术问题在于认证机制缺陷，攻击者可利用特制请求绕过登录校验，实现未授权操作。此事件凸显边界设备安全风险，适用于企业安全运维、漏洞管理及威胁情报场景，提醒管理员及时修补并监控异常访问。",
+  "tags": [
+    "security",
+    "vulnerability",
+    "network",
+    "exploit",
+    "fortinet"
+  ],
+  "score": 6.5,
+  "collected_at": "2026-12-10T11:59:05.039107+00:00",
+  "analyzed_at": "2026-12-10T11:59:41.558279+00:00",
+  "organized_at": "2026-12-10T11:59:56.457260+00:00",
+  "status": "published"
+}

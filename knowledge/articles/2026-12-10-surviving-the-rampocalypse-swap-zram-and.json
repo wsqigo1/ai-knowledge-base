@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-10-005",
+  "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+  "source": "hackernews-top",
+  "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+  "summary": "该文章讨论 Linux 系统在内存压力下的应对方案，聚焦 swap、zram 与 zswap 三种机制。它解决的是物理内存不足时系统性能骤降甚至 OOM 的问题，核心亮点在于对比 zram（内存内压缩块设备）与 zswap（压缩缓存前端）的架构差异、压缩算法选择及调优参数，并给出实际配置建议。适用场景包括低内存服务器、容器密集部署环境以及 AI 工程师在本地运行大模型或数据处理任务时缓解内存瓶颈。",
+  "tags": [
+    "developer-tools",
+    "open-source",
+    "benchmark"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-10T11:59:05.039107+00:00",
+  "analyzed_at": "2026-12-10T11:59:39.339246+00:00",
+  "organized_at": "2026-12-10T11:59:56.457260+00:00",
+  "status": "published"
+}

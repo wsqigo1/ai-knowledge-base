@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-10-006",
+  "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+  "source": "hackernews-top",
+  "url": "https://github.com/facebookresearch/universal-brain",
+  "summary": "Meta 发布通用脑模型（Universal Brain Model），用单一 encoder 统一处理五类脑机接口设备信号，训练数据达 113k 小时。该工作解决脑电/神经信号跨设备异构、模型难以复用的问题，核心亮点是跨设备统一表征学习与大规模多设备预训练，降低下游脑解码任务的适配成本。适用于脑机接口解码、神经科学研究及多模态生理信号建模场景。",
+  "tags": [
+    "multimodal",
+    "benchmark",
+    "open-source",
+    "reasoning"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-10T11:59:05.039107+00:00",
+  "analyzed_at": "2026-12-10T11:59:40.477118+00:00",
+  "organized_at": "2026-12-10T11:59:56.457260+00:00",
+  "status": "published"
+}

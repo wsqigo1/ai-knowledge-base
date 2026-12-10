@@ -1,7 +1,232 @@
 {
   "updated_at": "2026-05-03T10:00:00Z",
-  "total_count": 3453,
+  "total_count": 3468,
   "entries": [
+    {
+      "id": "kb-2026-12-10-001",
+      "title": "Misakago/langcore-live2d-studio",
+      "source": "github-trending",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "file": "2026-12-10-misakagolangcore-live2d-studio.json",
+      "tags": [
+        "open-source",
+        "multimodal",
+        "ai-assistant",
+        "agent",
+        "developer-tools"
+      ],
+      "score": 7.2,
+      "organized_at": "2026-12-10T11:59:56.457260+00:00"
+    },
+    {
+      "id": "kb-2026-12-10-002",
+      "title": "zahT3/china",
+      "source": "github-trending",
+      "url": "https://github.com/zahT3/china",
+      "file": "2026-12-10-zaht3china.json",
+      "tags": [
+        "large-language-model",
+        "agent",
+        "prompt-engineering",
+        "workflow-automation",
+        "open-source"
+      ],
+      "score": 7.0,
+      "organized_at": "2026-12-10T11:59:56.457260+00:00"
+    },
+    {
+      "id": "kb-2026-12-10-003",
+      "title": "mingzi206-gh/GemBridge",
+      "source": "github-trending",
+      "url": "https://github.com/mingzi206-gh/GemBridge",
+      "file": "2026-12-10-mingzi206-ghgembridge.json",
+      "tags": [
+        "mcp",
+        "developer-tools",
+        "ai-assistant",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 7.4,
+      "organized_at": "2026-12-10T11:59:56.457260+00:00"
+    },
+    {
+      "id": "kb-2026-12-10-004",
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "source": "hackernews-top",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "file": "2026-12-10-unbricking-six-google-wifi-pucks-for-7-b.json",
+      "tags": [
+        "large-language-model",
+        "reasoning",
+        "ai-assistant",
+        "developer-tools",
+        "open-source"
+      ],
+      "score": 7.0,
+      "organized_at": "2026-12-10T11:59:56.457260+00:00"
+    },
+    {
+      "id": "kb-2026-12-10-005",
+      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "source": "hackernews-top",
+      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+      "file": "2026-12-10-surviving-the-rampocalypse-swap-zram-and.json",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "benchmark"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-10T11:59:56.457260+00:00"
+    },
+    {
+      "id": "kb-2026-12-10-006",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "source": "hackernews-top",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "file": "2026-12-10-metas-universal-brain-model-one-encoder-.json",
+      "tags": [
+        "multimodal",
+        "benchmark",
+        "open-source",
+        "reasoning"
+      ],
+      "score": 7.2,
+      "organized_at": "2026-12-10T11:59:56.457260+00:00"
+    },
+    {
+      "id": "kb-2026-12-10-007",
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "source": "hackernews-top",
+      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "file": "2026-12-10-fortinet-confirms-fortimanager-auth-bypa.json",
+      "tags": [
+        "security",
+        "vulnerability",
+        "network",
+        "exploit",
+        "fortinet"
+      ],
+      "score": 6.5,
+      "organized_at": "2026-12-10T11:59:56.457260+00:00"
+    },
+    {
+      "id": "kb-2026-12-10-008",
+      "title": "Toaster – Turns whatever’s playing into live Strudel code",
+      "source": "hackernews-top",
+      "url": "https://toaster.locust.lol",
+      "file": "2026-12-10-toaster-turns-whatevers-playing-into-liv.json",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "multimodal",
+        "code-generation"
+      ],
+      "score": 6.5,
+      "organized_at": "2026-12-10T11:59:56.457260+00:00"
+    },
+    {
+      "id": "kb-2026-12-10-009",
+      "title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "source": "hackernews-top",
+      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "file": "2026-12-10-net-framework-flaw-lets-unauthenticated-.json",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "security"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-10T11:59:56.457260+00:00"
+    },
+    {
+      "id": "kb-2026-12-10-010",
+      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+      "source": "hackernews-top",
+      "url": "https://github.com/apple-aiml-research/ml-simplefold",
+      "file": "2026-12-10-simplefold2-efficient-biomolecular-co-fo.json",
+      "tags": [
+        "open-source",
+        "multimodal",
+        "benchmark",
+        "reasoning"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-10T11:59:56.457260+00:00"
+    },
+    {
+      "id": "kb-2026-12-10-011",
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "source": "hackernews-top",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "file": "2026-12-10-cisco-secure-email-gateway-unauthenticat.json",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.2,
+      "organized_at": "2026-12-10T11:59:56.457260+00:00"
+    },
+    {
+      "id": "kb-2026-12-10-012",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "source": "hackernews-top",
+      "url": "https://weightspacelabs.ai/theta/",
+      "file": "2026-12-10-theta-a-foundation-model-trained-on-neur.json",
+      "tags": [
+        "large-language-model",
+        "fine-tuning",
+        "open-source",
+        "benchmark"
+      ],
+      "score": 7.5,
+      "organized_at": "2026-12-10T11:59:56.457260+00:00"
+    },
+    {
+      "id": "kb-2026-12-10-013",
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "source": "hackernews-top",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "file": "2026-12-10-a-bill-to-provide-for-federal-oversight-.json",
+      "tags": [
+        "large-language-model",
+        "benchmark",
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 6.2,
+      "organized_at": "2026-12-10T11:59:56.457260+00:00"
+    },
+    {
+      "id": "kb-2026-12-10-014",
+      "title": "GPUI Has Its Own Repository",
+      "source": "hackernews-top",
+      "url": "https://zed.dev/blog/gpui-own-repository",
+      "file": "2026-12-10-gpui-has-its-own-repository.json",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 7.0,
+      "organized_at": "2026-12-10T11:59:56.457260+00:00"
+    },
+    {
+      "id": "kb-2026-12-10-015",
+      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "source": "hackernews-top",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "file": "2026-12-10-dario-amodei-approved-torrenting-5m-book.json",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "benchmark"
+      ],
+      "score": 6.2,
+      "organized_at": "2026-12-10T11:59:56.457260+00:00"
+    },
     {
       "id": "kb-2026-12-09-001",
       "title": "DominikScholz/walzer",
@@ -52000,5 +52225,5 @@
       "score": 8.2
     }
   ],
-  "last_updated": "2026-12-09T08:31:09.646794+00:00"
+  "last_updated": "2026-12-10T11:59:56.766841+00:00"
 }

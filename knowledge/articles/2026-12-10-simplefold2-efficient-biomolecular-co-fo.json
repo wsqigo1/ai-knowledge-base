@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-10-010",
+  "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+  "source": "hackernews-top",
+  "url": "https://github.com/apple-aiml-research/ml-simplefold",
+  "summary": "Simplefold2 是面向生物分子共折叠（biomolecular co-folding）的开源 Transformer 模型，旨在高效预测蛋白质、配体等复合物的三维结构。它针对传统折叠模型计算开销大、多链/多分子场景泛化弱的问题，以 Transformer 架构替代部分几何深度学习组件，在保持精度的同时提升推理效率。核心技术亮点包括统一的共折叠建模、注意力机制驱动的分子间交互建模，以及更轻量的训练/推理流程。适用于药物发现中的蛋白-配体对接、复合物结构预测与生物信息学研究场景。",
+  "tags": [
+    "open-source",
+    "multimodal",
+    "benchmark",
+    "reasoning"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-10T11:59:05.039107+00:00",
+  "analyzed_at": "2026-12-10T11:59:46.520410+00:00",
+  "organized_at": "2026-12-10T11:59:56.457260+00:00",
+  "status": "published"
+}

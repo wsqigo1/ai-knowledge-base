@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-10-003",
+  "title": "mingzi206-gh/GemBridge",
+  "source": "github-trending",
+  "url": "https://github.com/mingzi206-gh/GemBridge",
+  "summary": "GemBridge 是一个 Python 工具，通过 HTTPS 将云端 AI 客户端（Gemini Web、Claude Web）桥接到本地代码仓库，使网页版 AI 助手能直接读写本地文件。它解决了云端 AI 无法访问本地开发环境的问题，核心亮点包括原生 Remote MCP 支持（/mcp + OAuth 2.1）、Local MCP Hub、loopback 控制台和自动 checkpoint，仅需两个 Python 依赖，通过 uvx gembridge up 即可启动。适用于希望用 Gemini/Claude 网页版辅助本地编码、调试和仓库操作的开发者，尤其适合 MCP 生态下的 agent 工作流集成。",
+  "tags": [
+    "mcp",
+    "developer-tools",
+    "ai-assistant",
+    "open-source",
+    "workflow-automation"
+  ],
+  "score": 7.4,
+  "collected_at": "2026-12-10T11:59:04.830427+00:00",
+  "analyzed_at": "2026-12-10T11:59:32.201515+00:00",
+  "organized_at": "2026-12-10T11:59:56.457260+00:00",
+  "status": "published"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-10-009",
+  "title": ".NET Framework flaw lets unauthenticated attackers run code",
+  "source": "hackernews-top",
+  "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+  "summary": "微软披露 .NET Framework 高危漏洞（CVE-2025-21176 类），未经身份验证的远程攻击者可通过特制请求触发反序列化或类型混淆，在目标系统上执行任意代码。漏洞影响 .NET Framework 的 WCF、ASP.NET 等组件，攻击无需凭据即可利用，风险等级高。核心技术点在于绕过类型检查实现远程代码执行，微软已发布补丁，建议企业优先修复并限制暴露面。适用于使用 .NET Framework 构建服务端应用的企业安全团队与后端工程师。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "security"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-10T11:59:05.039107+00:00",
+  "analyzed_at": "2026-12-10T11:59:45.227943+00:00",
+  "organized_at": "2026-12-10T11:59:56.457260+00:00",
+  "status": "published"
+}
