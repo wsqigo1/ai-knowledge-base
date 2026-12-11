@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-11-002",
+  "title": "Covex-Code/covex-neuron",
+  "source": "github-trending",
+  "url": "https://github.com/Covex-Code/covex-neuron",
+  "summary": "Covex-Neuron 是面向 AWS Trainium 芯片的生产级 LLM 推理引擎与 NKI kernel 栈，基于 vLLM 构建。它解决的是在 Trainium 上高效部署大模型推理的工程难题，尤其是 MoE 架构下的性能瓶颈。核心技术亮点包括定制 NKI kernel 优化、与 Neuron SDK 深度集成、针对 Trainium 硬件特性的性能调优。适用场景为在 AWS 云上使用 Trainium 实例进行大规模 LLM 推理服务的团队，尤其是需要 MoE 模型高效部署的工程场景。",
+  "tags": [
+    "large-language-model",
+    "open-source",
+    "benchmark",
+    "developer-tools"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-11T12:45:10.068595+00:00",
+  "analyzed_at": "2026-12-11T12:45:16.372123+00:00",
+  "organized_at": "2026-12-11T12:46:10.361979+00:00",
+  "status": "published"
+}

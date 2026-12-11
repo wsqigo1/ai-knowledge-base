@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-11-016",
+  "title": "Tensordyne is making AI more efficient using logarithms",
+  "source": "hackernews-top",
+  "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
+  "summary": "Tensordyne 是一家致力于用对数（logarithm）运算提升 AI 计算效率的初创公司。其核心思路是将神经网络中的乘加运算转换为对数域中的加法运算，从而大幅降低计算复杂度与能耗，尤其针对 Transformer 等大模型推理场景。技术亮点在于对数数制（logarithmic number system）的硬件/算法协同设计，可在保持模型精度的前提下减少乘法器开销。适用场景包括边缘端推理、大规模 LLM 部署及低功耗 AI 芯片设计。目前 HN 热度较低（23 分），公开技术细节有限，实际落地效果有待验证。",
+  "tags": [
+    "large-language-model",
+    "benchmark",
+    "open-source",
+    "developer-tools"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-11T12:45:10.244156+00:00",
+  "analyzed_at": "2026-12-11T12:46:04.574470+00:00",
+  "organized_at": "2026-12-11T12:46:10.361979+00:00",
+  "status": "published"
+}

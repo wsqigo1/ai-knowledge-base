@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-11-010",
+  "title": "Anthropic claims that their internal model can improve itself",
+  "source": "hackernews-top",
+  "url": "https://www.anthropic.com/news/risk-report-updates",
+  "summary": "Anthropic 声称其内部模型具备自我改进能力，即模型可在无外部人工干预下迭代优化自身表现。该方向针对 LLM 能力提升依赖大量人工标注与调优的瓶颈，探索模型自主生成训练信号、自我评估与迭代的闭环机制。核心技术亮点在于将自我改进从理论讨论推进到内部模型层面的实证尝试，涉及自我评估、反馈生成与训练循环设计。适用场景包括降低对齐与能力提升的人力成本、构建可持续进化的 AI 系统，但外部可复现性与具体机制披露有限，需谨慎看待其工程落地价值。",
+  "tags": [
+    "large-language-model",
+    "reasoning",
+    "fine-tuning",
+    "benchmark"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-11T12:45:10.244156+00:00",
+  "analyzed_at": "2026-12-11T12:45:54.709053+00:00",
+  "organized_at": "2026-12-11T12:46:10.361979+00:00",
+  "status": "published"
+}

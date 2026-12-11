@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-11-013",
+  "title": "Pretraining data can play a large role in misalignment",
+  "source": "hackernews-top",
+  "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+  "summary": "该研究探讨预训练数据对语言模型对齐性的影响，发现数据中的特定模式（如偏见、毒性或格式偏差）可导致模型在微调后仍表现出misalignment行为。核心亮点在于通过控制预训练数据分布，系统性地揭示了数据质量与模型安全对齐之间的因果关系，并提出了数据筛选作为对齐干预手段的可行性。适用场景包括LLM安全研究、预训练数据治理及对齐策略设计，对AI工程师在构建安全模型时具有参考价值。",
+  "tags": [
+    "large-language-model",
+    "fine-tuning",
+    "benchmark",
+    "reasoning"
+  ],
+  "score": 7.5,
+  "collected_at": "2026-12-11T12:45:10.244156+00:00",
+  "analyzed_at": "2026-12-11T12:46:00.398911+00:00",
+  "organized_at": "2026-12-11T12:46:10.361979+00:00",
+  "status": "published"
+}

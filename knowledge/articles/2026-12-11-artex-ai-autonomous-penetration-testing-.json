@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-11-020",
+  "title": "Artex: AI autonomous penetration testing system",
+  "source": "hackernews-top",
+  "url": "https://github.com/BaaRai/ARTEX",
+  "summary": "Artex 是一个基于 AI 的自主渗透测试系统，旨在将大语言模型与安全工具链结合，实现从信息收集、漏洞发现到利用验证的自动化流程。它解决传统渗透测试高度依赖人工经验、耗时长且难以规模化的问题。核心技术亮点在于 agent 架构驱动多步骤推理与工具调用，使模型能根据环境反馈动态调整攻击路径，而非简单脚本编排。适用场景包括安全团队的红队演练、漏洞赏金前期侦察以及企业资产的风险自查，尤其适合需要高频次、低成本安全评估的工程团队。",
+  "tags": [
+    "agent",
+    "tool-use",
+    "open-source",
+    "reasoning",
+    "workflow-automation"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-11T12:45:10.244156+00:00",
+  "analyzed_at": "2026-12-11T12:46:10.239212+00:00",
+  "organized_at": "2026-12-11T12:46:10.361979+00:00",
+  "status": "published"
+}

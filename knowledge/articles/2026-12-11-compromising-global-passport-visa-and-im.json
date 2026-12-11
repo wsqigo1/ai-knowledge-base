@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-11-007",
+  "title": "Compromising Global Passport, Visa and Immigration Systems",
+  "source": "hackernews-top",
+  "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+  "summary": "该条目披露全球护照、签证与移民系统的安全漏洞研究，属于安全攻防类技术分析。它解决的是身份认证与边境管控系统在真实攻击面下的脆弱性评估问题，核心亮点在于对跨国身份基础设施的渗透测试方法与攻击链还原，涉及生物识别、证件签发与数据库同步等环节。适用场景包括政府IT安全审计、身份认证系统加固、以及AI工程师在构建身份验证与风控系统时的威胁建模参考。对LLM应用而言，可借鉴其攻击面分析思路用于agent权限边界设计。",
+  "tags": [
+    "benchmark",
+    "reasoning",
+    "open-source"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-11T12:45:10.244156+00:00",
+  "analyzed_at": "2026-12-11T12:45:47.716748+00:00",
+  "organized_at": "2026-12-11T12:46:10.361979+00:00",
+  "status": "published"
+}

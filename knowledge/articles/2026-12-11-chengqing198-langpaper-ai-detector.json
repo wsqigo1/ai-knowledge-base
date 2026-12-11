@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-11-006",
+  "title": "chengqing198-lang/paper-ai-detector",
+  "source": "github-trending",
+  "url": "https://github.com/chengqing198-lang/paper-ai-detector",
+  "summary": "该项目是一个离线运行的英文、中文及双语科学论文 AI 风险检测器，旨在识别学术文本中由 AI 生成的内容。其核心技术包括段落自适应 Haar 局部化与 15 通道一维卷积网络（1D-CNN），并结合内容词典盲检测与保形预测（conformal prediction）提升判定可靠性。项目以 MCP server 形式提供，便于集成到学术出版工作流中，适用于期刊审稿、论文原创性筛查及学术诚信辅助评估等场景。",
+  "tags": [
+    "ai-detection",
+    "academic-publishing",
+    "1d-cnn",
+    "conformal-prediction",
+    "mcp"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-11T12:45:10.068595+00:00",
+  "analyzed_at": "2026-12-11T12:45:42.065441+00:00",
+  "organized_at": "2026-12-11T12:46:10.361979+00:00",
+  "status": "published"
+}

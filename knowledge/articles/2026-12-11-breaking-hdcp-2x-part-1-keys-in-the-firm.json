@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-11-017",
+  "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+  "source": "hackernews-top",
+  "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+  "summary": "该文章是系列文章的第一部分，深入剖析 HDCP 2.x 协议在固件中的密钥存储与提取方式，揭示如何从设备固件中定位并恢复 HDCP 2.x 主密钥和会话密钥。它解决了 HDCP 2.x 密钥保护机制长期缺乏公开逆向分析的问题，核心技术亮点包括固件镜像解析、密钥表定位、密钥派生流程还原以及对 HDCP 2.x 认证握手的底层拆解。适用场景为硬件安全研究、DRM 协议逆向、固件安全审计以及流媒体内容保护机制评估。",
+  "tags": [
+    "open-source",
+    "benchmark",
+    "developer-tools"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-11T12:45:10.244156+00:00",
+  "analyzed_at": "2026-12-11T12:46:05.933932+00:00",
+  "organized_at": "2026-12-11T12:46:10.361979+00:00",
+  "status": "published"
+}
