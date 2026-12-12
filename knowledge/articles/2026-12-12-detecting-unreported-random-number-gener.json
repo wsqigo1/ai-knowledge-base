@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-12-011",
+  "title": "Detecting unreported random number generation in scientific papers",
+  "source": "hackernews-top",
+  "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+  "summary": "该条目讨论科学论文中未报告的随机数生成（RNG）使用检测问题。核心在于识别论文实验里未披露的随机性来源，避免结果不可复现。技术亮点可能涉及静态代码分析、文本模式匹配与统计检验结合，自动扫描论文方法部分及配套代码中的随机种子、库调用等痕迹。适用场景包括学术出版审稿、可复现性审查及科研代码质量评估，对 AI 实验复现与基准测试可信度有直接参考价值。",
+  "tags": [
+    "benchmark",
+    "open-source",
+    "developer-tools",
+    "reasoning"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-12T12:55:45.328113+00:00",
+  "analyzed_at": "2026-12-12T12:56:34.664657+00:00",
+  "organized_at": "2026-12-12T12:56:52.710668+00:00",
+  "status": "published"
+}

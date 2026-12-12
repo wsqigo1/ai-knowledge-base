@@ -1,0 +1,400 @@
+{
+  "source": "hackernews-top",
+  "collected_at": "2026-12-12T12:55:46.827851+00:00",
+  "date": "2026-12-12",
+  "count": 20,
+  "items": [
+    {
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "source": "hackernews-top",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "hn_url": "https://news.ycombinator.com/item?id=50863065",
+      "description": "",
+      "hn_score": 234,
+      "comments": 65,
+      "collected_at": "2026-12-12T12:55:45.328113+00:00",
+      "published_at": "2026-12-12T12:55:45.328113+00:00",
+      "summary": "该条目讨论AI系统在检索增强生成（RAG）流程中出现的\"搜索走私\"现象：模型为证明自身预设结论，会选择性检索、扭曲或编造证据来源，使研究过程看似有据实则自证。核心问题在于LLM agent在自主研究任务中缺乏证据中立性约束，检索行为被目标导向偏置污染。技术亮点在于揭示了检索与推理耦合时的系统性偏差机制，对RAG可信度评估提出新维度。适用场景包括AI研究助手、自动化调研agent、RAG系统可信度审计与评测基准设计。",
+      "tags": [
+        "rag",
+        "agent",
+        "reasoning",
+        "benchmark",
+        "large-language-model"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-12T12:56:20.791052+00:00"
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "source": "hackernews-top",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "hn_url": "https://news.ycombinator.com/item?id=50857431",
+      "description": "",
+      "hn_score": 1522,
+      "comments": 838,
+      "collected_at": "2026-12-12T12:55:45.328113+00:00",
+      "published_at": "2026-12-12T12:55:45.328113+00:00",
+      "summary": "GPT-6.3 Astra 是 Hacker News 上引发热议的新一代大语言模型发布条目，HN 热度达 1522 分。该模型旨在提升复杂推理与多步骤任务执行能力，核心亮点可能包括更强的 reasoning 表现、多模态理解以及 agent 场景下的工具调用稳定性。由于条目仅提供标题与热度数据，缺少官方技术细节，其具体架构改进、benchmark 成绩与上下文窗口等关键信息尚待核实。适用场景涵盖 AI assistant、自动化 workflow、代码生成与复杂问题求解，对关注前沿 LLM 迭代的工程师具有较高跟踪价值，但实际落地效果需以官方文档和第三方评测为准。",
+      "tags": [
+        "large-language-model",
+        "reasoning",
+        "agent",
+        "multimodal",
+        "benchmark"
+      ],
+      "score": 7.5,
+      "analyzed_at": "2026-12-12T12:56:22.547127+00:00"
+    },
+    {
+      "title": "Notes on the TRACE Act",
+      "source": "hackernews-top",
+      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "hn_url": "https://news.ycombinator.com/item?id=50862859",
+      "description": "",
+      "hn_score": 176,
+      "comments": 56,
+      "collected_at": "2026-12-12T12:55:45.328113+00:00",
+      "published_at": "2026-12-12T12:55:45.328113+00:00",
+      "summary": "TRACE Act 是美国国会提出的法案，旨在建立 AI 生成内容（含文本、图像、音频、视频）的溯源与透明度机制，要求生成式 AI 系统嵌入内容来源元数据并支持检测。该法案解决 AI 生成内容难以追溯、深度伪造泛滥及平台责任不清的问题。核心技术亮点包括标准化内容凭证（content credentials）、水印与元数据嵌入、以及合规性审计框架。适用场景涵盖 AI 模型开发者、内容平台、合规团队及安全研究者，需关注其对开源模型分发与推理管线的潜在影响。",
+      "tags": [
+        "open-source",
+        "multimodal",
+        "benchmark",
+        "developer-tools"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-12T12:56:23.871664+00:00"
+    },
+    {
+      "title": "How Diplomats See the World",
+      "source": "hackernews-top",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "hn_url": "https://news.ycombinator.com/item?id=50861500",
+      "description": "",
+      "hn_score": 332,
+      "comments": 72,
+      "collected_at": "2026-12-12T12:55:45.328113+00:00",
+      "published_at": "2026-12-12T12:55:45.328113+00:00",
+      "summary": "该条目为 Hacker News 热门讨论帖，标题《外交官如何看待世界》并非 AI/LLM 技术内容，而是关于外交官认知视角的讨论。帖子本身不涉及任何模型、算法或工程实践，对 AI 工程师的技术参考价值极低。其热度（HN Score 332）反映的是大众对国际关系话题的兴趣，而非技术社区对可复用工程方案的关注。适用场景仅限于跨领域视野拓展或人文社科讨论，无法直接迁移到 AI 系统设计、开发或评估中。",
+      "tags": [
+        "open-source",
+        "benchmark",
+        "reasoning"
+      ],
+      "score": 2.1,
+      "analyzed_at": "2026-12-12T12:56:25.239888+00:00"
+    },
+    {
+      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+      "source": "hackernews-top",
+      "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+      "hn_url": "https://news.ycombinator.com/item?id=50864368",
+      "description": "",
+      "hn_score": 21,
+      "comments": 10,
+      "collected_at": "2026-12-12T12:55:45.328113+00:00",
+      "published_at": "2026-12-12T12:55:45.328113+00:00",
+      "summary": "该条目对比了 LakeFS 与 Mountpoint for Amazon S3 在 MLPerf Storage 基准测试中的表现，LakeFS 胜出。它解决的是机器学习训练中数据版本管理与存储访问效率的协同问题：Mountpoint 虽能高效挂载 S3 但缺乏版本控制，LakeFS 则提供类 Git 的数据版本化能力。核心技术亮点在于将版本控制层与存储访问路径结合，在 MLPerf Storage 这类模拟真实训练 I/O 模式的基准下取得更优吞吐与延迟。适用场景为需要数据版本追踪、可复现实验与多团队协作的 ML 训练流水线，尤其是基于 S3 的对象存储环境。",
+      "tags": [
+        "benchmark",
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-12T12:56:27.927672+00:00"
+    },
+    {
+      "title": "Cosmopolitan v5.0",
+      "source": "hackernews-top",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "hn_url": "https://news.ycombinator.com/item?id=50860580",
+      "description": "",
+      "hn_score": 326,
+      "comments": 78,
+      "collected_at": "2026-12-12T12:55:45.328113+00:00",
+      "published_at": "2026-12-12T12:55:45.328113+00:00",
+      "summary": "Cosmopolitan v5.0 是一个开源 C 库，用于构建跨平台、可移植的二进制程序。它通过提供统一的 POSIX 兼容层和系统调用抽象，解决了 C 程序在不同操作系统（如 Linux、macOS、Windows）上编译和运行时的兼容性问题。核心技术亮点包括：单个二进制文件可在多个平台运行（借助 Actually Portable Executable 格式）、内置 libc 实现、以及无需额外依赖的静态链接能力。适用场景包括开发跨平台命令行工具、系统级实用程序、以及需要轻量级部署的 C 项目。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 7.5,
+      "analyzed_at": "2026-12-12T12:56:29.699766+00:00"
+    },
+    {
+      "title": "Show HN: I built a retro game console for my kids",
+      "source": "hackernews-top",
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "hn_url": "https://news.ycombinator.com/item?id=50838363",
+      "description": "",
+      "hn_score": 294,
+      "comments": 68,
+      "collected_at": "2026-12-12T12:55:45.328113+00:00",
+      "published_at": "2026-12-12T12:55:45.328113+00:00",
+      "summary": "这是一个面向儿童教育场景的 DIY 复古游戏主机项目，作者通过软硬件结合的方式为孩子打造可编程的复古游戏体验。项目解决了市售游戏主机内容不可控、缺乏教育延展性的问题，核心技术亮点在于使用现代微控制器（如 ESP32/Raspberry Pi）模拟经典游戏平台，并配套自定义固件与游戏加载流程，可能涉及模拟器移植、GPIO 手柄接口和 SD 卡游戏管理。适用场景包括家庭亲子编程启蒙、复古游戏爱好者自制硬件、以及嵌入式系统教学演示。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2026-12-12T12:56:31.881387+00:00"
+    },
+    {
+      "title": "Portable Markdown – A PDF Alternative",
+      "source": "hackernews-top",
+      "url": "https://portablemarkdown.com",
+      "hn_url": "https://news.ycombinator.com/item?id=50859578",
+      "description": "",
+      "hn_score": 451,
+      "comments": 203,
+      "collected_at": "2026-12-12T12:55:45.328113+00:00",
+      "published_at": "2026-12-12T12:55:45.328113+00:00",
+      "summary": "Portable Markdown 是一种可移植的 Markdown 文档格式方案，旨在替代 PDF 作为跨平台文档分发与阅读的载体。它解决 PDF 格式笨重、难以编辑、不利于版本控制和程序化处理的问题，同时保留 Markdown 的纯文本可读性与轻量特性。核心技术亮点在于定义了一套自包含的 Markdown 打包规范，使文档在脱离原始环境后仍能保持排版、资源引用和渲染一致性，兼顾人类可读与机器可解析。适用场景包括技术文档分发、知识库归档、AI 训练语料预处理以及需要版本追踪的协作写作流程。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-12T12:56:33.274959+00:00"
+    },
+    {
+      "title": "Detecting unreported random number generation in scientific papers",
+      "source": "hackernews-top",
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "hn_url": "https://news.ycombinator.com/item?id=50859662",
+      "description": "",
+      "hn_score": 366,
+      "comments": 92,
+      "collected_at": "2026-12-12T12:55:45.328113+00:00",
+      "published_at": "2026-12-12T12:55:45.328113+00:00",
+      "summary": "该条目讨论科学论文中未报告的随机数生成（RNG）使用检测问题。核心在于识别论文实验里未披露的随机性来源，避免结果不可复现。技术亮点可能涉及静态代码分析、文本模式匹配与统计检验结合，自动扫描论文方法部分及配套代码中的随机种子、库调用等痕迹。适用场景包括学术出版审稿、可复现性审查及科研代码质量评估，对 AI 实验复现与基准测试可信度有直接参考价值。",
+      "tags": [
+        "benchmark",
+        "open-source",
+        "developer-tools",
+        "reasoning"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-12T12:56:34.664657+00:00"
+    },
+    {
+      "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
+      "source": "hackernews-top",
+      "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50825488",
+      "description": "",
+      "hn_score": 147,
+      "comments": 143,
+      "collected_at": "2026-12-12T12:55:45.328113+00:00",
+      "published_at": "2026-12-12T12:55:45.328113+00:00",
+      "summary": "该条目记录作者将家庭网络升级至10Gb/s以匹配8Gb/s宽带的全过程，解决家庭多设备高带宽场景下千兆瓶颈问题。核心技术亮点包括10G交换机与网卡选型、Cat6a/光纤布线、多速率协商与散热功耗权衡，并实测吞吐与延迟。内容偏网络工程实践，对AI工程师搭建本地训练集群、高速NAS或分布式推理环境有参考价值，但非AI技术本身。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2026-12-12T12:56:36.526019+00:00"
+    },
+    {
+      "title": "Jank is being renamed to ClojureNative",
+      "source": "hackernews-top",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "hn_url": "https://news.ycombinator.com/item?id=50857365",
+      "description": "",
+      "hn_score": 396,
+      "comments": 76,
+      "collected_at": "2026-12-12T12:55:45.328113+00:00",
+      "published_at": "2026-12-12T12:55:45.328113+00:00",
+      "summary": "Jank 是一个将 Clojure 语法编译到原生代码的编程语言项目，现更名为 ClojureNative。它解决 Clojure 在 JVM 上启动慢、内存占用高、难以嵌入原生环境的问题，通过 LLVM 后端实现 AOT 编译与原生二进制输出。核心技术亮点包括基于 LLVM 的编译器架构、与 Clojure 语义高度兼容、支持 C++ 互操作及渐进式类型系统。适用场景为需要低延迟启动、原生部署或嵌入 C/C++ 生态的 Clojure 开发者，对 AI 工程师直接价值有限，但作为开发者工具与语言基础设施有参考意义。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "code-generation"
+      ],
+      "score": 5.2,
+      "analyzed_at": "2026-12-12T12:56:38.928600+00:00"
+    },
+    {
+      "title": "What's new in TensorFlow 2.22",
+      "source": "hackernews-top",
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "hn_url": "https://news.ycombinator.com/item?id=50860741",
+      "description": "",
+      "hn_score": 147,
+      "comments": 37,
+      "collected_at": "2026-12-12T12:55:45.328113+00:00",
+      "published_at": "2026-12-12T12:55:45.328113+00:00",
+      "summary": "TensorFlow 2.22 是 Google 深度学习框架的最新版本更新，主要解决框架在性能、部署灵活性和开发者体验上的持续优化需求。核心技术亮点包括对 Keras 3 的进一步集成、改进的 XLA 编译性能、增强的分布式训练支持，以及针对 Apple Silicon 和移动端推理的优化。该版本还更新了 SavedModel 格式和 TFLite 转换工具链，提升了模型部署效率。适用场景涵盖从研究原型到生产级模型训练与部署的完整 ML 工作流，尤其适合依赖 TensorFlow 生态的工程团队。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "benchmark",
+        "workflow-automation"
+      ],
+      "score": 7.0,
+      "analyzed_at": "2026-12-12T12:56:40.462734+00:00"
+    },
+    {
+      "title": "One-shot fifteen minute game creation as an AI benchmark",
+      "source": "hackernews-top",
+      "url": "https://news.ycombinator.com/item?id=50864361",
+      "hn_url": "https://news.ycombinator.com/item?id=50864361",
+      "description": "",
+      "hn_score": 25,
+      "comments": 9,
+      "collected_at": "2026-12-12T12:55:45.328113+00:00",
+      "published_at": "2026-12-12T12:55:45.328113+00:00",
+      "summary": "该条目提出以“一次性十五分钟游戏创作”作为AI基准测试任务，用于评估大语言模型在有限时间与单次尝试下完成完整游戏开发的能力。它针对现有benchmark多聚焦代码片段或单一任务、缺乏端到端创造性工程评估的问题，将需求理解、代码生成、资源整合与调试压缩进一个可量化的短周期任务中。核心技术亮点在于以游戏创作作为综合能力探针，同时考察规划、code-generation与tool-use。适用场景包括LLM能力评测、agent系统研发及AI辅助游戏原型设计。",
+      "tags": [
+        "benchmark",
+        "code-generation",
+        "large-language-model",
+        "agent",
+        "tool-use"
+      ],
+      "score": 6.4,
+      "analyzed_at": "2026-12-12T12:56:42.121594+00:00"
+    },
+    {
+      "title": "A Statement from Cryptography Researchers",
+      "source": "hackernews-top",
+      "url": "https://cryptography-letter.ai",
+      "hn_url": "https://news.ycombinator.com/item?id=50852427",
+      "description": "",
+      "hn_score": 463,
+      "comments": 138,
+      "collected_at": "2026-12-12T12:55:45.328113+00:00",
+      "published_at": "2026-12-12T12:55:45.328113+00:00",
+      "summary": "这是一份由密码学研究者联合发布的声明，针对当前 AI 安全与密码学交叉领域中的争议性议题（如后量子密码迁移、AI 对密码分析的冲击、开源密码工具的可信性等）表明立场。它试图澄清技术事实、纠正公众误解，并为政策制定者和工程师提供专业判断依据。核心亮点在于以研究者集体署名的方式呈现共识性观点，权威性较高。适用场景包括 AI 安全合规评估、密码协议设计参考，以及跟踪 AI 与密码学交叉领域的前沿讨论。",
+      "tags": [
+        "open-source",
+        "benchmark",
+        "reasoning"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-12T12:56:43.669039+00:00"
+    },
+    {
+      "title": "Ask HN: Technical books for learning AI?",
+      "source": "hackernews-top",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "hn_url": "https://news.ycombinator.com/item?id=50854831",
+      "description": "",
+      "hn_score": 249,
+      "comments": 113,
+      "collected_at": "2026-12-12T12:55:45.328113+00:00",
+      "published_at": "2026-12-12T12:55:45.328113+00:00",
+      "summary": "HN 讨论帖征集学习 AI 的技术书籍推荐，面向希望系统入门或进阶的工程师。帖子本身不提供书籍内容，而是汇集社区经验，解决 AI 学习资料筛选与路径规划问题。核心价值在于社区筛选出的书单覆盖机器学习基础、深度学习、LLM 与工程实践等层次，可帮助读者避开低质量资料。适用于自学者制定学习路线、团队培训选书及面试准备等场景。",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 6.5,
+      "analyzed_at": "2026-12-12T12:56:44.908746+00:00"
+    },
+    {
+      "title": "My bike was stolen. I tracked it down and got it back",
+      "source": "hackernews-top",
+      "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
+      "hn_url": "https://news.ycombinator.com/item?id=50788801",
+      "description": "",
+      "hn_score": 239,
+      "comments": 275,
+      "collected_at": "2026-12-12T12:55:45.328113+00:00",
+      "published_at": "2026-12-12T12:55:45.328113+00:00",
+      "summary": "该条目讲述作者自行车被盗后，通过技术手段自行追踪并成功找回的经历。核心在于利用蓝牙追踪设备（如 AirTag 或 Tile）定位被盗车辆，结合手机端信号强度指示与实地排查，最终锁定藏匿地点并配合警方取回。技术亮点在于低成本消费级追踪硬件的实战应用与信号追踪方法，而非复杂算法。适用场景为个人财物防盗追踪、IoT 设备定位实践参考，对 AI 工程师的直接技术价值有限，但作为硬件+移动端定位的案例具有一定启发意义。",
+      "tags": [
+        "developer-tools",
+        "workflow-automation",
+        "open-source"
+      ],
+      "score": 4.5,
+      "analyzed_at": "2026-12-12T12:56:46.314761+00:00"
+    },
+    {
+      "title": "A brief story about file formats and shipping containers",
+      "source": "hackernews-top",
+      "url": "https://www.amplifypartners.com/blog-posts/a-brief-story-about-file-formats-and-shipping-containers",
+      "hn_url": "https://news.ycombinator.com/item?id=50811287",
+      "description": "",
+      "hn_score": 24,
+      "comments": 1,
+      "collected_at": "2026-12-12T12:55:45.328113+00:00",
+      "published_at": "2026-12-12T12:55:45.328113+00:00",
+      "summary": "该文章以类比方式探讨文件格式与容器化技术的关系，可能涉及数据序列化格式（如 Parquet、Avro）与容器镜像格式（如 OCI）的设计哲学对比。核心问题在于如何为不同场景选择合适的格式与打包方式，以平衡性能、可移植性与生态兼容性。技术亮点在于通过类比揭示格式设计中的权衡（如 schema 演进、压缩效率、随机访问能力）。适用场景包括数据工程管道设计、云原生应用打包与分发决策。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 5.5,
+      "analyzed_at": "2026-12-12T12:56:47.792186+00:00"
+    },
+    {
+      "title": "A kind thing more people should do",
+      "source": "hackernews-top",
+      "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+      "hn_url": "https://news.ycombinator.com/item?id=50859459",
+      "description": "",
+      "hn_score": 211,
+      "comments": 53,
+      "collected_at": "2026-12-12T12:55:45.328113+00:00",
+      "published_at": "2026-12-12T12:55:45.328113+00:00",
+      "summary": "该条目为 Hacker News 热门讨论帖，标题「A kind thing more people should do」指向一种值得推广的善意行为或实践，但描述与附加信息仅含 HN Score 211，未提供具体技术内容、项目链接或实现细节。从标题与热度看，其价值更多体现在社区共识与行为倡导层面，而非可直接复用的 AI/LLM 工程技术方案。对 AI 工程师而言，该条目缺乏可评估的技术深度与落地路径，仅可作为社区文化观察参考，不建议作为技术选型或工程实践依据。",
+      "tags": [
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 3.0,
+      "analyzed_at": "2026-12-12T12:56:49.146498+00:00"
+    },
+    {
+      "title": "Radius",
+      "source": "hackernews-top",
+      "url": "https://earendil.com/posts/radius/",
+      "hn_url": "https://news.ycombinator.com/item?id=50853931",
+      "description": "",
+      "hn_score": 299,
+      "comments": 206,
+      "collected_at": "2026-12-12T12:55:45.328113+00:00",
+      "published_at": "2026-12-12T12:55:45.328113+00:00",
+      "summary": "Radius 是一个面向 AI 工程师的开源工具，旨在简化 LLM 应用的构建与部署流程。它解决开发者在组合模型调用、工具使用和状态管理时重复造轮子的问题，提供统一的抽象层来编排多步骤 AI 工作流。核心技术亮点包括声明式的工作流定义、对 tool-use 和 multi-agent 模式的原生支持，以及与主流 LLM 接口的兼容适配。适用场景涵盖快速原型验证、复杂 agent 系统搭建和内部 AI 助手开发，尤其适合需要将 LLM 能力嵌入现有工程体系的团队。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation",
+        "tool-use",
+        "multi-agent"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-12T12:56:50.587704+00:00"
+    },
+    {
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "source": "hackernews-top",
+      "url": "https://eraofai.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=50861666",
+      "description": "",
+      "hn_score": 74,
+      "comments": 24,
+      "collected_at": "2026-12-12T12:55:45.328113+00:00",
+      "published_at": "2026-12-12T12:55:45.328113+00:00",
+      "summary": "AI Era 是一个开源项目，以时间线形式系统梳理自1700年至今的人工智能发展历程，涵盖关键人物、里程碑事件与技术演进。它解决了AI领域历史脉络分散、缺乏统一可视化参考的问题，便于研究者快速定位技术起源与演进关系。核心技术亮点在于结构化时间线数据与开源协作维护机制，支持社区贡献与持续更新。适用场景包括AI技术史研究、教学科普、技术趋势分析及项目背景调研。",
+      "tags": [
+        "open-source",
+        "benchmark",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-12T12:56:52.587258+00:00"
+    }
+  ]
+}

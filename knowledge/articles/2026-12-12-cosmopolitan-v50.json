@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-12-009",
+  "title": "Cosmopolitan v5.0",
+  "source": "hackernews-top",
+  "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+  "summary": "Cosmopolitan v5.0 是一个开源 C 库，用于构建跨平台、可移植的二进制程序。它通过提供统一的 POSIX 兼容层和系统调用抽象，解决了 C 程序在不同操作系统（如 Linux、macOS、Windows）上编译和运行时的兼容性问题。核心技术亮点包括：单个二进制文件可在多个平台运行（借助 Actually Portable Executable 格式）、内置 libc 实现、以及无需额外依赖的静态链接能力。适用场景包括开发跨平台命令行工具、系统级实用程序、以及需要轻量级部署的 C 项目。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 7.5,
+  "collected_at": "2026-12-12T12:55:45.328113+00:00",
+  "analyzed_at": "2026-12-12T12:56:29.699766+00:00",
+  "organized_at": "2026-12-12T12:56:52.710668+00:00",
+  "status": "published"
+}

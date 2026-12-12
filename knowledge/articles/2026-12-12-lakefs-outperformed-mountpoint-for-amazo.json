@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-12-008",
+  "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+  "source": "hackernews-top",
+  "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+  "summary": "该条目对比了 LakeFS 与 Mountpoint for Amazon S3 在 MLPerf Storage 基准测试中的表现，LakeFS 胜出。它解决的是机器学习训练中数据版本管理与存储访问效率的协同问题：Mountpoint 虽能高效挂载 S3 但缺乏版本控制，LakeFS 则提供类 Git 的数据版本化能力。核心技术亮点在于将版本控制层与存储访问路径结合，在 MLPerf Storage 这类模拟真实训练 I/O 模式的基准下取得更优吞吐与延迟。适用场景为需要数据版本追踪、可复现实验与多团队协作的 ML 训练流水线，尤其是基于 S3 的对象存储环境。",
+  "tags": [
+    "benchmark",
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-12T12:55:45.328113+00:00",
+  "analyzed_at": "2026-12-12T12:56:27.927672+00:00",
+  "organized_at": "2026-12-12T12:56:52.710668+00:00",
+  "status": "published"
+}

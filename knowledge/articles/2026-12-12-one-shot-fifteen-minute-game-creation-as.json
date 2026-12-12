@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-12-013",
+  "title": "One-shot fifteen minute game creation as an AI benchmark",
+  "source": "hackernews-top",
+  "url": "https://news.ycombinator.com/item?id=50864361",
+  "summary": "该条目提出以“一次性十五分钟游戏创作”作为AI基准测试任务，用于评估大语言模型在有限时间与单次尝试下完成完整游戏开发的能力。它针对现有benchmark多聚焦代码片段或单一任务、缺乏端到端创造性工程评估的问题，将需求理解、代码生成、资源整合与调试压缩进一个可量化的短周期任务中。核心技术亮点在于以游戏创作作为综合能力探针，同时考察规划、code-generation与tool-use。适用场景包括LLM能力评测、agent系统研发及AI辅助游戏原型设计。",
+  "tags": [
+    "benchmark",
+    "code-generation",
+    "large-language-model",
+    "agent",
+    "tool-use"
+  ],
+  "score": 6.4,
+  "collected_at": "2026-12-12T12:55:45.328113+00:00",
+  "analyzed_at": "2026-12-12T12:56:42.121594+00:00",
+  "organized_at": "2026-12-12T12:56:52.710668+00:00",
+  "status": "published"
+}
