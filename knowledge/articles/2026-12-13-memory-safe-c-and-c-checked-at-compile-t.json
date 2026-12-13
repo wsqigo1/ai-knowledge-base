@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-13-005",
+  "title": "Memory safe C and C++, checked at compile time",
+  "source": "hackernews-top",
+  "url": "https://safe-c-project.github.io/",
+  "summary": "该项目探索在编译期对 C 和 C++ 代码进行内存安全校验，通过静态分析或编译器扩展在构建阶段捕获越界访问、悬垂指针等内存错误，而非依赖运行时检查。核心亮点是将内存安全验证前移至编译期，兼顾 C/C++ 的零开销抽象传统与安全性需求，可能涉及类型系统增强、所有权标注或约束检查机制。适用于对性能和安全性同时敏感的系统级开发场景，如嵌入式、操作系统内核模块及遗留 C/C++ 代码库的安全加固。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "code-generation",
+    "benchmark"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-13T10:44:20.447548+00:00",
+  "analyzed_at": "2026-12-13T10:44:52.111576+00:00",
+  "organized_at": "2026-12-13T10:45:20.377608+00:00",
+  "status": "published"
+}

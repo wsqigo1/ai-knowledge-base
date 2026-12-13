@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-13-007",
+  "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+  "source": "hackernews-top",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+  "summary": "MediaTek Wi-Fi AP 驱动被披露存在多项高危漏洞，包括 WPA2/WPA3 认证绕过、SAE 密钥恢复以及预认证拒绝服务（pre-auth DoS）。该研究解决了无线接入点固件中长期潜伏的安全缺陷难以被发现的问题，核心亮点在于对 WPA3 SAE 握手流程的深度逆向与密钥恢复攻击链构造，并覆盖预认证阶段的 DoS 触发路径。适用于无线网络安全研究、路由器/AP 固件安全审计以及企业 Wi-Fi 部署的风险评估场景。",
+  "tags": [
+    "open-source",
+    "benchmark",
+    "developer-tools"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-13T10:44:20.447548+00:00",
+  "analyzed_at": "2026-12-13T10:45:07.586252+00:00",
+  "organized_at": "2026-12-13T10:45:20.377608+00:00",
+  "status": "published"
+}

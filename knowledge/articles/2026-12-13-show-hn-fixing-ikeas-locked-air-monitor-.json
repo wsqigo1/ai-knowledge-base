@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-13-011",
+  "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+  "source": "hackernews-top",
+  "url": "https://github.com/tuct/alpstuga-esphome",
+  "summary": "该条目讲述作者通过直接向 IKEA 空气监测器的传感器 I²C 总线写入数据，绕过官方锁定机制，恢复设备功能。核心在于逆向分析硬件通信协议，利用 I²C 总线直接与传感器芯片交互，实现固件层面的控制。技术亮点包括硬件调试、协议逆向和嵌入式开发，适用于 IoT 设备改造、硬件安全研究和开源硬件社区。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-13T10:44:20.447548+00:00",
+  "analyzed_at": "2026-12-13T10:45:18.877440+00:00",
+  "organized_at": "2026-12-13T10:45:20.377608+00:00",
+  "status": "published"
+}

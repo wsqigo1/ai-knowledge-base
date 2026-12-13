@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-13-010",
+  "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+  "source": "hackernews-top",
+  "url": "https://github.com/Pauli1Go/a12z-linux",
+  "summary": "该项目展示了在搭载 A12Z SoC 的 2020 款 iPad Pro 上原生启动 Debian Linux 的完整方案，解决了 Apple Silicon 设备缺乏官方 Linux 支持、无法直接运行通用 Linux 发行版的问题。核心技术亮点在于利用 m1n1 引导加载程序与定制设备树，绕过 iBoot 限制完成内核加载，并处理了 GPU、USB 等外设的驱动适配。适用场景包括嵌入式开发、ARM64 平台系统研究、以及希望将 iPad 作为便携 Linux 终端的开发者。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "benchmark"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-13T10:44:20.447548+00:00",
+  "analyzed_at": "2026-12-13T10:45:15.334802+00:00",
+  "organized_at": "2026-12-13T10:45:20.377608+00:00",
+  "status": "published"
+}

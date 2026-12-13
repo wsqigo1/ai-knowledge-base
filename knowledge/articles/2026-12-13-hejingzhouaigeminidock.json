@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-13-001",
+  "title": "hejingzhouai/geminidock",
+  "source": "github-trending",
+  "url": "https://github.com/hejingzhouai/geminidock",
+  "summary": "GeminiDock 将 macOS 本机 Gemini.app 的任务模式封装为纯后台、零弹窗的 CLI 与 MCP 子代理，让 Antigravity、Codex、Claude Code、Cursor 等 AI 编码工具能直接调用 Gemini 能力。它解决的是本地 GUI 应用无法被编程式调用、弹窗干扰自动化流程的问题，核心亮点在于通过 MCP 协议与 CLI 双通道暴露 Gemini 任务模式，实现无界面后台执行。适用于需要多模型协作的 AI 编码工作流、本地 agent 编排，以及希望复用已登录 Gemini 桌面端额度而非 API 的开发者场景。",
+  "tags": [
+    "mcp",
+    "developer-tools",
+    "agent",
+    "workflow-automation",
+    "code-generation"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-13T10:44:20.317108+00:00",
+  "analyzed_at": "2026-12-13T10:44:37.513707+00:00",
+  "organized_at": "2026-12-13T10:45:20.377608+00:00",
+  "status": "published"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-13-006",
+  "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+  "source": "hackernews-top",
+  "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+  "summary": "该技术条目介绍利用电磁故障注入（Electromagnetic Fault Injection, EMFI）从智能家居设备中提取固件的方法。它解决的是传统固件提取手段（如调试接口、闪存读取）在设备物理防护增强时失效的问题。核心技术亮点在于通过精确控制电磁脉冲干扰设备运行，诱导其进入异常状态以绕过安全启动或读取保护，从而获取固件镜像。该方法适用于硬件安全研究、物联网设备漏洞分析及固件逆向工程场景，对AI工程师而言，可借鉴其故障注入思路用于模型鲁棒性测试或硬件加速器安全评估。",
+  "tags": [
+    "open-source",
+    "benchmark",
+    "developer-tools"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-13T10:44:20.447548+00:00",
+  "analyzed_at": "2026-12-13T10:45:00.033987+00:00",
+  "organized_at": "2026-12-13T10:45:20.377608+00:00",
+  "status": "published"
+}

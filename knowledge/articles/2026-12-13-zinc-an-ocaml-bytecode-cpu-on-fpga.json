@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-13-008",
+  "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+  "source": "hackernews-top",
+  "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+  "summary": "Zinc 是一个在 FPGA 上实现的 OCaml 字节码 CPU，将 OCaml 运行时直接硬件化。它解决的是软件解释器执行 OCaml 字节码时的性能开销与确定性调度问题，通过将字节码指令集映射为 FPGA 上的硬件状态机，实现低延迟、可预测的执行。核心技术亮点包括自定义字节码 CPU 微架构、与 OCaml 工具链的兼容性设计，以及硬件级指令调度。适用场景为嵌入式 OCaml 运行时、硬件加速的符号计算与形式化验证工作负载，以及对确定性执行有要求的领域。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "benchmark"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-13T10:44:20.447548+00:00",
+  "analyzed_at": "2026-12-13T10:45:11.812926+00:00",
+  "organized_at": "2026-12-13T10:45:20.377608+00:00",
+  "status": "published"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-13-002",
+  "title": "anomalyco/baku",
+  "source": "github-trending",
+  "url": "https://github.com/anomalyco/baku",
+  "summary": "baku 是一个 agent-first 的无头 Blender 工具，用 Rust 实现常驻 daemon，通过 CLI 和 MCP 协议对外暴露能力，并让 agent 以 JavaScript（Psychoscript）直接调用 bpy API，从而绕开 Python 依赖。它解决的是 AI agent 难以稳定、低延迟地驱动 Blender 完成 3D 建模与场景操作的问题。核心技术亮点包括常驻进程降低启动开销、MCP 标准化工具接入、以及用 JS 重实现 bpy 接口。适用场景为 agent 自动化 3D 内容生成、批量场景构建与 MCP 工具链集成。",
+  "tags": [
+    "agent",
+    "mcp",
+    "developer-tools",
+    "workflow-automation",
+    "open-source"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-13T10:44:20.317108+00:00",
+  "analyzed_at": "2026-12-13T10:44:40.725022+00:00",
+  "organized_at": "2026-12-13T10:45:20.377608+00:00",
+  "status": "published"
+}
