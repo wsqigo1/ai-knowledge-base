@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-14-001",
+  "title": "mikutyan4/P-Accept",
+  "source": "github-trending",
+  "url": "https://github.com/mikutyan4/P-Accept",
+  "summary": "P-Accept 是一个面向 ICLR、NeurIPS、ICML 等顶会投稿的论文录用概率校准与定位工具，通过 blind peer-anchored ranking 将待投稿论文与已录用论文做匿名锚定排序，输出校准后的录用概率估计，并支持零样本迁移到架构类会议。项目提供本地 Web GUI 与 Codex/Claude/Gemini 的 Agent Skill 集成，便于在写作阶段快速自评与迭代。核心亮点在于校准（calibration）与 peer-anchored 排序方法，而非简单 LLM 打分，适用于研究者投稿前自评、实验室内部论文筛选与学术写作辅助。",
+  "tags": [
+    "large-language-model",
+    "agent",
+    "benchmark",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-14T11:29:27.867281+00:00",
+  "analyzed_at": "2026-12-14T11:29:37.417751+00:00",
+  "organized_at": "2026-12-14T11:30:28.783419+00:00",
+  "status": "published"
+}

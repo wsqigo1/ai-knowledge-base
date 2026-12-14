@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-14-011",
+  "title": "Opus and Sonnet keep breaking written rules in skills",
+  "source": "hackernews-top",
+  "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+  "summary": "该 HN 讨论帖聚焦 Claude Opus 与 Sonnet 在 Skills 场景下频繁违反已写入的规则，即模型对显式指令的遵循不稳定。核心问题在于 prompt-engineering 与 agent 工作流中，长上下文、多技能叠加时指令优先级冲突、规则遗忘与过度泛化导致行为漂移。讨论中涉及规则分层、指令冲突消解、约束校验与评测方法等实践，强调需用结构化规则、显式优先级和回归测试来约束模型行为。适用于构建基于 LLM 的 agent、Skills 系统及需要严格遵循业务规则的自动化工作流。",
+  "tags": [
+    "prompt-engineering",
+    "agent",
+    "large-language-model",
+    "workflow-automation"
+  ],
+  "score": 7.0,
+  "collected_at": "2026-12-14T11:29:28.011779+00:00",
+  "analyzed_at": "2026-12-14T11:30:19.313197+00:00",
+  "organized_at": "2026-12-14T11:30:28.783419+00:00",
+  "status": "published"
+}

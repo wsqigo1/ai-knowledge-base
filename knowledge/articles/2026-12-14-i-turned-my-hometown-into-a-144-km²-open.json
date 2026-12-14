@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-14-010",
+  "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+  "source": "hackernews-top",
+  "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+  "summary": "一位开发者将旧 Echo Dot 改造为语音交互入口，通过对话驱动程序化生成，把家乡重建为 144 km² 的开放世界地图。项目解决的是大规模 3D 场景手工建模成本高的问题，核心亮点在于用 LLM 解析自然语言指令并映射为地形、道路、建筑等生成参数，配合程序化生成管线与地理数据，实现低门槛、可迭代的世界构建。适用场景包括游戏原型开发、数字孪生、地理可视化及语音驱动的创意工具。",
+  "tags": [
+    "large-language-model",
+    "multimodal",
+    "tool-use",
+    "code-generation",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-14T11:29:28.011779+00:00",
+  "analyzed_at": "2026-12-14T11:30:17.788714+00:00",
+  "organized_at": "2026-12-14T11:30:28.783419+00:00",
+  "status": "published"
+}

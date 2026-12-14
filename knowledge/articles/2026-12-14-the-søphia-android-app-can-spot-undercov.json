@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-14-009",
+  "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+  "source": "hackernews-top",
+  "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+  "summary": "SØPHIA 是一款 Android 应用，通过被动扫描周边 WiFi 与 Bluetooth 信号特征来识别伪装警车（undercover cop cars）。它解决的是普通驾驶者难以分辨便衣执法车辆的问题，核心思路是将车载无线设备（如警用热点、蓝牙信标、移动数据终端）的 MAC/SSID 指纹与公开或社区维护的警用设备特征库进行匹配，并结合信号强度变化做移动性判断。技术亮点在于纯被动监听、无需 root 权限、利用众包数据持续更新特征库，属于 RF 指纹识别与移动感知的交叉应用。适用场景包括个人行车安全提醒、隐私倡导、以及无线设备指纹识别相关的安全研究。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "multimodal",
+    "benchmark"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-14T11:29:28.011779+00:00",
+  "analyzed_at": "2026-12-14T11:30:04.635870+00:00",
+  "organized_at": "2026-12-14T11:30:28.783419+00:00",
+  "status": "published"
+}

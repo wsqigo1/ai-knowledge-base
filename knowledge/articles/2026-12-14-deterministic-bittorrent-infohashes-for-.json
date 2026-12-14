@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-14-013",
+  "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+  "source": "hackernews-top",
+  "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+  "summary": "该条目提出为开放权重模型生成确定性 BitTorrent infohash 的方案，旨在解决模型分发过程中哈希不一致、来源难以验证的问题。核心思路是通过规范化模型文件集合与元数据，使同一模型在不同节点上产生可复现的 infohash，从而支持去中心化校验与内容寻址。技术亮点在于将 BitTorrent 的 infohash 机制与模型权重分发结合，提供可验证的模型标识。适用于开放权重模型的 P2P 分发、模型仓库完整性校验及去中心化 AI 基础设施场景。",
+  "tags": [
+    "open-source",
+    "large-language-model",
+    "developer-tools"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-14T11:29:28.011779+00:00",
+  "analyzed_at": "2026-12-14T11:30:24.397305+00:00",
+  "organized_at": "2026-12-14T11:30:28.783419+00:00",
+  "status": "published"
+}

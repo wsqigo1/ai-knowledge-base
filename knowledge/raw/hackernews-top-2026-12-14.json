@@ -1,0 +1,388 @@
+{
+  "source": "hackernews-top",
+  "collected_at": "2026-12-14T11:29:29.402796+00:00",
+  "date": "2026-12-14",
+  "count": 20,
+  "items": [
+    {
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "source": "hackernews-top",
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "hn_url": "https://news.ycombinator.com/item?id=50882876",
+      "description": "",
+      "hn_score": 473,
+      "comments": 117,
+      "collected_at": "2026-12-14T11:29:28.011779+00:00",
+      "published_at": "2026-12-14T11:29:28.011779+00:00",
+      "summary": "这是一篇个人职业变动声明，作者宣布离开 Canonical 并计划在纳米比亚推动开源软件生态建设。内容本身不涉及具体技术方案或代码实现，核心信息是作者将把在 Ubuntu 母公司积累的开源经验带回非洲本地社区，探索开源软件在发展中国家落地的可行路径。技术亮点有限，主要价值在于呈现开源社区在地理与资源受限环境下的实践视角，适合关注开源生态多样性、技术公益或非洲 IT 基础设施建设的读者参考。",
+      "tags": [
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 3.2,
+      "analyzed_at": "2026-12-14T11:29:59.850275+00:00"
+    },
+    {
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "source": "hackernews-top",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "hn_url": "https://news.ycombinator.com/item?id=50880229",
+      "description": "",
+      "hn_score": 581,
+      "comments": 266,
+      "collected_at": "2026-12-14T11:29:28.011779+00:00",
+      "published_at": "2026-12-14T11:29:28.011779+00:00",
+      "summary": "该条目报道了在 Apple M4 芯片 Mac 上运行 Linux 并支持 Vulkan 1.4 图形 API 的进展，同时提及 M5 芯片即将发布以及 Gravity Linux 发行版发布。核心解决的是 Apple Silicon 平台长期缺乏原生 Linux 与完整 Vulkan 支持的问题，使 M4 Mac 能够运行依赖 Vulkan 的图形应用、游戏及 GPU 计算负载。技术亮点在于对 Apple GPU 驱动栈的适配与 Vulkan 1.4 特性支持，属于开源社区在逆向工程与驱动开发上的持续突破。适用场景包括在 Mac 硬件上进行 Linux 开发、GPU 加速计算实验、游戏兼容性测试以及关注 Apple Silicon 生态开放性的工程师。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "benchmark"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-14T11:30:01.243664+00:00"
+    },
+    {
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "source": "hackernews-top",
+      "url": "https://news.ycombinator.com/item?id=50880426",
+      "hn_url": "https://news.ycombinator.com/item?id=50880426",
+      "description": "",
+      "hn_score": 305,
+      "comments": 991,
+      "collected_at": "2026-12-14T11:29:28.011779+00:00",
+      "published_at": "2026-12-14T11:29:28.011779+00:00",
+      "summary": "这是 Hacker News 每月固定的「Ask HN: What are you working on?」社区讨论帖，2026 年 12 月版，HN 得分 305。帖子本身不含单一技术方案，而是汇集全球开发者、独立黑客和研究者自发分享的在研项目、side project 与早期原型，覆盖 LLM 应用、agent 框架、开发者工具、本地推理、RAG 管线等方向。核心价值在于提供一线从业者的真实项目清单与踩坑反馈，可作为技术选型、竞品调研和趋势观察的样本池；技术亮点分散在各楼层回复中，需逐条筛选。适合 AI 工程师、独立开发者和技术布道者用于发现早期开源项目、寻找协作机会或验证产品方向。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "agent",
+        "large-language-model"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2026-12-14T11:30:02.998916+00:00"
+    },
+    {
+      "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+      "source": "hackernews-top",
+      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+      "hn_url": "https://news.ycombinator.com/item?id=50839932",
+      "description": "",
+      "hn_score": 374,
+      "comments": 166,
+      "collected_at": "2026-12-14T11:29:28.011779+00:00",
+      "published_at": "2026-12-14T11:29:28.011779+00:00",
+      "summary": "SØPHIA 是一款 Android 应用，通过被动扫描周边 WiFi 与 Bluetooth 信号特征来识别伪装警车（undercover cop cars）。它解决的是普通驾驶者难以分辨便衣执法车辆的问题，核心思路是将车载无线设备（如警用热点、蓝牙信标、移动数据终端）的 MAC/SSID 指纹与公开或社区维护的警用设备特征库进行匹配，并结合信号强度变化做移动性判断。技术亮点在于纯被动监听、无需 root 权限、利用众包数据持续更新特征库，属于 RF 指纹识别与移动感知的交叉应用。适用场景包括个人行车安全提醒、隐私倡导、以及无线设备指纹识别相关的安全研究。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "multimodal",
+        "benchmark"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-14T11:30:04.635870+00:00"
+    },
+    {
+      "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+      "source": "hackernews-top",
+      "url": "https://lasergrid.app/?from=rd-hn2",
+      "hn_url": "https://news.ycombinator.com/item?id=50854572",
+      "description": "",
+      "hn_score": 109,
+      "comments": 60,
+      "collected_at": "2026-12-14T11:29:28.011779+00:00",
+      "published_at": "2026-12-14T11:29:28.011779+00:00",
+      "summary": "这是一个基于浏览器或轻量引擎实现的逻辑解谜游戏，玩家通过放置和旋转镜子、传送门来引导激光束到达目标点。它解决的是传统光线追踪谜题缺乏空间拓扑变化的问题，通过引入 portal 机制让光路可以跨区域跳转，从而构造出非欧几里得式的解谜空间。核心技术亮点在于实时 2D 光线投射与反射/折射/传送的确定性模拟，以及关卡编辑与状态回溯的轻量实现。适用场景为休闲游戏开发参考、光线追踪教学演示，以及作为前端图形与物理模拟的练手项目。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "reasoning"
+      ],
+      "score": 5.2,
+      "analyzed_at": "2026-12-14T11:30:06.557912+00:00"
+    },
+    {
+      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+      "source": "hackernews-top",
+      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+      "hn_url": "https://news.ycombinator.com/item?id=50851402",
+      "description": "",
+      "hn_score": 188,
+      "comments": 121,
+      "collected_at": "2026-12-14T11:29:28.011779+00:00",
+      "published_at": "2026-12-14T11:29:28.011779+00:00",
+      "summary": "这是一篇关于古DNA（ancient DNA）研究的科学报道，通过分析古代犬类遗骸基因组，发现现代犬种（modern dog breeds）直到中世纪（Middle Ages）才出现，此前犬类群体呈现更连续的遗传结构。该研究解决了现代犬种起源时间与人工选择历史的关键争议，核心技术亮点在于利用古DNA测序与群体遗传学分析重建犬类演化时间线。适用场景为演化生物学、动物考古学及古基因组学研究参考，对AI工程师的直接技术价值有限。",
+      "tags": [
+        "benchmark",
+        "reasoning"
+      ],
+      "score": 3.2,
+      "analyzed_at": "2026-12-14T11:30:07.983105+00:00"
+    },
+    {
+      "title": "Ask HN: Best podcasts of 2026?",
+      "source": "hackernews-top",
+      "url": "https://news.ycombinator.com/item?id=50876124",
+      "hn_url": "https://news.ycombinator.com/item?id=50876124",
+      "description": "",
+      "hn_score": 365,
+      "comments": 423,
+      "collected_at": "2026-12-14T11:29:28.011779+00:00",
+      "published_at": "2026-12-14T11:29:28.011779+00:00",
+      "summary": "这是 Hacker News 上一条关于「2026 年最佳播客」的 Ask HN 讨论帖，属于社区经验分享型内容，而非技术项目或技术文章。帖子本身不涉及具体技术方案，主要价值在于汇集 HN 社区成员对 AI、软件工程、创业等方向播客的推荐与讨论，可作为工程师筛选学习资源的参考。核心技术亮点为零，内容以主观推荐和口碑评价为主，缺乏可验证的技术细节或方法论。适用场景是希望拓展行业视野、寻找通勤或碎片时间学习素材的开发者，对需要落地技术方案的 AI 工程师参考价值有限。",
+      "tags": [
+        "developer-tools",
+        "open-source"
+      ],
+      "score": 3.2,
+      "analyzed_at": "2026-12-14T11:30:10.116996+00:00"
+    },
+    {
+      "title": "First steps on a new server",
+      "source": "hackernews-top",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "hn_url": "https://news.ycombinator.com/item?id=50876802",
+      "description": "",
+      "hn_score": 557,
+      "comments": 257,
+      "collected_at": "2026-12-14T11:29:28.011779+00:00",
+      "published_at": "2026-12-14T11:29:28.011779+00:00",
+      "summary": "这是一篇面向新服务器初始化配置的运维实践指南，系统梳理了拿到一台全新 Linux 服务器后应优先完成的步骤，包括系统更新、SSH 安全加固、防火墙配置、用户权限管理、时区与主机名设置、基础监控与日志等。它解决的是工程师在部署服务前容易遗漏安全基线与环境一致性问题，核心亮点在于以清单化方式给出可复用的初始化流程，降低配置漂移与安全暴露风险。适用于 DevOps、SRE 及个人开发者搭建新主机或云实例的初始阶段，属于通用基础设施运维知识，与 AI/LLM 工程无直接关联。",
+      "tags": [
+        "developer-tools",
+        "workflow-automation",
+        "open-source"
+      ],
+      "score": 5.6,
+      "analyzed_at": "2026-12-14T11:30:11.808383+00:00"
+    },
+    {
+      "title": "A guide through civil court for people who show up alone",
+      "source": "hackernews-top",
+      "url": "https://free.law/justice-initiatives/litigant-portal/",
+      "hn_url": "https://news.ycombinator.com/item?id=50872748",
+      "description": "",
+      "hn_score": 183,
+      "comments": 54,
+      "collected_at": "2026-12-14T11:29:28.011779+00:00",
+      "published_at": "2026-12-14T11:29:28.011779+00:00",
+      "summary": "这是一篇面向无律师陪同的普通人的民事诉讼自助指南，属于法律科普类内容而非技术项目。它系统梳理了从立案、证据提交、庭审陈述到判决执行的全流程，帮助缺乏法律背景的当事人理解程序规则、避免常见失误。核心亮点在于以通俗语言拆解法律术语和法庭礼仪，并给出可操作的自助策略。适用场景是个人小额纠纷、劳动争议等无需聘请律师的民事诉讼，对 AI 工程师的技术工作无直接参考价值。",
+      "tags": [
+        "legal-tech",
+        "knowledge-base",
+        "workflow-automation"
+      ],
+      "score": 2.5,
+      "analyzed_at": "2026-12-14T11:30:13.160555+00:00"
+    },
+    {
+      "title": "Google Fi adds Verizon as a second 5G network",
+      "source": "hackernews-top",
+      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+      "hn_url": "https://news.ycombinator.com/item?id=50879762",
+      "description": "",
+      "hn_score": 247,
+      "comments": 177,
+      "collected_at": "2026-12-14T11:29:28.011779+00:00",
+      "published_at": "2026-12-14T11:29:28.011779+00:00",
+      "summary": "Google Fi 宣布将 Verizon 纳入其 5G 网络供应商体系，成为继 T-Mobile 之后的第二家 5G 合作运营商。此举旨在解决 Google Fi 用户长期依赖单一运营商网络导致的覆盖盲区和信号稳定性问题，通过多网络自动切换提升连接可靠性。核心技术亮点在于 Fi 的多运营商智能切换机制，能够在 T-Mobile 与 Verizon 网络间根据信号质量动态选择最优连接，无需用户手动干预。该方案适用于对移动网络覆盖和稳定性有较高要求的用户群体，尤其是跨区域频繁移动的场景。对 AI 工程师而言，此条目与核心技术栈关联度较低，主要价值在于了解 Google 在通信基础设施层面的产品策略。",
+      "tags": [
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 3.2,
+      "analyzed_at": "2026-12-14T11:30:14.955503+00:00"
+    },
+    {
+      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "source": "hackernews-top",
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "hn_url": "https://news.ycombinator.com/item?id=50881180",
+      "description": "",
+      "hn_score": 200,
+      "comments": 85,
+      "collected_at": "2026-12-14T11:29:28.011779+00:00",
+      "published_at": "2026-12-14T11:29:28.011779+00:00",
+      "summary": "该条目记录在 OnePlus Pad 2 Pro（Android 平板）上原生运行 macOS 的移植尝试，属于典型的非官方跨平台系统移植项目。它解决的是在非 Apple 硬件上体验 macOS 桌面环境的需求，核心亮点在于针对 ARM 架构 Android 设备的引导链改造、驱动适配与内核/固件层 hack，而非 AI 相关技术。适用场景限于极客折腾、硬件逆向研究与系统移植学习，对 AI 工程师的日常工作几乎没有直接价值，仅可作为底层系统与嵌入式开发兴趣参考。",
+      "tags": [
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 3.2,
+      "analyzed_at": "2026-12-14T11:30:16.373630+00:00"
+    },
+    {
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "source": "hackernews-top",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "hn_url": "https://news.ycombinator.com/item?id=50876644",
+      "description": "",
+      "hn_score": 377,
+      "comments": 152,
+      "collected_at": "2026-12-14T11:29:28.011779+00:00",
+      "published_at": "2026-12-14T11:29:28.011779+00:00",
+      "summary": "一位开发者将旧 Echo Dot 改造为语音交互入口，通过对话驱动程序化生成，把家乡重建为 144 km² 的开放世界地图。项目解决的是大规模 3D 场景手工建模成本高的问题，核心亮点在于用 LLM 解析自然语言指令并映射为地形、道路、建筑等生成参数，配合程序化生成管线与地理数据，实现低门槛、可迭代的世界构建。适用场景包括游戏原型开发、数字孪生、地理可视化及语音驱动的创意工具。",
+      "tags": [
+        "large-language-model",
+        "multimodal",
+        "tool-use",
+        "code-generation",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-14T11:30:17.788714+00:00"
+    },
+    {
+      "title": "Opus and Sonnet keep breaking written rules in skills",
+      "source": "hackernews-top",
+      "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+      "hn_url": "https://news.ycombinator.com/item?id=50872677",
+      "description": "",
+      "hn_score": 225,
+      "comments": 165,
+      "collected_at": "2026-12-14T11:29:28.011779+00:00",
+      "published_at": "2026-12-14T11:29:28.011779+00:00",
+      "summary": "该 HN 讨论帖聚焦 Claude Opus 与 Sonnet 在 Skills 场景下频繁违反已写入的规则，即模型对显式指令的遵循不稳定。核心问题在于 prompt-engineering 与 agent 工作流中，长上下文、多技能叠加时指令优先级冲突、规则遗忘与过度泛化导致行为漂移。讨论中涉及规则分层、指令冲突消解、约束校验与评测方法等实践，强调需用结构化规则、显式优先级和回归测试来约束模型行为。适用于构建基于 LLM 的 agent、Skills 系统及需要严格遵循业务规则的自动化工作流。",
+      "tags": [
+        "prompt-engineering",
+        "agent",
+        "large-language-model",
+        "workflow-automation"
+      ],
+      "score": 7.0,
+      "analyzed_at": "2026-12-14T11:30:19.313197+00:00"
+    },
+    {
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "source": "hackernews-top",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "hn_url": "https://news.ycombinator.com/item?id=50869724",
+      "description": "",
+      "hn_score": 625,
+      "comments": 203,
+      "collected_at": "2026-12-14T11:29:28.011779+00:00",
+      "published_at": "2026-12-14T11:29:28.011779+00:00",
+      "summary": "一个 AI agent 通过从 303 台显示器中提取 HDCP 2.x 密钥，成功破解了 HDMI 的 HDCP 2.x 加密。该工作解决了 HDCP 2.x 长期被视为不可破解的 DRM 保护问题，核心技术亮点在于利用 LLM agent 自动化完成密钥提取与协议分析流程，而非传统人工逆向。适用场景包括硬件安全研究、DRM 合规审计以及 AI agent 在嵌入式/协议逆向工程中的能力验证。",
+      "tags": [
+        "agent",
+        "reasoning",
+        "tool-use",
+        "open-source"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-14T11:30:20.551508+00:00"
+    },
+    {
+      "title": "Rust Needs to Decentralize",
+      "source": "hackernews-top",
+      "url": "https://jyn.dev/rust-needs-to-decentralize/",
+      "hn_url": "https://news.ycombinator.com/item?id=50877748",
+      "description": "",
+      "hn_score": 243,
+      "comments": 154,
+      "collected_at": "2026-12-14T11:29:28.011779+00:00",
+      "published_at": "2026-12-14T11:29:28.011779+00:00",
+      "summary": "这是一篇关于 Rust 社区治理结构的评论文章，主张 Rust 项目应减少对核心团队和基金会集中决策的依赖，转向更去中心化的治理模式。文章针对 Rust 社区长期存在的治理瓶颈——如 RFC 流程缓慢、核心团队负担过重、贡献者上升通道不透明等问题——提出权力下放、模块化自治和更开放的决策机制等思路。技术亮点在于对开源项目治理模型的分析与制度设计讨论，而非代码层面的技术实现。适用场景为开源项目维护者、社区治理研究者以及对 Rust 生态发展路径感兴趣的工程师。",
+      "tags": [
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 5.5,
+      "analyzed_at": "2026-12-14T11:30:22.134334+00:00"
+    },
+    {
+      "title": "Serial Diners Official Rules",
+      "source": "hackernews-top",
+      "url": "https://probability.ca/diners/rules.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50868782",
+      "description": "",
+      "hn_score": 103,
+      "comments": 20,
+      "collected_at": "2026-12-14T11:29:28.011779+00:00",
+      "published_at": "2026-12-14T11:29:28.011779+00:00",
+      "summary": "这是一篇关于“Serial Diners”规则的文章，内容与 AI/LLM 技术无关，属于休闲游戏或社交活动规则说明。它不解决任何 AI 工程问题，也没有核心技术亮点，仅描述参与者按顺序就餐的规则细节。适用场景限于线下聚会或游戏设计参考，对 AI 工程师的实际价值极低。",
+      "tags": [
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 1.5,
+      "analyzed_at": "2026-12-14T11:30:23.078549+00:00"
+    },
+    {
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "source": "hackernews-top",
+      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "hn_url": "https://news.ycombinator.com/item?id=50876782",
+      "description": "",
+      "hn_score": 305,
+      "comments": 42,
+      "collected_at": "2026-12-14T11:29:28.011779+00:00",
+      "published_at": "2026-12-14T11:29:28.011779+00:00",
+      "summary": "该条目提出为开放权重模型生成确定性 BitTorrent infohash 的方案，旨在解决模型分发过程中哈希不一致、来源难以验证的问题。核心思路是通过规范化模型文件集合与元数据，使同一模型在不同节点上产生可复现的 infohash，从而支持去中心化校验与内容寻址。技术亮点在于将 BitTorrent 的 infohash 机制与模型权重分发结合，提供可验证的模型标识。适用于开放权重模型的 P2P 分发、模型仓库完整性校验及去中心化 AI 基础设施场景。",
+      "tags": [
+        "open-source",
+        "large-language-model",
+        "developer-tools"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-14T11:30:24.397305+00:00"
+    },
+    {
+      "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
+      "source": "hackernews-top",
+      "url": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
+      "hn_url": "https://news.ycombinator.com/item?id=50880582",
+      "description": "",
+      "hn_score": 118,
+      "comments": 111,
+      "collected_at": "2026-12-14T11:29:28.011779+00:00",
+      "published_at": "2026-12-14T11:29:28.011779+00:00",
+      "summary": "该文对比 Btrfs、Bcachefs、OpenZFS、XFS、NTFS 与 ReFS 六种文件系统在 2026 年末的数据校验和（checksum）实现。它解决的是静默数据损坏（silent data corruption）检测与端到端完整性保障问题，核心亮点在于横向比较各文件系统校验和算法选择、元数据与数据校验覆盖范围、scrub 修复能力及性能开销。适用于存储工程师、NAS/服务器运维及文件系统选型场景。",
+      "tags": [
+        "open-source",
+        "benchmark",
+        "developer-tools"
+      ],
+      "score": 5.6,
+      "analyzed_at": "2026-12-14T11:30:25.553084+00:00"
+    },
+    {
+      "title": "Consider the Lobster (2004) [pdf]",
+      "source": "hackernews-top",
+      "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
+      "hn_url": "https://news.ycombinator.com/item?id=50879699",
+      "description": "",
+      "hn_score": 168,
+      "comments": 46,
+      "collected_at": "2026-12-14T11:29:28.011779+00:00",
+      "published_at": "2026-12-14T11:29:28.011779+00:00",
+      "summary": "这是 David Foster Wallace 2004 年发表于《Gourmet》杂志的著名非虚构散文，以缅因州龙虾节为切入点，探讨动物伦理、消费文化与人类对甲壳类动物痛觉的认知盲区。文章并非技术文献，但因其对「我们如何对待有感知能力的生物」这一问题的哲学追问，在 AI 伦理、动物意识建模和具身智能讨论中常被引用。核心亮点在于以日常饮食场景拆解人类认知偏差，论证逻辑严密且具文学性。适用于 AI 伦理研究者、技术哲学讨论及跨学科课程阅读材料。",
+      "tags": [
+        "reasoning",
+        "benchmark",
+        "open-source"
+      ],
+      "score": 3.2,
+      "analyzed_at": "2026-12-14T11:30:27.104729+00:00"
+    },
+    {
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "source": "hackernews-top",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "hn_url": "https://news.ycombinator.com/item?id=50879862",
+      "description": "",
+      "hn_score": 418,
+      "comments": 265,
+      "collected_at": "2026-12-14T11:29:28.011779+00:00",
+      "published_at": "2026-12-14T11:29:28.011779+00:00",
+      "summary": "该条目是 HN 上的一则观点性讨论，核心论点是当前 AI 系统（尤其是 LLM 驱动的 agent 与代码生成工具）产出的文本/代码总量已达到惊人规模——约每 15 天生成相当于整个公开互联网体量的内容。它试图引发对 AI 生成内容膨胀、训练数据污染、互联网信息质量与可验证性等问题的关注。技术亮点主要在于用「公开互联网体量」这一类比量化 AI 输出规模，并借此讨论数据飞轮、合成数据与模型退化（model collapse）风险。适用场景为 AI 工程团队评估合成数据策略、数据治理与内容溯源，以及研究者思考 LLM 规模化输出的生态影响。",
+      "tags": [
+        "large-language-model",
+        "code-generation",
+        "benchmark",
+        "reasoning"
+      ],
+      "score": 6.5,
+      "analyzed_at": "2026-12-14T11:30:28.696923+00:00"
+    }
+  ]
+}

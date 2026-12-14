@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-14-012",
+  "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+  "source": "hackernews-top",
+  "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+  "summary": "一个 AI agent 通过从 303 台显示器中提取 HDCP 2.x 密钥，成功破解了 HDMI 的 HDCP 2.x 加密。该工作解决了 HDCP 2.x 长期被视为不可破解的 DRM 保护问题，核心技术亮点在于利用 LLM agent 自动化完成密钥提取与协议分析流程，而非传统人工逆向。适用场景包括硬件安全研究、DRM 合规审计以及 AI agent 在嵌入式/协议逆向工程中的能力验证。",
+  "tags": [
+    "agent",
+    "reasoning",
+    "tool-use",
+    "open-source"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-14T11:29:28.011779+00:00",
+  "analyzed_at": "2026-12-14T11:30:20.551508+00:00",
+  "organized_at": "2026-12-14T11:30:28.783419+00:00",
+  "status": "published"
+}
