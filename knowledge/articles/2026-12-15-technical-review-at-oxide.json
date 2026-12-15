@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-15-015",
+  "title": "Technical Review at Oxide",
+  "source": "hackernews-top",
+  "url": "https://rfd.shared.oxide.computer/rfd/0801",
+  "summary": "Oxide Computer 公开其内部技术评审（Technical Review）流程的实践文章，介绍硬件与系统软件团队如何通过结构化评审在代码合并前发现设计缺陷。文章聚焦于工程组织层面的流程设计：评审文档模板、跨职能参与机制（硬件、固件、软件、运维）、评审节奏与决策记录方式，以及如何避免评审沦为形式化签字。核心亮点在于将评审从个人代码审查升级为面向系统级变更的异步设计评审，强调可追溯的决策日志与风险分级。适用于基础设施、嵌入式系统及需要跨团队协作的工程组织参考流程建设。",
+  "tags": [
+    "developer-tools",
+    "workflow-automation",
+    "open-source"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-15T17:33:42.582247+00:00",
+  "analyzed_at": "2026-12-15T17:34:29.505289+00:00",
+  "organized_at": "2026-12-15T17:34:35.950823+00:00",
+  "status": "published"
+}

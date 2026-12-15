@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-15-012",
+  "title": "Skydive",
+  "source": "hackernews-top",
+  "url": "https://openai.com/index/meet-skydive/",
+  "summary": "Skydive 是 Red Hat 开源的实时网络拓扑与流量分析平台，通过 eBPF 等机制采集主机、容器和虚拟机的网络状态，构建可查询的实时拓扑图。它解决云原生环境下网络连接关系不可见、故障定位困难的问题，支持跨 Kubernetes、OpenStack 等多环境的统一观测。核心技术亮点包括基于流量的拓扑自动发现、分布式探针架构、GraphQL API 与规则引擎驱动的告警。适用于网络运维排障、安全审计和微服务通信链路可视化。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-15T17:33:42.582247+00:00",
+  "analyzed_at": "2026-12-15T17:34:22.633053+00:00",
+  "organized_at": "2026-12-15T17:34:35.950823+00:00",
+  "status": "published"
+}

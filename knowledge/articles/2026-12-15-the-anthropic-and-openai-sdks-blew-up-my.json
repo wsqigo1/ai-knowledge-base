@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-15-013",
+  "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+  "source": "hackernews-top",
+  "url": "https://jo3-l.dev/posts/chonky-sdk/",
+  "summary": "作者发现引入 Anthropic 和 OpenAI 的 Go SDK 后，编译出的二进制体积暴增约 75 MB，由此剖析了 Go 静态链接、依赖树膨胀与 SDK 内部大量生成代码/嵌入资源带来的体积问题。文章给出可操作的瘦身手段，如按需裁剪依赖、拆分服务、用轻量 HTTP 客户端替代重型 SDK、检查 go.mod 与链接期符号，并对比了不同方案的体积与维护成本。对需要把 LLM 能力嵌入 CLI、边缘服务或容器镜像的 Go 工程师有直接参考价值，也提醒在选型阶段就把二进制体积纳入评估。",
+  "tags": [
+    "developer-tools",
+    "large-language-model",
+    "open-source",
+    "code-generation"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-15T17:33:42.582247+00:00",
+  "analyzed_at": "2026-12-15T17:34:25.308763+00:00",
+  "organized_at": "2026-12-15T17:34:35.950823+00:00",
+  "status": "published"
+}

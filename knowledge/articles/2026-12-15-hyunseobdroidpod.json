@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-15-005",
+  "title": "HyunSeob/droidpod",
+  "source": "github-trending",
+  "url": "https://github.com/HyunSeob/droidpod",
+  "summary": "DroidPod 是一个将闲置 Android 手机转化为远程 MCP（Model Context Protocol）服务器的开源项目，让 AI agent 获得真实的手机操作能力。它解决了 AI agent 缺乏真实移动设备交互环境的问题，无需 PC 或 root 权限，仅通过一个 APK 即可部署。核心技术亮点在于利用 Android Accessibility Service 实现自动化控制，并以 MCP 协议暴露为远程工具接口，使 LLM 可直接调用手机上的应用与系统功能。适用于移动端自动化测试、AI agent 真机交互研究、以及需要真实设备环境的 agent 工作流场景。",
+  "tags": [
+    "mcp",
+    "agent",
+    "tool-use",
+    "workflow-automation",
+    "open-source"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-15T17:33:42.352395+00:00",
+  "analyzed_at": "2026-12-15T17:34:04.962522+00:00",
+  "organized_at": "2026-12-15T17:34:35.950823+00:00",
+  "status": "published"
+}

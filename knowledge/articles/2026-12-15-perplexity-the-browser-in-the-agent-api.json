@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-15-009",
+  "title": "Perplexity: The Browser in the Agent API",
+  "source": "hackernews-top",
+  "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+  "summary": "Perplexity 推出面向 Agent 的浏览器 API，将网页浏览与检索能力封装为可编程接口，供 LLM Agent 直接调用。该方案解决 Agent 在实时网页信息获取、页面交互与结构化数据提取上的工具链缺失问题，避免自建爬虫与渲染管线的维护成本。核心技术亮点在于把浏览器操作抽象为 Agent 可调用的 API 原语，结合 Perplexity 的检索与摘要能力，支持多步导航、内容抽取与引用溯源。适用于需要实时网络信息的 research agent、自动化信息采集与 RAG 数据管道构建等场景。",
+  "tags": [
+    "agent",
+    "tool-use",
+    "rag",
+    "developer-tools",
+    "large-language-model"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-15T17:33:42.582247+00:00",
+  "analyzed_at": "2026-12-15T17:34:16.106661+00:00",
+  "organized_at": "2026-12-15T17:34:35.950823+00:00",
+  "status": "published"
+}

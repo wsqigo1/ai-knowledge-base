@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-15-017",
+  "title": "Mecari – Japanese pronunciation and pitch accent predictor",
+  "source": "hackernews-top",
+  "url": "https://google.github.io/mecari/",
+  "summary": "Mecari 是一个面向日语学习者的开源发音与音高重音（pitch accent）预测工具，输入日语文本即可输出假名读音及高低音调标注。它解决的是日语学习中声调难以从词典或教材准确掌握、以及 TTS 输出缺乏自然语调的问题。核心技术亮点在于将日语 pitch accent 预测建模为序列标注任务，结合形态分析与声调规则，对复合词、助词附着等复杂语境给出音高模式。适用于日语教学应用、语言学习 App、语音合成前端处理，以及为日语 NLP 流程补充读音与声调信息。",
+  "tags": [
+    "open-source",
+    "multimodal",
+    "developer-tools",
+    "ai-assistant"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-15T17:33:42.582247+00:00",
+  "analyzed_at": "2026-12-15T17:34:34.577742+00:00",
+  "organized_at": "2026-12-15T17:34:35.950823+00:00",
+  "status": "published"
+}

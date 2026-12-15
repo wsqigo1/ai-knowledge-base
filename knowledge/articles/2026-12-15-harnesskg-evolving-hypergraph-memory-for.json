@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-15-010",
+  "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+  "source": "hackernews-top",
+  "url": "https://arxiv.org/abs/2612.19018",
+  "summary": "HarnessKG 是一个面向 LLM context engineering 的超图记忆（hypergraph memory）框架，旨在解决长上下文场景下记忆结构扁平、检索粒度粗、难以随任务演化的问题。其核心思路是用超图建模实体与多实体关系，支持记忆的动态演化与结构化召回，从而为 LLM 提供更紧凑、语义更丰富的上下文注入。技术亮点包括超边（hyperedge）表达高阶关联、记忆随交互持续更新，以及面向 context engineering 的检索编排。适用于多轮对话、agent 长期记忆、复杂知识密集型 RAG 等需要结构化记忆管理的场景。",
+  "tags": [
+    "large-language-model",
+    "rag",
+    "agent",
+    "prompt-engineering",
+    "open-source"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-15T17:33:42.582247+00:00",
+  "analyzed_at": "2026-12-15T17:34:17.470071+00:00",
+  "organized_at": "2026-12-15T17:34:35.950823+00:00",
+  "status": "published"
+}

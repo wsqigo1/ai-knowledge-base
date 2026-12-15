@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-15-008",
+  "title": "Principles of Loop Engineering",
+  "source": "hackernews-top",
+  "url": "https://jonathannen.com/principles-of-loop-engineering/",
+  "summary": "该条目讨论循环工程（Loop Engineering）的设计原则，聚焦于在 agent 与自动化工作流中如何构建可靠的迭代循环机制。它针对的核心问题是：当 LLM 驱动的 agent 需要反复执行、观察结果并修正行为时，缺乏系统化的循环设计会导致死循环、状态漂移和成本失控。核心技术亮点在于将循环拆解为终止条件、状态管理、反馈信号和预算控制等可工程化的原语，并强调可观测性与可中断性。适用于构建自主 agent、workflow-automation 流水线以及需要多轮迭代的 code-generation 与 tool-use 场景。",
+  "tags": [
+    "agent",
+    "workflow-automation",
+    "large-language-model",
+    "developer-tools"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-15T17:33:42.582247+00:00",
+  "analyzed_at": "2026-12-15T17:34:13.518241+00:00",
+  "organized_at": "2026-12-15T17:34:35.950823+00:00",
+  "status": "published"
+}

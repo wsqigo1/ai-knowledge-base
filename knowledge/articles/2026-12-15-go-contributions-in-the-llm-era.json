@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-15-011",
+  "title": "Go Contributions in the LLM Era",
+  "source": "hackernews-top",
+  "url": "https://go.dev/blog/llm-era",
+  "summary": "该条目讨论在 LLM 时代 Go 语言生态的贡献方向，核心是 Go 社区如何参与 AI 工具链建设。文章聚焦 Go 在 LLM 应用开发中的定位问题：相比 Python 生态，Go 缺乏成熟的 LLM SDK、agent 框架和推理工具支持。技术亮点在于探讨 Go 的并发模型、静态编译和低资源占用特性如何适配 LLM 服务端部署、tool-use 编排和本地推理场景，并呼吁社区贡献 Go 版本的 LLM 客户端库与 agent 基础设施。适用于使用 Go 构建后端服务的工程师评估是否引入 LLM 能力，以及开源贡献者寻找切入点。",
+  "tags": [
+    "large-language-model",
+    "open-source",
+    "developer-tools",
+    "agent"
+  ],
+  "score": 6.5,
+  "collected_at": "2026-12-15T17:33:42.582247+00:00",
+  "analyzed_at": "2026-12-15T17:34:18.855808+00:00",
+  "organized_at": "2026-12-15T17:34:35.950823+00:00",
+  "status": "published"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-15-014",
+  "title": "How to get P-384 certificates from Let's Encrypt",
+  "source": "hackernews-top",
+  "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+  "summary": "该条目介绍如何从 Let's Encrypt 获取 P-384（ECDSA secp384r1）证书，解决默认 ACME 客户端仅签发 RSA 或 P-256 证书、无法满足高安全等级合规要求的问题。核心技术亮点在于利用 ACME 协议的证书申请流程，通过指定 CSR 中的椭圆曲线参数或调整客户端配置（如 certbot/acme.sh 的 key-type 选项）来请求 P-384 密钥对，并处理 Let's Encrypt 对 ECDSA 证书的签发策略与链验证细节。适用场景包括金融、政务、IoT 等对密钥强度有严格要求的 TLS 部署，以及需要满足 FIPS 或 NSA Suite B 类合规的工程师。",
+  "tags": [
+    "developer-tools",
+    "open-source",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-15T17:33:42.582247+00:00",
+  "analyzed_at": "2026-12-15T17:34:27.989446+00:00",
+  "organized_at": "2026-12-15T17:34:35.950823+00:00",
+  "status": "published"
+}

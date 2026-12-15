@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-15-016",
+  "title": "Gemini Agent",
+  "source": "hackernews-top",
+  "url": "https://gemini.google/overview/agent/",
+  "summary": "Gemini Agent 是 Google 基于 Gemini 模型推出的智能体框架，旨在让 LLM 从被动问答升级为可自主规划、调用工具并执行多步任务的 agent。它解决的核心问题是：如何将模型能力与外部工具、环境交互可靠地编排起来，完成端到端任务而非单轮生成。技术亮点在于原生 tool-use 与函数调用机制、多步 reasoning 与任务分解、以及与 Google 生态（搜索、代码执行等）的深度集成。适用场景包括自动化工作流、信息检索与汇总、代码辅助开发以及需要多轮决策的复杂任务编排，适合希望快速构建 agent 应用的工程师参考。",
+  "tags": [
+    "agent",
+    "large-language-model",
+    "tool-use",
+    "workflow-automation",
+    "reasoning"
+  ],
+  "score": 7.5,
+  "collected_at": "2026-12-15T17:33:42.582247+00:00",
+  "analyzed_at": "2026-12-15T17:34:33.180158+00:00",
+  "organized_at": "2026-12-15T17:34:35.950823+00:00",
+  "status": "published"
+}
