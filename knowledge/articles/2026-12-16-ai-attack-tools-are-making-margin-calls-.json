@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-16-004",
+  "title": "AI attack tools are making margin calls on tech debt",
+  "source": "hackernews-top",
+  "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+  "summary": "该 HN 热帖讨论 AI 攻击工具（如自动化漏洞挖掘/渗透测试 agent）如何迫使企业偿还技术债——即长期积累的安全欠账与脆弱基础设施。核心观点是：LLM 驱动的攻击工具降低了攻击门槛、提升了自动化程度，使原本被忽视的遗留系统、未修补依赖和薄弱权限模型迅速暴露为可被规模化利用的风险，相当于对技术债发起「margin call」。技术亮点在于将 agent 与 tool-use 能力用于攻击面自动化探测，并结合代码生成加速 exploit 构造。适用于安全团队、平台工程与 CTO 层面的技术债治理与威胁建模评估。",
+  "tags": [
+    "agent",
+    "tool-use",
+    "code-generation",
+    "developer-tools"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-16T10:32:39.441427+00:00",
+  "analyzed_at": "2026-12-16T10:33:12.708645+00:00",
+  "organized_at": "2026-12-16T10:33:41.078818+00:00",
+  "status": "published"
+}

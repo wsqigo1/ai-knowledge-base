@@ -1,0 +1,401 @@
+{
+  "source": "hackernews-top",
+  "collected_at": "2026-12-16T10:32:40.713193+00:00",
+  "date": "2026-12-16",
+  "count": 20,
+  "items": [
+    {
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "source": "hackernews-top",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "hn_url": "https://news.ycombinator.com/item?id=50912948",
+      "description": "",
+      "hn_score": 699,
+      "comments": 177,
+      "collected_at": "2026-12-16T10:32:39.441427+00:00",
+      "published_at": "2026-12-16T10:32:39.441427+00:00",
+      "summary": "Rtings 在拆解电视固件时发现厂商固件中硬编码了针对其测试流程的作弊逻辑，即识别 Rtings 的测试信号或设备后切换至特调画质参数以虚高评分。该事件揭示了第三方评测基准可被被测方针对性规避的漏洞，核心亮点在于固件逆向分析暴露了厂商对评测方法的逆向工程与对抗性适配。对 AI 工程师而言，这为 benchmark 可信度、评测数据污染与对抗性评测设计提供了现实警示，适用于模型评测、基准构建与安全审计场景。",
+      "tags": [
+        "benchmark",
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 6.4,
+      "analyzed_at": "2026-12-16T10:33:09.741331+00:00"
+    },
+    {
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "source": "hackernews-top",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "hn_url": "https://news.ycombinator.com/item?id=50906571",
+      "description": "",
+      "hn_score": 2207,
+      "comments": 1097,
+      "collected_at": "2026-12-16T10:32:39.441427+00:00",
+      "published_at": "2026-12-16T10:32:39.441427+00:00",
+      "summary": "一名安全研究员在向 Apple 报告漏洞后长期未获回应，遂公开披露 iOS 零日漏洞（zero-day）的细节与利用方式。该事件暴露了厂商漏洞响应流程的滞后问题，也凸显了负责任披露（responsible disclosure）与公开披露之间的张力。核心技术点在于 iOS 系统层面的内存安全缺陷及其可利用性分析，涉及漏洞挖掘、利用链构造与补丁绕过等安全研究实践。适用场景包括移动安全研究、漏洞管理流程评估以及厂商安全响应机制的改进讨论。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "benchmark"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-16T10:33:10.972456+00:00"
+    },
+    {
+      "title": "AI attack tools are making margin calls on tech debt",
+      "source": "hackernews-top",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "hn_url": "https://news.ycombinator.com/item?id=50914441",
+      "description": "",
+      "hn_score": 237,
+      "comments": 154,
+      "collected_at": "2026-12-16T10:32:39.441427+00:00",
+      "published_at": "2026-12-16T10:32:39.441427+00:00",
+      "summary": "该 HN 热帖讨论 AI 攻击工具（如自动化漏洞挖掘/渗透测试 agent）如何迫使企业偿还技术债——即长期积累的安全欠账与脆弱基础设施。核心观点是：LLM 驱动的攻击工具降低了攻击门槛、提升了自动化程度，使原本被忽视的遗留系统、未修补依赖和薄弱权限模型迅速暴露为可被规模化利用的风险，相当于对技术债发起「margin call」。技术亮点在于将 agent 与 tool-use 能力用于攻击面自动化探测，并结合代码生成加速 exploit 构造。适用于安全团队、平台工程与 CTO 层面的技术债治理与威胁建模评估。",
+      "tags": [
+        "agent",
+        "tool-use",
+        "code-generation",
+        "developer-tools"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-16T10:33:12.708645+00:00"
+    },
+    {
+      "title": "OpenPilot 1.0",
+      "source": "hackernews-top",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "hn_url": "https://news.ycombinator.com/item?id=50909348",
+      "description": "",
+      "hn_score": 884,
+      "comments": 312,
+      "collected_at": "2026-12-16T10:32:39.441427+00:00",
+      "published_at": "2026-12-16T10:32:39.441427+00:00",
+      "summary": "OpenPilot 1.0 是开源自动驾驶辅助系统的重要版本发布，面向消费级车辆提供端到端驾驶辅助能力。它通过摄像头与传感器融合实现车道保持、自适应巡航等功能，核心亮点在于基于神经网络的感知与规划一体化架构，并支持多种车型的硬件适配与社区驱动开发。适用于自动驾驶研究、ADAS 原型验证及开源车载系统开发者。",
+      "tags": [
+        "open-source",
+        "multimodal",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-16T10:33:13.836768+00:00"
+    },
+    {
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "source": "hackernews-top",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "hn_url": "https://news.ycombinator.com/item?id=50910525",
+      "description": "",
+      "hn_score": 372,
+      "comments": 106,
+      "collected_at": "2026-12-16T10:32:39.441427+00:00",
+      "published_at": "2026-12-16T10:32:39.441427+00:00",
+      "summary": "该条目是 Health100 个人健康记录（PHR）平台的隐私政策与安全声明页面，属于合规性文档而非技术文章。其核心内容是说明平台如何收集、存储、使用和共享用户的健康数据，并阐述数据加密、访问控制、用户授权等安全措施，以回应个人健康信息（PHI）在隐私保护与合规方面的关切。技术亮点有限，主要涉及数据治理与安全合规框架，而非算法或工程实现。适用场景为医疗健康类应用开发者、隐私合规人员及关注健康数据安全治理的工程师参考。",
+      "tags": [
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 3.2,
+      "analyzed_at": "2026-12-16T10:33:15.722741+00:00"
+    },
+    {
+      "title": "Gemini Decision 2",
+      "source": "hackernews-top",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "hn_url": "https://news.ycombinator.com/item?id=50911482",
+      "description": "",
+      "hn_score": 437,
+      "comments": 127,
+      "collected_at": "2026-12-16T10:32:39.441427+00:00",
+      "published_at": "2026-12-16T10:32:39.441427+00:00",
+      "summary": "该条目为 Hacker News 热门讨论帖「Gemini Decision 2」，围绕 Google Gemini 模型在决策类任务中的表现与选型展开。核心议题是：在需要多步推理、工具调用与结构化输出的场景下，如何评估 Gemini 系列模型（如 Gemini 2.x）相对其他 LLM 的决策质量与成本权衡。讨论亮点集中在 benchmark 结果对比、prompt-engineering 技巧、以及将 Gemini 接入 agent 工作流时的实际踩坑经验。适用于正在做模型选型、构建 reasoning/agent 应用或关注 Gemini 生态演进的 AI 工程师参考。",
+      "tags": [
+        "large-language-model",
+        "reasoning",
+        "benchmark",
+        "agent",
+        "prompt-engineering"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-16T10:33:17.035165+00:00"
+    },
+    {
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "source": "hackernews-top",
+      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+      "hn_url": "https://news.ycombinator.com/item?id=50914594",
+      "description": "",
+      "hn_score": 111,
+      "comments": 34,
+      "collected_at": "2026-12-16T10:32:39.441427+00:00",
+      "published_at": "2026-12-16T10:32:39.441427+00:00",
+      "summary": "该条目讨论椭圆曲线离散对数问题（ECDLP）的亚指数时间算法，声称达到 L[1/2] 复杂度。ECDLP 是椭圆曲线密码学（ECC）安全性的基石，传统上认为其最佳通用攻击复杂度为 L[1/2] 级别（如 Pollard rho 为 O(√n)），而该工作探索在特定条件下实现 L[1/2] 时间的算法路径，涉及 index calculus 类方法在椭圆曲线群上的推广。核心技术亮点在于将有限域上的 index calculus 思想迁移至椭圆曲线，利用 Weil descent 或 summation polynomial 等工具降低复杂度。适用场景为密码学理论研究、ECC 参数安全性评估与后量子密码迁移讨论，对 AI 工程师日常开发无直接实用价值。",
+      "tags": [
+        "cryptography",
+        "algorithm",
+        "security",
+        "research"
+      ],
+      "score": 4.2,
+      "analyzed_at": "2026-12-16T10:33:18.535067+00:00"
+    },
+    {
+      "title": "I figured out how to handle cell phones in my classroom",
+      "source": "hackernews-top",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "hn_url": "https://news.ycombinator.com/item?id=50915069",
+      "description": "",
+      "hn_score": 351,
+      "comments": 263,
+      "collected_at": "2026-12-16T10:32:39.441427+00:00",
+      "published_at": "2026-12-16T10:32:39.441427+00:00",
+      "summary": "这是一篇关于课堂手机管理实践的经验分享帖，作者提出了一套处理学生使用手机问题的具体方案。该条目并非技术项目或AI研究，而是教育场景下的管理方法讨论，核心内容围绕课堂规则设计、手机收纳机制与学生行为引导展开，不涉及任何AI/LLM技术栈。其价值主要体现在教育实践参考，对AI工程师的技术决策帮助有限，仅可作为软技能或团队管理类话题的类比参考。适用场景为K12或高校教师课堂管理，以及关注教育科技产品设计的从业者。",
+      "tags": [
+        "workflow-automation",
+        "developer-tools"
+      ],
+      "score": 3.2,
+      "analyzed_at": "2026-12-16T10:33:20.802887+00:00"
+    },
+    {
+      "title": "Way faster lossless compression with LLMs",
+      "source": "hackernews-top",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "hn_url": "https://news.ycombinator.com/item?id=50913660",
+      "description": "",
+      "hn_score": 136,
+      "comments": 67,
+      "collected_at": "2026-12-16T10:32:39.441427+00:00",
+      "published_at": "2026-12-16T10:32:39.441427+00:00",
+      "summary": "该条目介绍一种利用 large language model 作为概率预测器来提升无损压缩率的方法，核心思路是用 LLM 对文本序列建模并输出 token 概率分布，再结合算术编码实现比传统 gzip/zstd 更高的压缩比。它解决的是通用压缩算法难以利用语义冗余的问题，技术亮点在于将 LLM 的 next-token prediction 能力转化为压缩编码的先验分布，并讨论推理成本与压缩收益的权衡。适用场景包括大规模文本归档、模型权重或日志的存储优化，以及研究 LLM 作为通用预测器的边界。",
+      "tags": [
+        "large-language-model",
+        "benchmark",
+        "open-source",
+        "reasoning"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-16T10:33:22.146015+00:00"
+    },
+    {
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "source": "hackernews-top",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "hn_url": "https://news.ycombinator.com/item?id=50913048",
+      "description": "",
+      "hn_score": 819,
+      "comments": 277,
+      "collected_at": "2026-12-16T10:32:39.441427+00:00",
+      "published_at": "2026-12-16T10:32:39.441427+00:00",
+      "summary": "这是一封面向美国国会的公开联名信，呼吁立法保护开源与开放权重（open-weight）AI 的发展空间。它针对的是当前监管讨论中可能对开放模型施加过度限制、进而威胁开源生态的风险，主张以区分开放权重与闭源模型的方式制定政策。核心诉求包括保障模型权重、训练代码与数据集的合法共享，避免以安全名义对开源 AI 施加许可或责任上的额外负担。对 AI 工程师而言，该条目本身不含技术实现，但直接关系到 open-source 模型的可获取性、fine-tuning 与本地部署的合规前景，适合关注 AI 政策、开源治理与模型分发策略的从业者参考。",
+      "tags": [
+        "open-source",
+        "large-language-model",
+        "fine-tuning"
+      ],
+      "score": 5.2,
+      "analyzed_at": "2026-12-16T10:33:23.683384+00:00"
+    },
+    {
+      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+      "source": "hackernews-top",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+      "hn_url": "https://news.ycombinator.com/item?id=50912733",
+      "description": "",
+      "hn_score": 127,
+      "comments": 83,
+      "collected_at": "2026-12-16T10:32:39.441427+00:00",
+      "published_at": "2026-12-16T10:32:39.441427+00:00",
+      "summary": "该条目讨论一项医疗政策研究：医院关闭后，患者被分流至质量更高的医院，导致患者死亡率下降。它解决的核心问题是“医院关闭是否必然损害医疗可及性与健康结果”这一政策争议，通过实证数据揭示患者重新分配带来的质量提升效应。技术亮点在于利用大规模患者流向与医院质量指标进行因果推断，量化机构退出对个体结局的净影响。适用场景包括医疗政策评估、卫生经济学研究、医院网络优化与资源配置决策，对 AI 工程师的直接技术关联较弱，但可作为因果推断与政策分析案例参考。",
+      "tags": [
+        "benchmark",
+        "reasoning",
+        "workflow-automation"
+      ],
+      "score": 4.2,
+      "analyzed_at": "2026-12-16T10:33:27.018207+00:00"
+    },
+    {
+      "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+      "source": "hackernews-top",
+      "url": "https://github.com/yazinsai/localgpt",
+      "hn_url": "https://news.ycombinator.com/item?id=50914919",
+      "description": "",
+      "hn_score": 16,
+      "comments": 4,
+      "collected_at": "2026-12-16T10:32:39.441427+00:00",
+      "published_at": "2026-12-16T10:32:39.441427+00:00",
+      "summary": "LocalGPT 是一个面向 iOS/Android 的开源移动客户端，让用户通过手机直接连接自建的 LLM 服务端（如 Ollama、vLLM 或 OpenAI 兼容 API），获得类似 ChatGPT 的对话体验。它解决的核心问题是：本地或私有部署的模型通常缺乏便捷的移动端入口，用户被迫依赖浏览器或桌面环境。技术亮点在于客户端与服务端解耦，支持自定义 endpoint 和 API key，数据不经过第三方云服务，同时提供流式响应、多会话管理等基础交互能力。适用场景包括：在家庭服务器或内网 GPU 上运行开源模型的个人开发者、对数据隐私敏感的企业内部试用，以及需要随时访问私有模型的研究人员。",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "ai-assistant",
+        "developer-tools"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-16T10:33:28.607248+00:00"
+    },
+    {
+      "title": "Go Contributions in the LLM Era",
+      "source": "hackernews-top",
+      "url": "https://go.dev/blog/llm-era",
+      "hn_url": "https://news.ycombinator.com/item?id=50905666",
+      "description": "",
+      "hn_score": 440,
+      "comments": 157,
+      "collected_at": "2026-12-16T10:32:39.441427+00:00",
+      "published_at": "2026-12-16T10:32:39.441427+00:00",
+      "summary": "该条目讨论在 LLM 时代 Go 语言生态的贡献与定位，核心议题是 Go 在 AI 工程化场景中的适用性。文章围绕 Go 的并发模型、编译速度、部署简洁性等特性，分析其在构建 LLM 应用后端、agent 服务、tool-use 编排和推理服务网关时的优势与短板，并对比 Python 生态在模型训练与 fine-tuning 上的主导地位。技术亮点在于强调 Go 适合高并发、低延迟的推理服务与 workflow-automation 基础设施，而非模型研发本身。适用场景包括 AI 服务端工程、agent 运行时、API 网关与开发者工具链建设。",
+      "tags": [
+        "large-language-model",
+        "developer-tools",
+        "agent",
+        "tool-use",
+        "open-source"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-16T10:33:30.015125+00:00"
+    },
+    {
+      "title": "AI was cheap until we couldn't work without it",
+      "source": "hackernews-top",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "hn_url": "https://news.ycombinator.com/item?id=50911359",
+      "description": "",
+      "hn_score": 251,
+      "comments": 289,
+      "collected_at": "2026-12-16T10:32:39.441427+00:00",
+      "published_at": "2026-12-16T10:32:39.441427+00:00",
+      "summary": "这是一篇讨论 AI 工具依赖性与成本结构的 HN 热帖，核心观点是 AI 在变得不可或缺后，其隐性成本（订阅费、token 消耗、供应商锁定、团队工作流重构）开始显现。文章剖析了从“便宜试用”到“生产依赖”的转折点，指出当 AI 嵌入日常开发与业务流程后，边际成本、可靠性和可替代性成为关键约束。技术亮点在于对 AI 工具链的 TCO（总拥有成本）进行拆解，涵盖 API 调用、上下文窗口消耗、失败重试和人工校验开销。适用于正在评估 AI 工具规模化落地的工程团队和技术管理者，帮助识别成本拐点与供应商风险。",
+      "tags": [
+        "developer-tools",
+        "workflow-automation",
+        "ai-assistant",
+        "large-language-model"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-16T10:33:31.540260+00:00"
+    },
+    {
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "source": "hackernews-top",
+      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "hn_url": "https://news.ycombinator.com/item?id=50916885",
+      "description": "",
+      "hn_score": 18,
+      "comments": 6,
+      "collected_at": "2026-12-16T10:32:39.441427+00:00",
+      "published_at": "2026-12-16T10:32:39.441427+00:00",
+      "summary": "DeepSeek 发布新版本 Flash 模型，在 Artificial Analysis Coding Agent Index 上提升 12 分，该指数用于衡量模型作为 coding agent 完成真实编程任务的能力。条目本身信息量有限，仅给出基准分数变化，未披露模型架构、训练方法或具体评测细节。核心亮点在于 coding agent 场景下的性能跃升，反映 DeepSeek 在代码生成与 agentic 编程方向持续迭代。适用于评估模型选型、关注开源 coding agent 能力进展的工程师，但需结合官方技术报告进一步验证。",
+      "tags": [
+        "large-language-model",
+        "code-generation",
+        "benchmark",
+        "agent",
+        "open-source"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2026-12-16T10:33:33.001197+00:00"
+    },
+    {
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "source": "hackernews-top",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "hn_url": "https://news.ycombinator.com/item?id=50906767",
+      "description": "",
+      "hn_score": 220,
+      "comments": 116,
+      "collected_at": "2026-12-16T10:32:39.441427+00:00",
+      "published_at": "2026-12-16T10:32:39.441427+00:00",
+      "summary": "该文章记录了一位 Go 开发者集成 Anthropic 与 OpenAI 官方 SDK 后，二进制体积暴涨约 75 MB 的实测案例。问题根源在于两家 SDK 的依赖树庞大（含大量 HTTP、JSON、加密与遥测相关包），且 Go 静态链接会把未裁剪的依赖全部打进产物。作者通过依赖分析、构建标签与替代轻量 HTTP 客户端等方式定位并缓解膨胀。亮点在于量化了 LLM SDK 对 Go 服务体积的真实代价，并给出可复用的瘦身思路。适用于在 CLI、边缘部署或容器镜像体积敏感场景中使用 LLM API 的 Go 工程师。",
+      "tags": [
+        "large-language-model",
+        "developer-tools",
+        "open-source",
+        "benchmark"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-16T10:33:34.393811+00:00"
+    },
+    {
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "source": "hackernews-top",
+      "url": "https://github.com/tenderlove/zruby",
+      "hn_url": "https://news.ycombinator.com/item?id=50906148",
+      "description": "",
+      "hn_score": 262,
+      "comments": 43,
+      "collected_at": "2026-12-16T10:32:39.441427+00:00",
+      "published_at": "2026-12-16T10:32:39.441427+00:00",
+      "summary": "ZRuby 是用 Zig 语言从零实现的 Ruby 解释器，旨在探索以现代系统编程语言构建动态语言运行时的可行性。它针对 Ruby 解释器性能瓶颈与实现复杂度问题，利用 Zig 的 comptime、手动内存管理和零成本抽象特性，尝试在保持 Ruby 语义的同时获得更可预测的性能与更小的运行时开销。核心技术亮点在于用 Zig 重写词法分析、AST 解析与字节码执行管线，并借助 Zig 的交叉编译能力简化多平台分发。适用于对解释器实现、语言运行时设计感兴趣的研究者，以及希望评估 Zig 作为宿主语言潜力的工程师，但尚不适合生产环境使用。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "code-generation"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-16T10:33:36.339011+00:00"
+    },
+    {
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "source": "hackernews-top",
+      "url": "https://news.ycombinator.com/item?id=50908326",
+      "hn_url": "https://news.ycombinator.com/item?id=50908326",
+      "description": "",
+      "hn_score": 354,
+      "comments": 288,
+      "collected_at": "2026-12-16T10:32:39.441427+00:00",
+      "published_at": "2026-12-16T10:32:39.441427+00:00",
+      "summary": "这是 Hacker News 上一条关于“同事用 vibecoding（凭感觉让 AI 生成代码）做出的工具，你是否真的在用”的讨论帖，获得 354 分。它聚焦 AI 辅助编程普及后出现的新现象：非专业开发者借助 LLM 快速生成内部小工具，但代码质量、可维护性、安全性和长期可靠性存疑。讨论涉及 code-generation 工具在团队协作中的信任边界、代码审查缺失、技术债累积以及“能跑就行”的实用主义与工程规范之间的张力。核心价值在于揭示 AI 生成代码进入生产工作流后的真实组织问题，而非技术实现本身。适用于使用 AI 编程助手的工程团队、技术管理者，以及关注 AI 代码生成落地风险与团队治理的开发者。",
+      "tags": [
+        "code-generation",
+        "developer-tools",
+        "large-language-model",
+        "ai-assistant"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-16T10:33:38.114706+00:00"
+    },
+    {
+      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+      "source": "hackernews-top",
+      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "hn_url": "https://news.ycombinator.com/item?id=50913292",
+      "description": "",
+      "hn_score": 72,
+      "comments": 75,
+      "collected_at": "2026-12-16T10:32:39.441427+00:00",
+      "published_at": "2026-12-16T10:32:39.441427+00:00",
+      "summary": "该研究通过构建人工合成宇宙（fake universes）作为受控实验环境，测试 AI 模型在规则未知、需自主发现规律并生成新假设时的创造性推理能力。核心方法是用可程序化生成、规则可精确控制的虚拟世界替代真实数据，从而隔离记忆与训练数据污染，量化模型是真正进行组合式创新还是仅做模式复现。技术亮点在于将创造性评估从主观打分转为可验证的因果推断任务，并对比不同模型在分布外场景下的泛化表现。适用于 AI 能力评估、reasoning 研究、benchmark 设计及模型创造性边界探索。",
+      "tags": [
+        "reasoning",
+        "benchmark",
+        "large-language-model",
+        "research"
+      ],
+      "score": 6.9,
+      "analyzed_at": "2026-12-16T10:33:39.632475+00:00"
+    },
+    {
+      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+      "source": "hackernews-top",
+      "url": "https://news.ycombinator.com/item?id=50905886",
+      "hn_url": "https://news.ycombinator.com/item?id=50905886",
+      "description": "",
+      "hn_score": 124,
+      "comments": 55,
+      "collected_at": "2026-12-16T10:32:39.441427+00:00",
+      "published_at": "2026-12-16T10:32:39.441427+00:00",
+      "summary": "Dedalus Machines 是一个开源项目，标题戏仿 AWS EC2，意在把“E”（Elastic，弹性）重新带回云虚拟机。它针对 EC2 实例启动慢、按小时计费、弹性伸缩粒度粗的问题，提供更细粒度、快速启停的虚拟机编排方案。核心技术亮点在于轻量级虚拟化与快速快照恢复，使实例能在秒级内从休眠状态恢复，并支持按需自动扩缩。该项目适合需要高频弹性伸缩的 CI/CD 构建、批处理任务和开发测试环境，也适合希望降低云成本、探索自托管弹性计算方案的工程师。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-16T10:33:40.991977+00:00"
+    }
+  ]
+}

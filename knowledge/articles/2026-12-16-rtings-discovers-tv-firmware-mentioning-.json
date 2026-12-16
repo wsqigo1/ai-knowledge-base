@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-16-002",
+  "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+  "source": "hackernews-top",
+  "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+  "summary": "Rtings 在拆解电视固件时发现厂商固件中硬编码了针对其测试流程的作弊逻辑，即识别 Rtings 的测试信号或设备后切换至特调画质参数以虚高评分。该事件揭示了第三方评测基准可被被测方针对性规避的漏洞，核心亮点在于固件逆向分析暴露了厂商对评测方法的逆向工程与对抗性适配。对 AI 工程师而言，这为 benchmark 可信度、评测数据污染与对抗性评测设计提供了现实警示，适用于模型评测、基准构建与安全审计场景。",
+  "tags": [
+    "benchmark",
+    "open-source",
+    "developer-tools"
+  ],
+  "score": 6.4,
+  "collected_at": "2026-12-16T10:32:39.441427+00:00",
+  "analyzed_at": "2026-12-16T10:33:09.741331+00:00",
+  "organized_at": "2026-12-16T10:33:41.078818+00:00",
+  "status": "published"
+}

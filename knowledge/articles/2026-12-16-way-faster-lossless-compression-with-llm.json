@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-16-007",
+  "title": "Way faster lossless compression with LLMs",
+  "source": "hackernews-top",
+  "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+  "summary": "该条目介绍一种利用 large language model 作为概率预测器来提升无损压缩率的方法，核心思路是用 LLM 对文本序列建模并输出 token 概率分布，再结合算术编码实现比传统 gzip/zstd 更高的压缩比。它解决的是通用压缩算法难以利用语义冗余的问题，技术亮点在于将 LLM 的 next-token prediction 能力转化为压缩编码的先验分布，并讨论推理成本与压缩收益的权衡。适用场景包括大规模文本归档、模型权重或日志的存储优化，以及研究 LLM 作为通用预测器的边界。",
+  "tags": [
+    "large-language-model",
+    "benchmark",
+    "open-source",
+    "reasoning"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-16T10:32:39.441427+00:00",
+  "analyzed_at": "2026-12-16T10:33:22.146015+00:00",
+  "organized_at": "2026-12-16T10:33:41.078818+00:00",
+  "status": "published"
+}

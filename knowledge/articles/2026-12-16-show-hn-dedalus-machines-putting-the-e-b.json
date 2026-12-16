@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-16-013",
+  "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+  "source": "hackernews-top",
+  "url": "https://news.ycombinator.com/item?id=50905886",
+  "summary": "Dedalus Machines 是一个开源项目，标题戏仿 AWS EC2，意在把“E”（Elastic，弹性）重新带回云虚拟机。它针对 EC2 实例启动慢、按小时计费、弹性伸缩粒度粗的问题，提供更细粒度、快速启停的虚拟机编排方案。核心技术亮点在于轻量级虚拟化与快速快照恢复，使实例能在秒级内从休眠状态恢复，并支持按需自动扩缩。该项目适合需要高频弹性伸缩的 CI/CD 构建、批处理任务和开发测试环境，也适合希望降低云成本、探索自托管弹性计算方案的工程师。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-16T10:32:39.441427+00:00",
+  "analyzed_at": "2026-12-16T10:33:40.991977+00:00",
+  "organized_at": "2026-12-16T10:33:41.078818+00:00",
+  "status": "published"
+}

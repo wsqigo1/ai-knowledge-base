@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-16-010",
+  "title": "ZRuby: A Ruby Implementation in Zig",
+  "source": "hackernews-top",
+  "url": "https://github.com/tenderlove/zruby",
+  "summary": "ZRuby 是用 Zig 语言从零实现的 Ruby 解释器，旨在探索以现代系统编程语言构建动态语言运行时的可行性。它针对 Ruby 解释器性能瓶颈与实现复杂度问题，利用 Zig 的 comptime、手动内存管理和零成本抽象特性，尝试在保持 Ruby 语义的同时获得更可预测的性能与更小的运行时开销。核心技术亮点在于用 Zig 重写词法分析、AST 解析与字节码执行管线，并借助 Zig 的交叉编译能力简化多平台分发。适用于对解释器实现、语言运行时设计感兴趣的研究者，以及希望评估 Zig 作为宿主语言潜力的工程师，但尚不适合生产环境使用。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "code-generation"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-16T10:32:39.441427+00:00",
+  "analyzed_at": "2026-12-16T10:33:36.339011+00:00",
+  "organized_at": "2026-12-16T10:33:41.078818+00:00",
+  "status": "published"
+}

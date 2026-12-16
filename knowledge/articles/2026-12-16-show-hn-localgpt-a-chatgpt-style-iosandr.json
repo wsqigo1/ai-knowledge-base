@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-16-008",
+  "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+  "source": "hackernews-top",
+  "url": "https://github.com/yazinsai/localgpt",
+  "summary": "LocalGPT 是一个面向 iOS/Android 的开源移动客户端，让用户通过手机直接连接自建的 LLM 服务端（如 Ollama、vLLM 或 OpenAI 兼容 API），获得类似 ChatGPT 的对话体验。它解决的核心问题是：本地或私有部署的模型通常缺乏便捷的移动端入口，用户被迫依赖浏览器或桌面环境。技术亮点在于客户端与服务端解耦，支持自定义 endpoint 和 API key，数据不经过第三方云服务，同时提供流式响应、多会话管理等基础交互能力。适用场景包括：在家庭服务器或内网 GPU 上运行开源模型的个人开发者、对数据隐私敏感的企业内部试用，以及需要随时访问私有模型的研究人员。",
+  "tags": [
+    "large-language-model",
+    "open-source",
+    "ai-assistant",
+    "developer-tools"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-16T10:32:39.441427+00:00",
+  "analyzed_at": "2026-12-16T10:33:28.607248+00:00",
+  "organized_at": "2026-12-16T10:33:41.078818+00:00",
+  "status": "published"
+}

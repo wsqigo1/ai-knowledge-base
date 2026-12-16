@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-16-001",
+  "title": "icodehq/icode-dive",
+  "source": "github-trending",
+  "url": "https://github.com/icodehq/icode-dive",
+  "summary": "icode-dive 是一个用 Go 编写的开源 computer-use harness，定位为 OpenAI Skydive 的替代方案，主打 voice-first 与 local-first。它解决的是多个 coding agent CLI（Claude Code、Codex、Gemini CLI、Cursor、Copilot、Cline、Goose 等）缺少统一语音交互与本地桌面控制层的问题。核心亮点在于以本地优先架构接入十余种 agent 后端，通过语音作为输入/输出通道驱动桌面操作，避免依赖云端编排。适合希望用语音免手操作本地 coding agent、或需要在多 agent 之间切换并保持数据不出本机的开发者与桌面自动化场景。",
+  "tags": [
+    "agent",
+    "tool-use",
+    "developer-tools",
+    "open-source",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-16T10:32:39.330449+00:00",
+  "analyzed_at": "2026-12-16T10:32:59.340517+00:00",
+  "organized_at": "2026-12-16T10:33:41.078818+00:00",
+  "status": "published"
+}
