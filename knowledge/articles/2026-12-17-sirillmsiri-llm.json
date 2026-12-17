@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-17-003",
+  "title": "SirilLM/siri-llm",
+  "source": "github-trending",
+  "url": "https://github.com/SirilLM/siri-llm",
+  "summary": "SirilLM/siri-llm 是一个基于 JavaScript 的开源项目，旨在将 Siri 的通用问答与图像生成能力替换为自定义大模型后端。它解决的是 iOS 用户无法灵活接入自有 LLM 服务、Siri 能力封闭且不可定制的问题。核心技术亮点在于通过快捷指令或代理层拦截 Siri 请求，将 query 转发至用户配置的 LLM API（支持文本问答与画图），实现端到端的自定义 AI 助手链路。适用场景包括个人开发者搭建私有 AI 助手、企业内网部署可控问答服务，以及对 Siri 进行轻量级功能扩展的探索性实验。",
+  "tags": [
+    "ai-assistant",
+    "large-language-model",
+    "open-source",
+    "tool-use",
+    "multimodal"
+  ],
+  "score": 6.3,
+  "collected_at": "2026-12-17T03:51:59.463898+00:00",
+  "analyzed_at": "2026-12-17T03:52:26.158002+00:00",
+  "organized_at": "2026-12-17T03:53:12.943340+00:00",
+  "status": "published"
+}

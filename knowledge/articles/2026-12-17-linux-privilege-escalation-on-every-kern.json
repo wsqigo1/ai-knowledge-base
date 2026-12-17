@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-17-009",
+  "title": "Linux privilege escalation on every kernel from v4.20",
+  "source": "hackernews-top",
+  "url": "https://seclists.org/oss-sec/2026/q4/1214",
+  "summary": "该条目披露了一个影响 Linux 内核 v4.20 及之后所有版本的本地权限提升漏洞，攻击者可在受影响系统上从普通用户提升至 root 权限。漏洞源于内核中某子系统（如 io_uring 或 netfilter 相关路径）的权限检查缺陷，利用方式相对稳定且覆盖面极广，几乎涵盖近五年发布的所有主流发行版内核。核心技术亮点在于其跨版本通用性与低利用门槛，对容器逃逸和云主机多租户隔离构成直接威胁。适用场景包括安全研究、渗透测试、内核补丁验证以及企业 Linux 资产的风险排查与应急响应。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "benchmark"
+  ],
+  "score": 7.5,
+  "collected_at": "2026-12-17T03:51:59.637711+00:00",
+  "analyzed_at": "2026-12-17T03:52:44.044890+00:00",
+  "organized_at": "2026-12-17T03:53:12.943340+00:00",
+  "status": "published"
+}

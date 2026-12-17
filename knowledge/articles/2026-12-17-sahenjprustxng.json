@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-17-005",
+  "title": "sahenjp/RustXNG",
+  "source": "github-trending",
+  "url": "https://github.com/sahenjp/RustXNG",
+  "summary": "RustXNG 是基于 SearXNG 用 Rust 重写的自托管 metasearch 与 grounding 引擎，面向 AI agent 提供可私有化部署的检索与 grounding 能力。它解决 agent 调用外部搜索 API 时的隐私泄露、成本不可控与结果不可控问题，把多引擎聚合、结果清洗与 grounding 输出收敛到本地。技术亮点在于 Rust 实现带来的低资源占用与高并发，以及复用 SearXNG 的引擎适配生态，便于接入现有自托管检索栈。适合构建 RAG 管线、需要联网检索的 agent 系统，以及对数据主权有要求的团队。",
+  "tags": [
+    "agent",
+    "rag",
+    "open-source",
+    "tool-use",
+    "developer-tools"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-17T03:51:59.463898+00:00",
+  "analyzed_at": "2026-12-17T03:52:33.471838+00:00",
+  "organized_at": "2026-12-17T03:53:12.943340+00:00",
+  "status": "published"
+}

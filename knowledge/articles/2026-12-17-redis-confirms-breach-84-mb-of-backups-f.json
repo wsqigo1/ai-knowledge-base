@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-17-012",
+  "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+  "source": "hackernews-top",
+  "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+  "summary": "Redis 官方确认发生安全事件，攻击者窃取了 26 个客户数据库的 8.4 MB 备份数据。事件暴露了云托管数据库服务在备份存储访问控制与租户隔离上的薄弱环节，核心问题在于备份文件的权限边界与加密策略未能有效阻止跨租户访问。技术亮点在于事件披露的透明度与对备份链路安全审计的推动，涉及对象存储 ACL、静态加密与最小权限原则。适用场景为云数据库运维、SaaS 平台安全架构评审及备份数据合规治理。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-17T03:51:59.637711+00:00",
+  "analyzed_at": "2026-12-17T03:52:54.064641+00:00",
+  "organized_at": "2026-12-17T03:53:12.943340+00:00",
+  "status": "published"
+}

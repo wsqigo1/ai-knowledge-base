@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-17-004",
+  "title": "EschatiaLabs/localdive",
+  "source": "github-trending",
+  "url": "https://github.com/EschatiaLabs/localdive",
+  "summary": "localdive 是一个完全本地运行的开源音频计算机使用（audio computer use）框架，定位为 OpenAI Skydive 的免费替代方案，支持 Mac、Windows 和 Linux。它解决的核心问题是让用户通过语音与桌面交互并自动执行 GUI 操作，同时避免数据上云。系统由四个可独立使用的模块组成：decision model 负责选择动作，Deixis 负责指向与点击，VoxCPM 或本地语音模型负责语音输出，语言模型负责回答；用户可只启用点击器部分。技术亮点在于全链路本地化、模块化拆分与跨平台桌面自动化，适合隐私敏感场景、离线环境下的语音助手与 GUI agent 研究。",
+  "tags": [
+    "agent",
+    "multimodal",
+    "open-source",
+    "ai-assistant",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-17T03:51:59.463898+00:00",
+  "analyzed_at": "2026-12-17T03:52:29.638380+00:00",
+  "organized_at": "2026-12-17T03:53:12.943340+00:00",
+  "status": "published"
+}

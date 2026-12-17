@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-17-007",
+  "title": "TiElixir/blender-anything",
+  "source": "github-trending",
+  "url": "https://github.com/TiElixir/blender-anything",
+  "summary": "这是一个面向 Claude Code 等 agent 的 skill，用户用手机拍摄一段视频后，可将其还原为真实尺寸的 Blender 场景。它解决的是从单目手机视频到可编辑 3D 场景的尺寸标定与相机追踪问题。核心亮点在于 agent 先做测量再标注猜测，把不确定性显式化，并结合 camera-tracking 与 3D reconstruction 流程。适用于建筑/室内空间快速建模、现场勘测辅助、AR/VR 场景原型制作等场景。",
+  "tags": [
+    "agent",
+    "multimodal",
+    "tool-use",
+    "open-source",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-17T03:51:59.463898+00:00",
+  "analyzed_at": "2026-12-17T03:52:36.600278+00:00",
+  "organized_at": "2026-12-17T03:53:12.943340+00:00",
+  "status": "published"
+}

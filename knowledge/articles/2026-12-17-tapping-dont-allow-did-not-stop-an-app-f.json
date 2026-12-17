@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-17-010",
+  "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+  "source": "hackernews-top",
+  "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+  "summary": "该条目是 Hacker News 上的一则安全讨论，指出 iOS 的“Tapping Don't Allow”机制未能阻止应用访问摄像头，暴露了系统权限提示与实际硬件访问之间的不一致。问题核心在于用户拒绝权限后，应用仍可能通过底层 API 或系统漏洞获取摄像头数据，涉及 iOS 权限模型、隐私保护与沙盒机制的边界。技术亮点在于对系统级权限绕过路径的实证分析，揭示了 UI 提示与真实访问控制脱节的安全隐患。适用于 iOS 安全审计、隐私合规评估及移动端权限设计参考。",
+  "tags": [
+    "developer-tools",
+    "open-source",
+    "benchmark"
+  ],
+  "score": 6.5,
+  "collected_at": "2026-12-17T03:51:59.637711+00:00",
+  "analyzed_at": "2026-12-17T03:52:45.762942+00:00",
+  "organized_at": "2026-12-17T03:53:12.943340+00:00",
+  "status": "published"
+}
