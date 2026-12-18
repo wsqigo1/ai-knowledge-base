@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-18-004",
+  "title": "Keycloak authentication bypass/account takeover vulnerability",
+  "source": "hackernews-top",
+  "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+  "summary": "Keycloak 身份认证绕过与账户接管漏洞（HN 291 分）。该漏洞影响广泛使用的开源 IAM 系统 Keycloak，攻击者可在特定配置下绕过认证逻辑并接管任意账户，直接威胁依赖 Keycloak 做 SSO 的企业应用与 API 网关。核心关注点在于认证流程中的逻辑缺陷与 token 校验边界，修复需升级版本并审计 realm 配置。适用于安全工程师、DevOps 及使用 Keycloak 做统一身份管理的团队进行风险评估与应急响应。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-18T03:08:00.218916+00:00",
+  "analyzed_at": "2026-12-18T03:08:38.322693+00:00",
+  "organized_at": "2026-12-18T03:09:06.650328+00:00",
+  "status": "published"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-18-008",
+  "title": "Claude Conjectures",
+  "source": "hackernews-top",
+  "url": "https://www.anthropic.com/conjectures",
+  "summary": "Claude Conjectures 是 Anthropic 的 Claude 模型在数学猜想生成与验证方向上的探索性项目，核心思路是让 LLM 自主提出可检验的数学猜想，再借助形式化工具或计算验证筛选出有价值的命题。它针对的是 AI 辅助数学研究中“生成容易、验证困难”的瓶颈，通过将自然语言猜想转化为可机器检查的形式化表述，形成生成-验证闭环。技术亮点在于 LLM 推理与形式化验证（如 Lean 类工具）的结合，以及猜想筛选的自动化流程。适用于数学研究辅助、AI for Science 探索、形式化推理 benchmark 构建等场景。",
+  "tags": [
+    "reasoning",
+    "large-language-model",
+    "benchmark",
+    "ai-assistant"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-18T03:08:00.218916+00:00",
+  "analyzed_at": "2026-12-18T03:08:48.889040+00:00",
+  "organized_at": "2026-12-18T03:09:06.650328+00:00",
+  "status": "published"
+}

@@ -1,7 +1,218 @@
 {
   "updated_at": "2026-05-03T10:00:00Z",
-  "total_count": 3577,
+  "total_count": 3591,
   "entries": [
+    {
+      "id": "kb-2026-12-18-001",
+      "title": "xzx34/PaperDraw",
+      "source": "github-trending",
+      "url": "https://github.com/xzx34/PaperDraw",
+      "file": "2026-12-18-xzx34paperdraw.json",
+      "tags": [
+        "agent",
+        "tool-use",
+        "workflow-automation",
+        "code-generation",
+        "open-source"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-18T03:09:06.650328+00:00"
+    },
+    {
+      "id": "kb-2026-12-18-002",
+      "title": "huizhi-ai/AI-IAM",
+      "source": "github-trending",
+      "url": "https://github.com/huizhi-ai/AI-IAM",
+      "file": "2026-12-18-huizhi-aiai-iam.json",
+      "tags": [
+        "mcp",
+        "agent",
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 7.2,
+      "organized_at": "2026-12-18T03:09:06.650328+00:00"
+    },
+    {
+      "id": "kb-2026-12-18-003",
+      "title": "Mistral 5 Nano and Flash",
+      "source": "hackernews-top",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "file": "2026-12-18-mistral-5-nano-and-flash.json",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "agent",
+        "tool-use",
+        "developer-tools"
+      ],
+      "score": 7.6,
+      "organized_at": "2026-12-18T03:09:06.650328+00:00"
+    },
+    {
+      "id": "kb-2026-12-18-004",
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "source": "hackernews-top",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "file": "2026-12-18-keycloak-authentication-bypassaccount-ta.json",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-18T03:09:06.650328+00:00"
+    },
+    {
+      "id": "kb-2026-12-18-005",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "source": "hackernews-top",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "file": "2026-12-18-goodbye-electron-native-desktop-and-web-.json",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-18T03:09:06.650328+00:00"
+    },
+    {
+      "id": "kb-2026-12-18-006",
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "source": "hackernews-top",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "file": "2026-12-18-1password-autofill-leaked-name-email-and.json",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-18T03:09:06.650328+00:00"
+    },
+    {
+      "id": "kb-2026-12-18-007",
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "source": "hackernews-top",
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "file": "2026-12-18-magnolia-a-free-post-quantum-ca-operated.json",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "post-quantum",
+        "cryptography",
+        "tls"
+      ],
+      "score": 7.2,
+      "organized_at": "2026-12-18T03:09:06.650328+00:00"
+    },
+    {
+      "id": "kb-2026-12-18-008",
+      "title": "Claude Conjectures",
+      "source": "hackernews-top",
+      "url": "https://www.anthropic.com/conjectures",
+      "file": "2026-12-18-claude-conjectures.json",
+      "tags": [
+        "reasoning",
+        "large-language-model",
+        "benchmark",
+        "ai-assistant"
+      ],
+      "score": 7.2,
+      "organized_at": "2026-12-18T03:09:06.650328+00:00"
+    },
+    {
+      "id": "kb-2026-12-18-009",
+      "title": "Unshredding the Epstein Files",
+      "source": "hackernews-top",
+      "url": "https://thijs.net/posts/epstein-files-unshredded",
+      "file": "2026-12-18-unshredding-the-epstein-files.json",
+      "tags": [
+        "multimodal",
+        "open-source",
+        "benchmark",
+        "reasoning"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-18T03:09:06.650328+00:00"
+    },
+    {
+      "id": "kb-2026-12-18-010",
+      "title": "Google Search now forcing login after 30 results",
+      "source": "hackernews-top",
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "file": "2026-12-18-google-search-now-forcing-login-after-30.json",
+      "tags": [
+        "developer-tools",
+        "rag",
+        "workflow-automation",
+        "open-source"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-18T03:09:06.650328+00:00"
+    },
+    {
+      "id": "kb-2026-12-18-011",
+      "title": "BX3D Engine for NES",
+      "source": "hackernews-top",
+      "url": "https://www.bxfoundry.com/bx3d/",
+      "file": "2026-12-18-bx3d-engine-for-nes.json",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "graphics-engine",
+        "retro-computing",
+        "embedded"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-18T03:09:06.650328+00:00"
+    },
+    {
+      "id": "kb-2026-12-18-012",
+      "title": "Evolving a Coding Font for Astigmatism",
+      "source": "hackernews-top",
+      "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+      "file": "2026-12-18-evolving-a-coding-font-for-astigmatism.json",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "accessibility",
+        "typography"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-18T03:09:06.650328+00:00"
+    },
+    {
+      "id": "kb-2026-12-18-013",
+      "title": "Mojo v1.3.0",
+      "source": "hackernews-top",
+      "url": "https://mojolang.org/releases/v1.3.0/",
+      "file": "2026-12-18-mojo-v130.json",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "code-generation",
+        "benchmark"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-18T03:09:06.650328+00:00"
+    },
+    {
+      "id": "kb-2026-12-18-014",
+      "title": "Go 1.28 Release Candidate is released",
+      "source": "hackernews-top",
+      "url": "https://go.dev/doc/go1.28",
+      "file": "2026-12-18-go-128-release-candidate-is-released.json",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "benchmark"
+      ],
+      "score": 6.4,
+      "organized_at": "2026-12-18T03:09:06.650328+00:00"
+    },
     {
       "id": "kb-2026-12-17-001",
       "title": "lymvista/DeskDive",
@@ -53877,5 +54088,5 @@
       "score": 8.2
     }
   ],
-  "last_updated": "2026-12-17T03:53:13.177915+00:00"
+  "last_updated": "2026-12-18T03:09:06.890222+00:00"
 }

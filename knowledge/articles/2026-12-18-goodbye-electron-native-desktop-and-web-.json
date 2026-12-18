@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-18-005",
+  "title": "Goodbye Electron: Native desktop and web on Rune",
+  "source": "hackernews-top",
+  "url": "https://opencode.ai/changelog/v2.6.0",
+  "summary": "Rune 是一个面向桌面与 Web 双端的原生应用开发框架，旨在替代 Electron 方案。它解决的核心问题是 Electron 应用体积臃肿、内存占用高、启动慢的痛点，通过原生渲染层与统一代码库实现跨平台桌面和 Web 部署。核心技术亮点在于将 UI 渲染与业务逻辑解耦，支持同一份代码编译到原生桌面和浏览器环境，避免 WebView 带来的性能开销。适用场景包括需要轻量级跨平台桌面应用、对启动速度和内存敏感的开发者，以及希望从 Electron 迁移的团队。",
+  "tags": [
+    "developer-tools",
+    "open-source",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-18T03:08:00.218916+00:00",
+  "analyzed_at": "2026-12-18T03:08:42.494871+00:00",
+  "organized_at": "2026-12-18T03:09:06.650328+00:00",
+  "status": "published"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-18-003",
+  "title": "Mistral 5 Nano and Flash",
+  "source": "hackernews-top",
+  "url": "https://mistral.ai/news/mistral-5/",
+  "summary": "Mistral 发布 Nano 与 Flash 两款轻量级模型，面向低延迟、低成本推理场景。Nano 主打端侧与边缘部署，Flash 侧重高吞吐服务端推理，二者均延续 Mistral 的开源权重策略。核心技术亮点在于以更小参数量换取接近大模型的指令遵循与工具调用能力，并针对 agent 工作流优化了 function calling 与结构化输出。适用场景包括本地化 AI assistant、RAG 管线的轻量生成层、以及需要快速响应的 tool-use 自动化流程。",
+  "tags": [
+    "large-language-model",
+    "open-source",
+    "agent",
+    "tool-use",
+    "developer-tools"
+  ],
+  "score": 7.6,
+  "collected_at": "2026-12-18T03:08:00.218916+00:00",
+  "analyzed_at": "2026-12-18T03:08:33.799107+00:00",
+  "organized_at": "2026-12-18T03:09:06.650328+00:00",
+  "status": "published"
+}

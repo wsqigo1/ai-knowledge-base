@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-18-009",
+  "title": "Unshredding the Epstein Files",
+  "source": "hackernews-top",
+  "url": "https://thijs.net/posts/epstein-files-unshredded",
+  "summary": "该项目展示了一种从被碎纸机切碎的文件中重建原始文档的技术方案，针对 Epstein 案件相关公开文件被物理销毁后的数字化复原需求。核心技术亮点在于结合计算机视觉与图像处理算法，对碎纸条进行边缘检测、形状匹配和序列重组，可能涉及 OCR 辅助校验与优化搜索策略以降低组合爆炸。适用场景包括法证文档恢复、历史档案抢救以及任何需要从碎片化物理介质中重建信息的场景，对 AI 工程师而言更多是 CV 与搜索算法的工程实践参考。",
+  "tags": [
+    "multimodal",
+    "open-source",
+    "benchmark",
+    "reasoning"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-18T03:08:00.218916+00:00",
+  "analyzed_at": "2026-12-18T03:08:50.140378+00:00",
+  "organized_at": "2026-12-18T03:09:06.650328+00:00",
+  "status": "published"
+}

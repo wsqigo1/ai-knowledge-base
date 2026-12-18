@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-18-002",
+  "title": "huizhi-ai/AI-IAM",
+  "source": "github-trending",
+  "url": "https://github.com/huizhi-ai/AI-IAM",
+  "summary": "huizhi-ai/AI-IAM 是一个面向人类用户与 AI Agent 的企业级身份与访问治理平台，基于 Java 实现。它解决 AI Agent 接入企业系统时缺乏统一身份认证、细粒度权限控制与网关治理的问题，提供 OIDC/JWT 认证、Token Exchange、sk_live 风格 API Key 管理，并集成 APISIX 与 MCP Gateway 实现流量与工具调用的统一管控。核心亮点在于将传统 IAM 的 RBAC 模型扩展到 Agent 场景，支持 LiteLLM 等 LLM 网关的鉴权联动。适用于企业部署多 Agent 系统、需要审计与权限隔离的 MCP 工具调用及 LLM 网关治理场景。",
+  "tags": [
+    "mcp",
+    "agent",
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-18T03:08:00.108657+00:00",
+  "analyzed_at": "2026-12-18T03:08:25.869921+00:00",
+  "organized_at": "2026-12-18T03:09:06.650328+00:00",
+  "status": "published"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-18-001",
+  "title": "xzx34/PaperDraw",
+  "source": "github-trending",
+  "url": "https://github.com/xzx34/PaperDraw",
+  "summary": "PaperDraw 是一个面向科研论文图表绘制的 agent harness，由 Claude Code、Codex 等编码 agent 驱动执行。它解决论文作者手动用 matplotlib/TikZ 反复调图、表格排版耗时的问题，把绘图任务拆解为可由 agent 编排的 harness 流程。核心亮点在于以 harness 形式封装绘图工具链与 agent 交互协议，让 LLM 能稳定生成可复现的 figure/table 代码，而非一次性 prompt 输出。适用于学术写作辅助、论文复现、科研工作流自动化等场景。",
+  "tags": [
+    "agent",
+    "tool-use",
+    "workflow-automation",
+    "code-generation",
+    "open-source"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-18T03:08:00.108657+00:00",
+  "analyzed_at": "2026-12-18T03:08:18.069851+00:00",
+  "organized_at": "2026-12-18T03:09:06.650328+00:00",
+  "status": "published"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-18-007",
+  "title": "Magnolia, a free post-quantum CA operated in Europe",
+  "source": "hackernews-top",
+  "url": "https://blog.magnolia-ca.eu/hello/",
+  "summary": "Magnolia 是一个在欧洲运营的免费后量子证书颁发机构（post-quantum CA），为网站和开发者提供基于后量子密码算法的 TLS 证书。它解决的是量子计算对现有 RSA/ECC 公钥体系构成的长期威胁，让站点可以提前部署抗量子 TLS 而不必自建 CA。核心技术亮点在于采用 NIST 后量子签名标准（如 ML-DSA/Dilithium 类算法）签发证书，并遵循 ACME 协议实现自动化签发与续期，同时强调欧洲司法管辖与隐私合规。适用场景包括对长期数据保密性有要求的企业站点、政府与合规敏感行业、以及希望提前验证后量子 TLS 兼容性的开发者和安全研究者。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "post-quantum",
+    "cryptography",
+    "tls"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-18T03:08:00.218916+00:00",
+  "analyzed_at": "2026-12-18T03:08:47.464931+00:00",
+  "organized_at": "2026-12-18T03:09:06.650328+00:00",
+  "status": "published"
+}

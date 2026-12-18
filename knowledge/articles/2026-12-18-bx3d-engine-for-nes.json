@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-18-011",
+  "title": "BX3D Engine for NES",
+  "source": "hackernews-top",
+  "url": "https://www.bxfoundry.com/bx3d/",
+  "summary": "BX3D Engine 是面向 NES（Nintendo Entertainment System）的 3D 渲染引擎，在 8 位主机极其有限的 CPU 与 PPU 资源上实现伪 3D 图形。它解决了 NES 原生仅支持 2D tile 与 sprite 渲染、缺乏硬件 3D 能力的问题，通过软件光栅化、tile 重排与扫描线技巧在 6502 处理器上完成投影与绘制。核心技术亮点包括针对 NES 内存布局的优化、低分辨率 3D 管线设计以及可复用的引擎架构。适用于复古游戏开发、demoscene 创作、嵌入式图形教学与 8 位平台极限编程研究。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "graphics-engine",
+    "retro-computing",
+    "embedded"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-18T03:08:00.218916+00:00",
+  "analyzed_at": "2026-12-18T03:08:54.410089+00:00",
+  "organized_at": "2026-12-18T03:09:06.650328+00:00",
+  "status": "published"
+}
