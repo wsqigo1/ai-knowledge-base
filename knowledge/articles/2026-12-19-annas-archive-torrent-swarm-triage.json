@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-19-007",
+  "title": "Anna's Archive Torrent Swarm Triage",
+  "source": "hackernews-top",
+  "url": "https://project-elyx.github.io/ATor/",
+  "summary": "Anna's Archive 的 Torrent Swarm Triage 是一项针对大规模 BitTorrent 种子群进行健康度评估与分类的工程实践，旨在解决海量种子中大量失效、低可用性或恶意节点混杂导致的下载效率与数据完整性问题。核心技术亮点在于对 swarm 状态进行自动化探测与分级（如 seed/leech 比例、peer 可达性、元数据一致性校验），并结合启发式规则与批量调度实现 triage 流水线，降低人工排查成本。该方案适用于数字图书馆、开源数据集分发、大规模归档备份等需要长期维护种子可用性的场景，对 AI 工程师在数据获取与语料治理环节有参考价值。",
+  "tags": [
+    "open-source",
+    "workflow-automation",
+    "developer-tools",
+    "benchmark"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-19T03:01:38.679238+00:00",
+  "analyzed_at": "2026-12-19T03:02:14.423521+00:00",
+  "organized_at": "2026-12-19T03:02:45.559644+00:00",
+  "status": "published"
+}

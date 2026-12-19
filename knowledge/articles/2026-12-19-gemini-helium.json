@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-19-013",
+  "title": "Gemini Helium",
+  "source": "hackernews-top",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+  "summary": "Gemini Helium 是 Google 推出的 Gemini 系列轻量级模型变体，定位为在资源受限环境下运行的高效 LLM。它主要解决大模型推理成本高、延迟大、难以在端侧或边缘设备部署的问题。核心技术亮点在于通过模型蒸馏与架构精简，在保持多模态理解与推理能力的同时显著压缩参数规模，降低显存占用与推理延迟。适用场景包括移动端 AI 助手、离线推理、低延迟对话系统以及对成本敏感的批量推理任务。",
+  "tags": [
+    "large-language-model",
+    "multimodal",
+    "reasoning",
+    "ai-assistant",
+    "benchmark"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-19T03:01:38.679238+00:00",
+  "analyzed_at": "2026-12-19T03:02:27.575146+00:00",
+  "organized_at": "2026-12-19T03:02:45.559644+00:00",
+  "status": "published"
+}

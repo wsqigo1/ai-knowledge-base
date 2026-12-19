@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-19-001",
+  "title": "web-casa/divemakeup",
+  "source": "github-trending",
+  "url": "https://github.com/web-casa/divemakeup",
+  "summary": "divemakeup 是一个用 Go 编写的开源桌面 computer-use agent，定位为 OpenAI Skydive 的轻量替代（约 30 MB），支持 macOS 14+、Windows 与 Linux。它解决的是桌面端实时语音交互与屏幕标注的工程落地问题：通过 click-through 屏幕标注实现可视化引导，默认只读权限降低误操作风险，并支持 BYOK 接入 Qwen、Gemini Live、OpenAI、Ollama 等模型，同时兼容 MCP 工具协议。核心亮点在于小体积、跨平台、可插拔模型与只读安全默认值。适用于桌面自动化助手、语音驱动的操作引导、本地模型私有化部署等场景。",
+  "tags": [
+    "agent",
+    "open-source",
+    "mcp",
+    "multimodal",
+    "ai-assistant"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-19T03:01:38.558613+00:00",
+  "analyzed_at": "2026-12-19T03:01:52.774581+00:00",
+  "organized_at": "2026-12-19T03:02:45.559644+00:00",
+  "status": "published"
+}

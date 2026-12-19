@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-19-010",
+  "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+  "source": "hackernews-top",
+  "url": "https://github.com/V3sr/chonk.cpp",
+  "summary": "该条目展示在单张 RTX 3090 上运行 Mistral 5 Nano（95B 参数）达到 107.9 tok/s 的推理性能。它针对大模型本地部署中显存受限与吞吐瓶颈问题，通过量化、KV cache 优化及推理引擎调优实现高吞吐。核心技术亮点在于单卡消费级 GPU 上跑通 95B 级模型并保持百级 token 速率，对本地推理与成本敏感场景有参考价值。适用场景包括个人开发者本地实验、私有化部署验证及推理优化基准测试。",
+  "tags": [
+    "large-language-model",
+    "benchmark",
+    "open-source",
+    "developer-tools"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-19T03:01:38.679238+00:00",
+  "analyzed_at": "2026-12-19T03:02:18.726571+00:00",
+  "organized_at": "2026-12-19T03:02:45.559644+00:00",
+  "status": "published"
+}

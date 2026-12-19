@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-19-015",
+  "title": "Anthropic's Rattle Language",
+  "source": "hackernews-top",
+  "url": "https://github.com/anthropics/rattle",
+  "summary": "Anthropic 推出的 Rattle 是一种面向 LLM 工具调用的声明式语言，用于描述和约束模型可调用的工具接口。它解决的是 agent 系统中工具定义分散、schema 校验脆弱、跨模型兼容性差的问题。核心技术亮点在于将工具声明、参数类型与执行约束统一为可编译的 DSL，并可与 MCP 生态衔接，使工具描述可被静态检查与自动生成。适用场景包括构建多工具 agent、标准化 tool-use 接口、以及在 Claude 等模型上做可靠的函数调用编排。",
+  "tags": [
+    "large-language-model",
+    "tool-use",
+    "agent",
+    "mcp",
+    "developer-tools"
+  ],
+  "score": 7.8,
+  "collected_at": "2026-12-19T03:01:38.679238+00:00",
+  "analyzed_at": "2026-12-19T03:02:32.148895+00:00",
+  "organized_at": "2026-12-19T03:02:45.559644+00:00",
+  "status": "published"
+}

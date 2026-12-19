@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-19-009",
+  "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+  "source": "hackernews-top",
+  "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+  "summary": "Redis 官方确认其 GitHub 组织遭入侵，攻击者劫持了部分维护者账号并利用这些账号访问了代码签名密钥，可能影响 Redis 发布包的完整性与供应链信任。事件暴露了开源项目在账号安全、2FA 强制策略、签名密钥隔离与发布流程审计上的薄弱环节。核心技术关注点包括 GitHub 组织权限模型、签名密钥的存储与轮换机制、CI/CD 发布管线的可信边界，以及事后取证与密钥吊销流程。适用于开源维护者、DevSecOps 工程师和供应链安全团队评估自身发布链路风险。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-19T03:01:38.679238+00:00",
+  "analyzed_at": "2026-12-19T03:02:17.216424+00:00",
+  "organized_at": "2026-12-19T03:02:45.559644+00:00",
+  "status": "published"
+}

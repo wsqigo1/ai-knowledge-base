@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-19-017",
+  "title": "Lies, Damned Lies, and AI Benchmarks",
+  "source": "hackernews-top",
+  "url": "https://hamel.dev/blog/posts/benchmarks/",
+  "summary": "该条目是一篇关于 AI benchmark 可信度的评论文章，核心论点是当前主流 benchmark（如 MMLU、HumanEval 等）存在数据污染、过拟合和选择性报告等问题，导致模型能力评估失真。文章剖析了 benchmark 设计中的常见陷阱，包括训练集泄露、prompt 敏感性、评测集规模不足以及厂商 cherry-picking 结果等，并讨论了如何通过动态评测、私有测试集和标准化评测协议来提升评估可靠性。对 AI 工程师而言，价值在于提醒在模型选型和能力对比时不应盲信公开榜单，需结合业务场景自建评测。适用于模型评估、技术选型和 AI 产品决策场景。",
+  "tags": [
+    "benchmark",
+    "large-language-model",
+    "reasoning",
+    "developer-tools"
+  ],
+  "score": 7.5,
+  "collected_at": "2026-12-19T03:01:38.679238+00:00",
+  "analyzed_at": "2026-12-19T03:02:36.039214+00:00",
+  "organized_at": "2026-12-19T03:02:45.559644+00:00",
+  "status": "published"
+}

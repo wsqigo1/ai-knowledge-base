@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-19-014",
+  "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+  "source": "hackernews-top",
+  "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+  "summary": "Google 发布 LiteRT 新加速器，用于在桌面端更快运行 Gemma 4 模型。该方案针对本地推理性能瓶颈，通过 LiteRT 运行时与硬件加速器（如 GPU/NPU 后端）协同优化，降低延迟并提升吞吐。核心技术亮点在于加速器抽象层与模型编译优化，使 Gemma 4 在消费级桌面硬件上获得更实用的推理速度。适用于本地部署 LLM、隐私敏感场景及离线 AI 助手开发。",
+  "tags": [
+    "large-language-model",
+    "open-source",
+    "developer-tools",
+    "benchmark"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-19T03:01:38.679238+00:00",
+  "analyzed_at": "2026-12-19T03:02:30.356586+00:00",
+  "organized_at": "2026-12-19T03:02:45.559644+00:00",
+  "status": "published"
+}

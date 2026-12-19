@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-19-012",
+  "title": "GPT‑Live‑1.2 with full-duplex video",
+  "source": "hackernews-top",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+  "summary": "GPT-Live-1.2 是面向实时交互场景的语音对话模型版本，新增 full-duplex video 能力，即在语音全双工（可同时听与说）基础上叠加视频流输入输出。它解决的是传统语音助手必须等用户说完再响应、且无法感知视觉上下文的问题，使模型能在对话进行中持续处理画面信息并即时反馈。核心技术亮点在于端到端的全双工音视频流式处理架构，降低往返延迟并支持打断与并行感知。适用场景包括实时视频客服、远程协作助手、具身智能交互与在线教育等需要低延迟多模态对话的工程落地。",
+  "tags": [
+    "multimodal",
+    "ai-assistant",
+    "large-language-model",
+    "reasoning"
+  ],
+  "score": 7.6,
+  "collected_at": "2026-12-19T03:01:38.679238+00:00",
+  "analyzed_at": "2026-12-19T03:02:25.606756+00:00",
+  "organized_at": "2026-12-19T03:02:45.559644+00:00",
+  "status": "published"
+}

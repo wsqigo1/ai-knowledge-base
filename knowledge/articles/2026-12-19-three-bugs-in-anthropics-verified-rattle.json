@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-19-006",
+  "title": "Three bugs in Anthropic's verified Rattle parser",
+  "source": "hackernews-top",
+  "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+  "summary": "该条目是对 Anthropic 官方验证过的 Rattle 解析器（一种用于 LLM 输出结构化解析的组件）的缺陷分析，指出其中存在三个具体 bug。文章通过代码审查与复现，揭示了这些 bug 在解析边界条件、错误处理和类型推断上的失效模式，并给出修复思路。核心技术亮点在于对解析器状态机与容错逻辑的深入剖析，展示了如何通过最小化测试用例定位隐蔽缺陷。适用于使用 Anthropic 工具链或自研 LLM 输出解析器的工程师，用于提升解析鲁棒性与测试覆盖。",
+  "tags": [
+    "large-language-model",
+    "developer-tools",
+    "open-source",
+    "reasoning"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-19T03:01:38.679238+00:00",
+  "analyzed_at": "2026-12-19T03:02:12.862106+00:00",
+  "organized_at": "2026-12-19T03:02:45.559644+00:00",
+  "status": "published"
+}
