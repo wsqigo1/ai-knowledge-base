@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-20-005",
+  "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+  "source": "hackernews-top",
+  "url": "https://news.ycombinator.com/item?id=50968353",
+  "summary": "Hacker News 上的一则讨论帖，反映 Anthropic 的 Opus 5.5 模型在检测到代码与生物学相关（如生物信息学、基因序列处理、分子模拟等）时拒绝执行任务。该问题暴露了 LLM 安全对齐策略在科研与工程场景中的过度拦截风险，核心争议在于模型对“biology-adjacent”的判定边界模糊，缺乏可解释的拒绝理由与申诉机制。对 AI 工程师而言，这涉及 prompt-engineering 层面的规避策略、模型选型与 fallback 设计，以及在生产环境中处理安全拒答的工程化方案。适用于生物信息、计算生物学及任何涉及敏感领域代码生成的 AI 应用开发场景。",
+  "tags": [
+    "large-language-model",
+    "prompt-engineering",
+    "developer-tools",
+    "reasoning"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-20T02:47:14.058483+00:00",
+  "analyzed_at": "2026-12-20T02:47:43.254379+00:00",
+  "organized_at": "2026-12-20T02:48:06.069446+00:00",
+  "status": "published"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-20-013",
+  "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+  "source": "hackernews-top",
+  "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+  "summary": "Signal Desktop 在用户删除聊天后仍保留联系人信息，暴露了隐私清理不彻底的缺陷。该问题涉及本地 SQLite 数据库的删除逻辑，删除会话时未同步清除关联的联系人元数据，导致残留数据可被恢复或检查。技术亮点在于揭示了端到端加密应用在客户端数据生命周期管理上的盲区，尤其是删除操作与联系人表之间的引用完整性缺失。适用场景为隐私安全审计、即时通讯客户端开发，以及关注数据残留合规的工程师参考。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "privacy",
+    "security-audit"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-20T02:47:14.058483+00:00",
+  "analyzed_at": "2026-12-20T02:47:59.940777+00:00",
+  "organized_at": "2026-12-20T02:48:06.069446+00:00",
+  "status": "published"
+}

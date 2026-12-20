@@ -1,0 +1,397 @@
+{
+  "source": "hackernews-top",
+  "collected_at": "2026-12-20T02:47:15.322554+00:00",
+  "date": "2026-12-20",
+  "count": 20,
+  "items": [
+    {
+      "title": "Don't pay Claude API rates",
+      "source": "hackernews-top",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50971112",
+      "description": "",
+      "hn_score": 466,
+      "comments": 223,
+      "collected_at": "2026-12-20T02:47:14.058483+00:00",
+      "published_at": "2026-12-20T02:47:14.058483+00:00",
+      "summary": "该条目讨论如何规避 Claude API 的高昂调用费用，核心思路是通过开源模型、本地推理或替代 API 提供商（如 Bedrock、Vertex AI、第三方兼容端点）来降低 LLM 使用成本。文章对比了不同方案在价格、延迟和输出质量上的差异，并给出迁移与成本优化的实践建议。技术亮点在于对 API 定价结构与替代路径的系统梳理，适合需要大规模调用 Claude 但预算受限的 AI 工程师和产品团队参考。",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-20T02:47:41.896843+00:00"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "source": "hackernews-top",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "hn_url": "https://news.ycombinator.com/item?id=50968353",
+      "description": "",
+      "hn_score": 1145,
+      "comments": 378,
+      "collected_at": "2026-12-20T02:47:14.058483+00:00",
+      "published_at": "2026-12-20T02:47:14.058483+00:00",
+      "summary": "Hacker News 上的一则讨论帖，反映 Anthropic 的 Opus 5.5 模型在检测到代码与生物学相关（如生物信息学、基因序列处理、分子模拟等）时拒绝执行任务。该问题暴露了 LLM 安全对齐策略在科研与工程场景中的过度拦截风险，核心争议在于模型对“biology-adjacent”的判定边界模糊，缺乏可解释的拒绝理由与申诉机制。对 AI 工程师而言，这涉及 prompt-engineering 层面的规避策略、模型选型与 fallback 设计，以及在生产环境中处理安全拒答的工程化方案。适用于生物信息、计算生物学及任何涉及敏感领域代码生成的 AI 应用开发场景。",
+      "tags": [
+        "large-language-model",
+        "prompt-engineering",
+        "developer-tools",
+        "reasoning"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-20T02:47:43.254379+00:00"
+    },
+    {
+      "title": "What code looks like when you're blind",
+      "source": "hackernews-top",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50965110",
+      "description": "",
+      "hn_score": 231,
+      "comments": 38,
+      "collected_at": "2026-12-20T02:47:14.058483+00:00",
+      "published_at": "2026-12-20T02:47:14.058483+00:00",
+      "summary": "该条目探讨视障开发者如何编写和阅读代码，揭示屏幕阅读器与代码编辑器交互时的实际体验。它解决的是无障碍开发工具链中代码结构难以被语音化表达的问题，核心亮点在于展示缩进、嵌套、符号等语法元素在听觉通道下的重构方式，以及开发者如何借助语义化命名、代码折叠和辅助工具维持心智模型。适用场景包括无障碍工具设计、IDE 可访问性改进以及面向视障工程师的开发者工具评估。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-20T02:47:44.402348+00:00"
+    },
+    {
+      "title": "City Wikis could make the internet kinda fun again",
+      "source": "hackernews-top",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "hn_url": "https://news.ycombinator.com/item?id=50955613",
+      "description": "",
+      "hn_score": 183,
+      "comments": 59,
+      "collected_at": "2026-12-20T02:47:14.058483+00:00",
+      "published_at": "2026-12-20T02:47:14.058483+00:00",
+      "summary": "该条目讨论以城市为单位的 Wiki 社区（City Wikis）如何重塑互联网的趣味性与本地化内容生态。它针对当前社交平台内容同质化、算法推荐导致信息茧房的问题，提出以地理社区为组织单元、由居民协作编辑的开放知识库模式。核心技术亮点在于将传统 Wiki 的协作编辑机制与本地化内容聚合结合，强调低门槛参与和社区自治，而非依赖复杂 AI 技术栈。适用场景包括本地生活信息共享、城市文化记录、社区治理协作等，对 AI 工程师的直接技术参考价值有限，更多是产品与社区设计层面的启发。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 4.5,
+      "analyzed_at": "2026-12-20T02:47:45.791153+00:00"
+    },
+    {
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "source": "hackernews-top",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "hn_url": "https://news.ycombinator.com/item?id=50961166",
+      "description": "",
+      "hn_score": 207,
+      "comments": 112,
+      "collected_at": "2026-12-20T02:47:14.058483+00:00",
+      "published_at": "2026-12-20T02:47:14.058483+00:00",
+      "summary": "该条目报道一名女性在冬季反复进入类似“hibernation”的生理状态，持续超过30年，属于医学与生理学个案报道，而非AI或软件工程技术内容。其价值在于为人类代谢调控、体温调节与季节性生理适应研究提供罕见长期观察样本，可能启发低温代谢、睡眠与能量消耗相关机制研究。核心技术亮点是长期自然发生的类冬眠现象记录，但缺乏可复现的工程方法或开源实现。适用场景主要是生物医学研究、极端环境生理学及代谢疾病机制探索，对AI工程师的直接实用价值有限。",
+      "tags": [
+        "benchmark",
+        "reasoning"
+      ],
+      "score": 2.8,
+      "analyzed_at": "2026-12-20T02:47:47.257092+00:00"
+    },
+    {
+      "title": "Notes from atop the A.I. summit",
+      "source": "hackernews-top",
+      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "hn_url": "https://news.ycombinator.com/item?id=50951469",
+      "description": "",
+      "hn_score": 160,
+      "comments": 92,
+      "collected_at": "2026-12-20T02:47:14.058483+00:00",
+      "published_at": "2026-12-20T02:47:14.058483+00:00",
+      "summary": "这是一篇关于 AI 峰会现场观察的 HN 热门讨论帖，内容聚焦当前 AI 行业在模型能力、安全治理与商业化落地之间的张力。文章梳理了峰会中关于 frontier model 能力边界、监管路径分歧以及企业级 adoption 瓶颈的核心议题，并记录了多位从业者对 agent 可靠性和 evaluation 方法论的务实判断。亮点在于以一线视角呈现行业共识与分歧，而非技术方案本身。适合关注 AI 产业趋势、政策走向及企业落地策略的工程师和产品决策者参考。",
+      "tags": [
+        "large-language-model",
+        "agent",
+        "benchmark",
+        "reasoning"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2026-12-20T02:47:48.523326+00:00"
+    },
+    {
+      "title": "FLAME: Modified LAME MP3 encoder",
+      "source": "hackernews-top",
+      "url": "https://github.com/marcoarment/flame",
+      "hn_url": "https://news.ycombinator.com/item?id=50945868",
+      "description": "",
+      "hn_score": 132,
+      "comments": 50,
+      "collected_at": "2026-12-20T02:47:14.058483+00:00",
+      "published_at": "2026-12-20T02:47:14.058483+00:00",
+      "summary": "FLAME 是 LAME MP3 编码器的修改版，在保持 MP3 兼容性的前提下提升编码质量与效率。它针对 LAME 默认参数在低码率、VBR 场景下的音质损失和编码速度瓶颈进行优化，通过调整心理声学模型、量化与比特分配策略，并引入更激进的并行与 SIMD 优化，在相近码率下获得更好的听感或更快的编码速度。项目以开源形式发布，适合音频转码流水线、播客与流媒体预处理、嵌入式或批量音频处理等需要兼顾 MP3 兼容性与性能的工程场景。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "multimodal"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-20T02:47:49.669946+00:00"
+    },
+    {
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "source": "hackernews-top",
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50969462",
+      "description": "",
+      "hn_score": 74,
+      "comments": 5,
+      "collected_at": "2026-12-20T02:47:14.058483+00:00",
+      "published_at": "2026-12-20T02:47:14.058483+00:00",
+      "summary": "这是一篇关于90岁发明家Mateo Flórez的报道，他利用X射线和手术刀进行绘画创作，将医学影像技术与艺术表达结合。该条目并非AI/LLM技术内容，而是展示了一种跨学科创意实践：通过X射线透视获取物体内部结构图像，再用手术刀进行精细切割或处理，形成独特的视觉艺术作品。其亮点在于将非传统工具（X射线、手术刀）用于艺术创作，体现了技术工具在非工程领域的创造性应用。适用场景主要是艺术创作、跨学科创新启发，对AI工程师的直接技术参考价值有限，但可作为技术人文视角的补充阅读。",
+      "tags": [
+        "multimodal",
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 2.5,
+      "analyzed_at": "2026-12-20T02:47:50.905837+00:00"
+    },
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "source": "hackernews-top",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "hn_url": "https://news.ycombinator.com/item?id=50965083",
+      "description": "",
+      "hn_score": 2088,
+      "comments": 730,
+      "collected_at": "2026-12-20T02:47:14.058483+00:00",
+      "published_at": "2026-12-20T02:47:14.058483+00:00",
+      "summary": "这是一篇 HN 高热度评论文章，批评 Anthropic 通过 API 使用条款限制研究人员对 Claude 模型进行安全审计、红队测试和可复现性研究，实质构成对科学自由的威胁。文章聚焦闭源 LLM 的访问控制与学术研究之间的张力，指出研究者无法获取模型权重、无法独立验证安全声明，且条款可随时变更导致实验不可复现。核心论点在于：当商业 AI 实验室同时掌握模型、评估标准和访问权限时，外部监督机制失效。适用于 AI 安全研究、学术出版伦理、开源模型政策讨论等场景，对依赖闭源 API 做研究的工程师有警示意义。",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "benchmark",
+        "reasoning"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-20T02:47:52.293693+00:00"
+    },
+    {
+      "title": "Brilliant computer chip Diné weaving",
+      "source": "hackernews-top",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50967977",
+      "description": "",
+      "hn_score": 141,
+      "comments": 19,
+      "collected_at": "2026-12-20T02:47:14.058483+00:00",
+      "published_at": "2026-12-20T02:47:14.058483+00:00",
+      "summary": "该条目讨论纳瓦霍（Diné）传统织造图案与计算机芯片布线设计之间的结构类比，属于跨学科科普/文化技术观察，而非可直接落地的工程方案。它试图说明传统编织中蕴含的并行、模块化与规则化布局思想如何与芯片互连拓扑相呼应，核心亮点在于用低门槛的视觉类比解释复杂布线约束与层次化设计。适用场景主要是技术传播、设计思维启发与跨领域教学，对 AI 工程师的日常开发与模型工作流帮助有限。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "benchmark"
+      ],
+      "score": 4.2,
+      "analyzed_at": "2026-12-20T02:47:53.481870+00:00"
+    },
+    {
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "source": "hackernews-top",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "hn_url": "https://news.ycombinator.com/item?id=50965782",
+      "description": "",
+      "hn_score": 283,
+      "comments": 260,
+      "collected_at": "2026-12-20T02:47:14.058483+00:00",
+      "published_at": "2026-12-20T02:47:14.058483+00:00",
+      "summary": "1Password 宣布停止在 Linux 设备上使用，起因是攻击者通过伪造的远程面试环节入侵了员工设备。该事件暴露了远程招聘流程中的社会工程学风险：攻击者以面试为诱饵诱导员工安装恶意软件，进而获取内部访问权限。核心技术亮点在于攻击链的隐蔽性——利用合法招聘场景绕过常规安全防护，而非依赖漏洞利用。适用场景为安全团队评估远程办公与招聘流程的威胁模型，以及企业制定设备准入与面试安全规范。",
+      "tags": [
+        "security",
+        "social-engineering",
+        "remote-work",
+        "incident-response"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-20T02:47:54.670633+00:00"
+    },
+    {
+      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+      "source": "hackernews-top",
+      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+      "hn_url": "https://news.ycombinator.com/item?id=50972351",
+      "description": "",
+      "hn_score": 67,
+      "comments": 18,
+      "collected_at": "2026-12-20T02:47:14.058483+00:00",
+      "published_at": "2026-12-20T02:47:14.058483+00:00",
+      "summary": "该条目讨论 OpenAI 声称对椭圆曲线（EC）在有理数域 ℚ 上的 Birch and Swinnerton-Dyer（BSD）秩猜想给出证明。BSD 猜想是数论中关于椭圆曲线 L 函数零点阶与 Mordell-Weil 群秩关系的核心未解问题，若证明成立将具有重大数学意义。核心技术亮点在于利用 AI/LLM 辅助数学推理与形式化验证的潜力，但需注意此类声明通常需要同行评审与严格验证。适用场景为 AI for Math、自动定理证明、形式化数学研究及 LLM reasoning 能力评估。",
+      "tags": [
+        "reasoning",
+        "benchmark",
+        "open-source"
+      ],
+      "score": 6.5,
+      "analyzed_at": "2026-12-20T02:47:55.972540+00:00"
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "source": "hackernews-top",
+      "url": "https://github.com/the-shop/mitnc",
+      "hn_url": "https://news.ycombinator.com/item?id=50966598",
+      "description": "",
+      "hn_score": 1715,
+      "comments": 411,
+      "collected_at": "2026-12-20T02:47:14.058483+00:00",
+      "published_at": "2026-12-20T02:47:14.058483+00:00",
+      "summary": "MITNC-1.0 是在 MIT 许可证基础上附加“禁止用于训练 Claude”条款的衍生开源许可证，由社区针对 Anthropic 的 Claude 模型提出。它试图解决开源代码被大模型厂商无偿抓取用于训练、却未回馈社区的争议，为作者提供一种在保留 MIT 宽松性的同时限制特定厂商使用的法律工具。核心亮点在于条款极简、仅针对单一实体，法律可执行性与“开源”定义合规性仍存争议。适用于担心代码被 Claude 训练、又希望保持广泛可用的开源项目维护者。",
+      "tags": [
+        "open-source",
+        "large-language-model",
+        "developer-tools"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-20T02:47:57.299872+00:00"
+    },
+    {
+      "title": "SSHush – a policy-aware SSH agent",
+      "source": "hackernews-top",
+      "url": "https://sshu.sh/",
+      "hn_url": "https://news.ycombinator.com/item?id=50970919",
+      "description": "",
+      "hn_score": 39,
+      "comments": 9,
+      "collected_at": "2026-12-20T02:47:14.058483+00:00",
+      "published_at": "2026-12-20T02:47:14.058483+00:00",
+      "summary": "SSHush 是一个策略感知（policy-aware）的 SSH agent，在传统 SSH agent 的密钥托管与签名能力之上叠加了访问控制策略层。它要解决的是 SSH agent 默认对所有请求无条件签名这一安全缺口：一旦 agent socket 被滥用或转发，攻击者可无差别使用私钥。核心亮点在于把策略判断嵌入 agent 的签名流程，按目标主机、命令、会话上下文等维度决定是否放行，从而在不改动 SSH 客户端的前提下实现细粒度授权与审计。适合多主机运维、跳板机、CI/CD 凭据隔离以及对最小权限有要求的开发与安全团队。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation",
+        "agent"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-20T02:47:58.540730+00:00"
+    },
+    {
+      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+      "source": "hackernews-top",
+      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+      "hn_url": "https://news.ycombinator.com/item?id=50969998",
+      "description": "",
+      "hn_score": 48,
+      "comments": 17,
+      "collected_at": "2026-12-20T02:47:14.058483+00:00",
+      "published_at": "2026-12-20T02:47:14.058483+00:00",
+      "summary": "Signal Desktop 在用户删除聊天后仍保留联系人信息，暴露了隐私清理不彻底的缺陷。该问题涉及本地 SQLite 数据库的删除逻辑，删除会话时未同步清除关联的联系人元数据，导致残留数据可被恢复或检查。技术亮点在于揭示了端到端加密应用在客户端数据生命周期管理上的盲区，尤其是删除操作与联系人表之间的引用完整性缺失。适用场景为隐私安全审计、即时通讯客户端开发，以及关注数据残留合规的工程师参考。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "privacy",
+        "security-audit"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-20T02:47:59.940777+00:00"
+    },
+    {
+      "title": "ADHD Simulator",
+      "source": "hackernews-top",
+      "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50918178",
+      "description": "",
+      "hn_score": 172,
+      "comments": 107,
+      "collected_at": "2026-12-20T02:47:14.058483+00:00",
+      "published_at": "2026-12-20T02:47:14.058483+00:00",
+      "summary": "ADHD Simulator 是一个在 Hacker News 上获得 172 分热度的交互式网页项目，通过模拟注意力缺陷多动障碍（ADHD）患者的认知体验，让用户直观感受注意力分散、任务切换困难和时间感知扭曲等状态。它解决的是普通开发者与产品设计者难以共情神经多样性用户的问题，核心亮点在于用前端交互机制（如随机干扰、注意力漂移、任务中断）复现真实认知负荷，而非依赖文字说明。该项目适合用于无障碍设计教育、UX 研究、团队共情训练以及 AI 辅助工具的人机交互评估场景。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2026-12-20T02:48:01.063439+00:00"
+    },
+    {
+      "title": "The Core Math Behind Transformers Was Invented in Soviet Georgia",
+      "source": "hackernews-top",
+      "url": "https://valeman.medium.com/the-core-math-behind-transformers-was-not-invented-at-google-it-was-published-53-years-earlier-in-a07b44f37e01",
+      "hn_url": "https://news.ycombinator.com/item?id=50908800",
+      "description": "",
+      "hn_score": 59,
+      "comments": 12,
+      "collected_at": "2026-12-20T02:47:14.058483+00:00",
+      "published_at": "2026-12-20T02:47:14.058483+00:00",
+      "summary": "该文追溯了 Transformer 核心数学基础——注意力机制（attention mechanism）的历史渊源，指出其数学思想早在苏联时期的格鲁吉亚就已萌芽。文章通过历史叙事解释了现代 LLM 架构中 self-attention 的数学根源，核心亮点在于将技术史与数学原理结合，揭示被忽视的学术传承脉络。适用于对 Transformer 架构原理、AI 历史感兴趣的工程师与研究者，帮助理解注意力机制的数学本质而非仅停留在工程实现层面。",
+      "tags": [
+        "large-language-model",
+        "reasoning",
+        "open-source"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-20T02:48:02.323728+00:00"
+    },
+    {
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "source": "hackernews-top",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "hn_url": "https://news.ycombinator.com/item?id=50968901",
+      "description": "",
+      "hn_score": 457,
+      "comments": 86,
+      "collected_at": "2026-12-20T02:47:14.058483+00:00",
+      "published_at": "2026-12-20T02:47:14.058483+00:00",
+      "summary": "这是一条 Hacker News 热门讨论帖，用户指控 LinkedIn 通过欺诈性手段（如伪造通知、诱导点击）推销 Premium 订阅服务。该条目并非技术项目或论文，而是对商业产品伦理问题的社区曝光与讨论，核心价值在于揭示大型平台在增长压力下的暗黑模式（dark pattern）设计。讨论中涉及用户界面欺骗、订阅转化漏斗、A/B 测试伦理边界等产品与工程实践话题。适用场景为产品经理、增长工程师及关注平台治理的开发者参考，对 AI 工程技术栈的直接关联度较低。",
+      "tags": [
+        "developer-tools",
+        "workflow-automation",
+        "open-source"
+      ],
+      "score": 4.2,
+      "analyzed_at": "2026-12-20T02:48:03.561564+00:00"
+    },
+    {
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "source": "hackernews-top",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "hn_url": "https://news.ycombinator.com/item?id=50967788",
+      "description": "",
+      "hn_score": 70,
+      "comments": 8,
+      "collected_at": "2026-12-20T02:47:14.058483+00:00",
+      "published_at": "2026-12-20T02:47:14.058483+00:00",
+      "summary": "Manifold 开源了 Chicane，这是一个面向 AI 驱动攻击的防御工具。它针对的是 LLM 应用在 prompt injection、工具滥用等对抗性攻击场景下的安全缺口，为开发者提供可集成的检测与防护层。核心技术亮点在于将攻击面建模与运行时拦截结合，而非仅依赖静态规则过滤，适合需要部署 agent 或 tool-use 系统的团队在开发阶段引入安全基线。由于条目信息有限，具体检测机制与性能数据仍需查阅项目仓库确认。",
+      "tags": [
+        "open-source",
+        "agent",
+        "tool-use",
+        "developer-tools"
+      ],
+      "score": 6.5,
+      "analyzed_at": "2026-12-20T02:48:04.693105+00:00"
+    },
+    {
+      "title": "Lisperati 1000 DIY handheld computer (2021)",
+      "source": "hackernews-top",
+      "url": "https://github.com/drcode/lisperati-1000-diy",
+      "hn_url": "https://news.ycombinator.com/item?id=50952429",
+      "description": "",
+      "hn_score": 114,
+      "comments": 21,
+      "collected_at": "2026-12-20T02:47:14.058483+00:00",
+      "published_at": "2026-12-20T02:47:14.058483+00:00",
+      "summary": "Lisperati 1000 是一个基于 Lisp 生态的 DIY 手持计算机项目，作者用极低成本硬件和 Common Lisp 构建了一台可编程掌上设备。它解决的是嵌入式开发中缺乏交互式、可即时修改的 Lisp 运行环境的问题，让开发者能在小型设备上直接编写和调试代码。核心技术亮点包括精简的 Lisp 运行时、面向裸机或轻量系统的移植方案，以及将 REPL 体验带入手持硬件的设计思路。该项目适合对 Lisp、复古计算、嵌入式编程和 DIY 硬件感兴趣的工程师，作为学习嵌入式 Lisp 环境和低成本可编程设备的参考案例。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "embedded",
+        "lisp",
+        "diy-hardware"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2026-12-20T02:48:06.003374+00:00"
+    }
+  ]
+}

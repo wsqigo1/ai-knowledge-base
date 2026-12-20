@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-20-012",
+  "title": "SSHush – a policy-aware SSH agent",
+  "source": "hackernews-top",
+  "url": "https://sshu.sh/",
+  "summary": "SSHush 是一个策略感知（policy-aware）的 SSH agent，在传统 SSH agent 的密钥托管与签名能力之上叠加了访问控制策略层。它要解决的是 SSH agent 默认对所有请求无条件签名这一安全缺口：一旦 agent socket 被滥用或转发，攻击者可无差别使用私钥。核心亮点在于把策略判断嵌入 agent 的签名流程，按目标主机、命令、会话上下文等维度决定是否放行，从而在不改动 SSH 客户端的前提下实现细粒度授权与审计。适合多主机运维、跳板机、CI/CD 凭据隔离以及对最小权限有要求的开发与安全团队。",
+  "tags": [
+    "developer-tools",
+    "open-source",
+    "workflow-automation",
+    "agent"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-20T02:47:14.058483+00:00",
+  "analyzed_at": "2026-12-20T02:47:58.540730+00:00",
+  "organized_at": "2026-12-20T02:48:06.069446+00:00",
+  "status": "published"
+}

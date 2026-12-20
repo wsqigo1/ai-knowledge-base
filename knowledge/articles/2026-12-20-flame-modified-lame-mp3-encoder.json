@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-20-007",
+  "title": "FLAME: Modified LAME MP3 encoder",
+  "source": "hackernews-top",
+  "url": "https://github.com/marcoarment/flame",
+  "summary": "FLAME 是 LAME MP3 编码器的修改版，在保持 MP3 兼容性的前提下提升编码质量与效率。它针对 LAME 默认参数在低码率、VBR 场景下的音质损失和编码速度瓶颈进行优化，通过调整心理声学模型、量化与比特分配策略，并引入更激进的并行与 SIMD 优化，在相近码率下获得更好的听感或更快的编码速度。项目以开源形式发布，适合音频转码流水线、播客与流媒体预处理、嵌入式或批量音频处理等需要兼顾 MP3 兼容性与性能的工程场景。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "multimodal"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-20T02:47:14.058483+00:00",
+  "analyzed_at": "2026-12-20T02:47:49.669946+00:00",
+  "organized_at": "2026-12-20T02:48:06.069446+00:00",
+  "status": "published"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-20-002",
+  "title": "rustyardorg/rustyard",
+  "source": "github-trending",
+  "url": "https://github.com/rustyardorg/rustyard",
+  "summary": "Rustyard 是一个面向 Rust 应用的开源应用商店与包管理器，提供开放 registry、REST API 以及供 AI agent 调用的 MCP server。它试图解决 Rust 生态缺少统一应用分发与安装渠道的问题，让桌面与跨平台 Rust 应用可以像 npm/cargo 之外的应用商店一样被发现、安装和更新。核心亮点在于将包管理、开放注册表与 MCP 协议结合，使 AI agent 能直接检索和安装 Rust 应用，同时暴露 REST 接口便于自动化集成。适用于 Rust 桌面应用开发者、需要为 agent 提供工具安装能力的平台，以及构建内部应用分发的团队。",
+  "tags": [
+    "mcp",
+    "agent",
+    "open-source",
+    "developer-tools",
+    "tool-use"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-20T02:47:13.907352+00:00",
+  "analyzed_at": "2026-12-20T02:47:32.282385+00:00",
+  "organized_at": "2026-12-20T02:48:06.069446+00:00",
+  "status": "published"
+}

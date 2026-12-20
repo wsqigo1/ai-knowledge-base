@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-20-004",
+  "title": "Don't pay Claude API rates",
+  "source": "hackernews-top",
+  "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+  "summary": "该条目讨论如何规避 Claude API 的高昂调用费用，核心思路是通过开源模型、本地推理或替代 API 提供商（如 Bedrock、Vertex AI、第三方兼容端点）来降低 LLM 使用成本。文章对比了不同方案在价格、延迟和输出质量上的差异，并给出迁移与成本优化的实践建议。技术亮点在于对 API 定价结构与替代路径的系统梳理，适合需要大规模调用 Claude 但预算受限的 AI 工程师和产品团队参考。",
+  "tags": [
+    "large-language-model",
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-20T02:47:14.058483+00:00",
+  "analyzed_at": "2026-12-20T02:47:41.896843+00:00",
+  "organized_at": "2026-12-20T02:48:06.069446+00:00",
+  "status": "published"
+}

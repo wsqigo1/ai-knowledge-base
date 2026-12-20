@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-20-015",
+  "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+  "source": "hackernews-top",
+  "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+  "summary": "Manifold 开源了 Chicane，这是一个面向 AI 驱动攻击的防御工具。它针对的是 LLM 应用在 prompt injection、工具滥用等对抗性攻击场景下的安全缺口，为开发者提供可集成的检测与防护层。核心技术亮点在于将攻击面建模与运行时拦截结合，而非仅依赖静态规则过滤，适合需要部署 agent 或 tool-use 系统的团队在开发阶段引入安全基线。由于条目信息有限，具体检测机制与性能数据仍需查阅项目仓库确认。",
+  "tags": [
+    "open-source",
+    "agent",
+    "tool-use",
+    "developer-tools"
+  ],
+  "score": 6.5,
+  "collected_at": "2026-12-20T02:47:14.058483+00:00",
+  "analyzed_at": "2026-12-20T02:48:04.693105+00:00",
+  "organized_at": "2026-12-20T02:48:06.069446+00:00",
+  "status": "published"
+}

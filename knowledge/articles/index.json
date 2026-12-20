@@ -1,7 +1,230 @@
 {
   "updated_at": "2026-05-03T10:00:00Z",
-  "total_count": 3610,
+  "total_count": 3625,
   "entries": [
+    {
+      "id": "kb-2026-12-20-001",
+      "title": "Bndrwe/bob",
+      "source": "github-trending",
+      "url": "https://github.com/Bndrwe/bob",
+      "file": "2026-12-20-bndrwebob.json",
+      "tags": [
+        "agent",
+        "tool-use",
+        "open-source",
+        "multimodal",
+        "developer-tools"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-20T02:48:06.069446+00:00"
+    },
+    {
+      "id": "kb-2026-12-20-002",
+      "title": "rustyardorg/rustyard",
+      "source": "github-trending",
+      "url": "https://github.com/rustyardorg/rustyard",
+      "file": "2026-12-20-rustyardorgrustyard.json",
+      "tags": [
+        "mcp",
+        "agent",
+        "open-source",
+        "developer-tools",
+        "tool-use"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-20T02:48:06.069446+00:00"
+    },
+    {
+      "id": "kb-2026-12-20-003",
+      "title": "DanielOu1208/stardive",
+      "source": "github-trending",
+      "url": "https://github.com/DanielOu1208/stardive",
+      "file": "2026-12-20-danielou1208stardive.json",
+      "tags": [
+        "agent",
+        "multimodal",
+        "ai-assistant",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 7.2,
+      "organized_at": "2026-12-20T02:48:06.069446+00:00"
+    },
+    {
+      "id": "kb-2026-12-20-004",
+      "title": "Don't pay Claude API rates",
+      "source": "hackernews-top",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "file": "2026-12-20-dont-pay-claude-api-rates.json",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-20T02:48:06.069446+00:00"
+    },
+    {
+      "id": "kb-2026-12-20-005",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "source": "hackernews-top",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "file": "2026-12-20-tell-hn-opus-55-refuses-to-work-on-any-b.json",
+      "tags": [
+        "large-language-model",
+        "prompt-engineering",
+        "developer-tools",
+        "reasoning"
+      ],
+      "score": 6.2,
+      "organized_at": "2026-12-20T02:48:06.069446+00:00"
+    },
+    {
+      "id": "kb-2026-12-20-006",
+      "title": "What code looks like when you're blind",
+      "source": "hackernews-top",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "file": "2026-12-20-what-code-looks-like-when-youre-blind.json",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 6.2,
+      "organized_at": "2026-12-20T02:48:06.069446+00:00"
+    },
+    {
+      "id": "kb-2026-12-20-007",
+      "title": "FLAME: Modified LAME MP3 encoder",
+      "source": "hackernews-top",
+      "url": "https://github.com/marcoarment/flame",
+      "file": "2026-12-20-flame-modified-lame-mp3-encoder.json",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "multimodal"
+      ],
+      "score": 6.2,
+      "organized_at": "2026-12-20T02:48:06.069446+00:00"
+    },
+    {
+      "id": "kb-2026-12-20-008",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "source": "hackernews-top",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "file": "2026-12-20-anthropic-is-becoming-one-of-the-greates.json",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "benchmark",
+        "reasoning"
+      ],
+      "score": 6.2,
+      "organized_at": "2026-12-20T02:48:06.069446+00:00"
+    },
+    {
+      "id": "kb-2026-12-20-009",
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "source": "hackernews-top",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "file": "2026-12-20-1password-to-stop-using-linux-devices-af.json",
+      "tags": [
+        "security",
+        "social-engineering",
+        "remote-work",
+        "incident-response"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-20T02:48:06.069446+00:00"
+    },
+    {
+      "id": "kb-2026-12-20-010",
+      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+      "source": "hackernews-top",
+      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+      "file": "2026-12-20-openais-proof-of-the-rank-conjecture-of-.json",
+      "tags": [
+        "reasoning",
+        "benchmark",
+        "open-source"
+      ],
+      "score": 6.5,
+      "organized_at": "2026-12-20T02:48:06.069446+00:00"
+    },
+    {
+      "id": "kb-2026-12-20-011",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "source": "hackernews-top",
+      "url": "https://github.com/the-shop/mitnc",
+      "file": "2026-12-20-mit-no-claude-license-mitnc-10.json",
+      "tags": [
+        "open-source",
+        "large-language-model",
+        "developer-tools"
+      ],
+      "score": 6.2,
+      "organized_at": "2026-12-20T02:48:06.069446+00:00"
+    },
+    {
+      "id": "kb-2026-12-20-012",
+      "title": "SSHush – a policy-aware SSH agent",
+      "source": "hackernews-top",
+      "url": "https://sshu.sh/",
+      "file": "2026-12-20-sshush-a-policy-aware-ssh-agent.json",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation",
+        "agent"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-20T02:48:06.069446+00:00"
+    },
+    {
+      "id": "kb-2026-12-20-013",
+      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+      "source": "hackernews-top",
+      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+      "file": "2026-12-20-signal-desktop-retains-contact-info-afte.json",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "privacy",
+        "security-audit"
+      ],
+      "score": 6.2,
+      "organized_at": "2026-12-20T02:48:06.069446+00:00"
+    },
+    {
+      "id": "kb-2026-12-20-014",
+      "title": "The Core Math Behind Transformers Was Invented in Soviet Georgia",
+      "source": "hackernews-top",
+      "url": "https://valeman.medium.com/the-core-math-behind-transformers-was-not-invented-at-google-it-was-published-53-years-earlier-in-a07b44f37e01",
+      "file": "2026-12-20-the-core-math-behind-transformers-was-in.json",
+      "tags": [
+        "large-language-model",
+        "reasoning",
+        "open-source"
+      ],
+      "score": 6.2,
+      "organized_at": "2026-12-20T02:48:06.069446+00:00"
+    },
+    {
+      "id": "kb-2026-12-20-015",
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "source": "hackernews-top",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "file": "2026-12-20-manifold-open-sources-chicane-to-help-de.json",
+      "tags": [
+        "open-source",
+        "agent",
+        "tool-use",
+        "developer-tools"
+      ],
+      "score": 6.5,
+      "organized_at": "2026-12-20T02:48:06.069446+00:00"
+    },
     {
       "id": "kb-2026-12-19-001",
       "title": "web-casa/divemakeup",
@@ -54376,5 +54599,5 @@
       "score": 8.2
     }
   ],
-  "last_updated": "2026-12-19T03:02:45.828074+00:00"
+  "last_updated": "2026-12-20T02:48:06.310024+00:00"
 }
