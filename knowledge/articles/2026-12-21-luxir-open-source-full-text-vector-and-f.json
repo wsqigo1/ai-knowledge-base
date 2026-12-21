@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-21-016",
+  "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+  "source": "hackernews-top",
+  "url": "https://luxir.org/",
+  "summary": "Luxir 是一个开源搜索引擎，将 full-text、vector 和 faceted search 与 analytics engine 集成在单一系统中。它解决的是传统方案需拼接 Elasticsearch、向量数据库与 BI 工具导致的数据同步复杂、运维成本高的问题。核心技术亮点在于统一索引层同时支持关键词检索、语义相似度检索和结构化分面过滤，并内置分析能力可直接对检索行为与数据分布做聚合统计。适用于需要混合检索与实时分析的场景，如电商商品搜索、知识库问答、日志与文档检索平台，尤其适合希望以单一开源组件替代多套系统的中小团队。",
+  "tags": [
+    "open-source",
+    "vector-database",
+    "rag",
+    "developer-tools"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-21T03:02:47.809648+00:00",
+  "analyzed_at": "2026-12-21T03:04:12.541405+00:00",
+  "organized_at": "2026-12-21T03:04:16.938729+00:00",
+  "status": "published"
+}

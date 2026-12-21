@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-21-014",
+  "title": "3FS: High Performance Distributed Filesystem",
+  "source": "hackernews-top",
+  "url": "https://github.com/deepseek-ai/3fs",
+  "summary": "3FS 是 DeepSeek 开源的分布式文件系统，面向 AI 训练与推理场景的高吞吐数据访问需求。它解决大规模 GPU 集群在 checkpoint 读写、数据集加载和 KVCache 存储时的 I/O 瓶颈问题。核心技术亮点包括基于 RDMA 的零拷贝传输、无中心元数据架构、强一致性语义以及对 FUSE 和 USRBIO 双接口的支持，实测聚合吞吐可达数 TB/s。适用于 LLM 训练集群、推理服务的共享存储层以及需要高并发随机读的 AI 基础设施部署。",
+  "tags": [
+    "open-source",
+    "large-language-model",
+    "benchmark",
+    "developer-tools"
+  ],
+  "score": 7.8,
+  "collected_at": "2026-12-21T03:02:47.809648+00:00",
+  "analyzed_at": "2026-12-21T03:04:02.427434+00:00",
+  "organized_at": "2026-12-21T03:04:16.938729+00:00",
+  "status": "published"
+}

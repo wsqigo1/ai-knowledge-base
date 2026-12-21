@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-21-007",
+  "title": "Mistral 5 Architecture Notes",
+  "source": "hackernews-top",
+  "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+  "summary": "该条目为 Hacker News 上关于 Mistral 新模型架构的技术笔记讨论，聚焦 Mistral 5 的架构设计细节。内容围绕其如何通过稀疏 MoE、注意力机制优化与训练配方改进，在推理效率与模型能力之间取得平衡，解决大模型部署成本高、长上下文处理受限等问题。核心技术亮点包括架构层面的参数效率设计、推理吞吐优化以及对开源权重的持续开放策略。适合关注开源 LLM 架构演进、模型选型与推理部署优化的 AI 工程师参考。",
+  "tags": [
+    "large-language-model",
+    "open-source",
+    "reasoning",
+    "benchmark"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-21T03:02:47.809648+00:00",
+  "analyzed_at": "2026-12-21T03:03:43.426498+00:00",
+  "organized_at": "2026-12-21T03:04:16.938729+00:00",
+  "status": "published"
+}

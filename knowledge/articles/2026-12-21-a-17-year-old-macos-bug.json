@@ -1,0 +1,16 @@
+{
+  "id": "kb-2026-12-21-011",
+  "title": "A 17 year old macOS bug",
+  "source": "hackernews-top",
+  "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+  "summary": "这是一篇关于 macOS 中一个存在了 17 年的 bug 的技术分析文章，该 bug 涉及系统底层行为异常，可能影响开发者的日常工具链或系统稳定性。文章通过深入剖析该 bug 的成因、触发条件及长期未被发现的原因，揭示了 macOS 内部机制中的隐蔽缺陷。核心技术亮点在于对系统底层行为的逆向分析与复现，展示了如何定位并验证一个跨越多个系统版本的遗留问题。对于 macOS 开发者、系统安全研究员以及需要深入理解操作系统内部行为的工程师具有参考价值，尤其适用于排查类似长期潜伏的系统级故障。",
+  "tags": [
+    "developer-tools",
+    "open-source"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-21T03:02:47.809648+00:00",
+  "analyzed_at": "2026-12-21T03:03:57.013732+00:00",
+  "organized_at": "2026-12-21T03:04:16.938729+00:00",
+  "status": "published"
+}

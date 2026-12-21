@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-21-006",
+  "title": "I got a live feed of everyone's Gemini chat titles",
+  "source": "hackernews-top",
+  "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+  "summary": "该条目是 Hacker News 上的一则讨论，标题称有人获取了所有 Gemini 聊天标题的实时信息流。它揭示了一个隐私与安全漏洞：Gemini 的共享聊天链接或标题可能被批量枚举或泄露，导致用户对话标题被公开暴露。核心技术点在于对公开可访问端点或 ID 可预测性的利用，而非模型本身的能力。该问题对 AI 产品安全设计、隐私保护与 API 访问控制有警示意义，适用于 AI 平台安全审计、隐私合规评估以及开发者对 LLM 应用数据暴露面的风险排查。",
+  "tags": [
+    "large-language-model",
+    "ai-assistant",
+    "developer-tools",
+    "benchmark"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-21T03:02:47.809648+00:00",
+  "analyzed_at": "2026-12-21T03:03:39.221216+00:00",
+  "organized_at": "2026-12-21T03:04:16.938729+00:00",
+  "status": "published"
+}

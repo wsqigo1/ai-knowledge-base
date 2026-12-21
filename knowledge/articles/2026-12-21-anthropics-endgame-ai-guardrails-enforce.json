@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-21-005",
+  "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+  "source": "hackernews-top",
+  "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+  "summary": "该文探讨 Anthropic 提出的 AI 安全治理终局设想：将 AI guardrails 从企业自律升级为法律强制，并用 cryptography 验证合规性。核心问题是当前 AI 安全依赖厂商自愿承诺，缺乏可审计、可追责的机制。技术亮点在于把密码学证明（如 attestation、可验证计算）引入模型行为约束，使监管方能在不暴露模型权重的前提下验证 guardrails 是否生效。适用场景包括 AI 监管合规、模型审计、企业级 AI 治理与政策制定讨论。",
+  "tags": [
+    "large-language-model",
+    "benchmark",
+    "open-source",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-21T03:02:47.809648+00:00",
+  "analyzed_at": "2026-12-21T03:03:36.782237+00:00",
+  "organized_at": "2026-12-21T03:04:16.938729+00:00",
+  "status": "published"
+}

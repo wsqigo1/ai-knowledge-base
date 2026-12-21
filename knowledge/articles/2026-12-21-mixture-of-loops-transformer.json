@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-21-009",
+  "title": "Mixture-of-Loops Transformer",
+  "source": "hackernews-top",
+  "url": "https://arxiv.org/abs/2611.34923",
+  "summary": "Mixture-of-Loops Transformer 是一种新型 Transformer 架构变体，通过引入多个循环（loop）路径并采用类似 Mixture-of-Experts 的路由机制，让不同 token 或层动态选择循环次数与路径。它旨在解决标准 Transformer 在深度与计算效率之间的权衡问题：固定层数难以兼顾简单 token 的快速处理与复杂推理所需的迭代计算。核心技术亮点在于将循环深度作为可学习的路由维度，实现自适应计算分配，在保持参数量的同时提升推理能力。适用于需要深度推理、计算资源受限或追求推理效率优化的 LLM 架构研究与训练场景。",
+  "tags": [
+    "large-language-model",
+    "reasoning",
+    "open-source",
+    "benchmark"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-21T03:02:47.809648+00:00",
+  "analyzed_at": "2026-12-21T03:03:49.891370+00:00",
+  "organized_at": "2026-12-21T03:04:16.938729+00:00",
+  "status": "published"
+}

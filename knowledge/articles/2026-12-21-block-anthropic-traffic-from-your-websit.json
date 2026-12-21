@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-21-015",
+  "title": "Block Anthropic traffic from your websites",
+  "source": "hackernews-top",
+  "url": "https://github.com/LEXUGE/robotic",
+  "summary": "该条目讨论的是网站运营者如何通过 robots.txt、WAF 规则或 User-Agent 过滤等手段阻止 Anthropic 的爬虫（ClaudeBot）抓取自家内容。它针对的是 AI 厂商大规模抓取公开网页用于模型训练、却不提供流量回馈或授权补偿的现实矛盾。核心技术点在于识别 ClaudeBot 的 UA 标识、IP 段与 robots.txt 声明，并结合 Cloudflare 等边缘防护做规则拦截；同时涉及对 AI 爬虫与搜索引擎爬虫的区分策略。适用场景为内容型网站、媒体与独立开发者希望保护版权数据、控制带宽消耗或拒绝无偿训练语料的部署实践。",
+  "tags": [
+    "large-language-model",
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-21T03:02:47.809648+00:00",
+  "analyzed_at": "2026-12-21T03:04:06.497916+00:00",
+  "organized_at": "2026-12-21T03:04:16.938729+00:00",
+  "status": "published"
+}

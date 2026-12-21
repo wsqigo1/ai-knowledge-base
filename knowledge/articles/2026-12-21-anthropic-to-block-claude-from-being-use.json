@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-21-008",
+  "title": "Anthropic to block Claude from being used to pretrain new AI models",
+  "source": "hackernews-top",
+  "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+  "summary": "Anthropic 宣布将禁止使用 Claude 的输出内容来预训练新的 AI 模型，这是对模型服务条款的一次重要收紧。该政策旨在防止竞争对手通过 API 大规模抓取 Claude 生成的高质量文本，用于训练自有模型，从而保护 Anthropic 的模型资产和商业利益。核心技术亮点在于通过服务条款与使用政策层面的约束，而非技术手段实现模型输出保护，涉及对 API 使用行为的合规界定。适用场景包括 AI 平台运营方制定数据使用政策、企业评估第三方模型 API 的合规风险，以及研究团队了解模型输出在训练数据中的法律边界。",
+  "tags": [
+    "large-language-model",
+    "open-source",
+    "benchmark"
+  ],
+  "score": 6.5,
+  "collected_at": "2026-12-21T03:02:47.809648+00:00",
+  "analyzed_at": "2026-12-21T03:03:48.463646+00:00",
+  "organized_at": "2026-12-21T03:04:16.938729+00:00",
+  "status": "published"
+}
