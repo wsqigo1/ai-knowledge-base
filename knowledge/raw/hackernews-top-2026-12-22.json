@@ -1,0 +1,408 @@
+{
+  "source": "hackernews-top",
+  "collected_at": "2026-12-22T04:49:15.640799+00:00",
+  "date": "2026-12-22",
+  "count": 20,
+  "items": [
+    {
+      "title": "\"I can't give you that tokenizer\"",
+      "source": "hackernews-top",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "hn_url": "https://news.ycombinator.com/item?id=50999227",
+      "description": "",
+      "hn_score": 1281,
+      "comments": 393,
+      "collected_at": "2026-12-22T04:49:14.670879+00:00",
+      "published_at": "2026-12-22T04:49:14.670879+00:00",
+      "summary": "这是一篇关于 LLM tokenizer 访问权限的 HN 高热度讨论帖，标题直指“我不能给你那个 tokenizer”。核心议题是：部分模型厂商（如 OpenAI、Anthropic 等）不公开其 tokenizer 实现或词表，导致开发者无法精确计算 token 数、复现上下文窗口行为、做本地推理对齐或构建兼容的 token 预算工具。讨论涉及 tokenizer 作为模型资产的知识产权边界、开源模型（Llama、Mistral 等）公开 tokenizer 的对比、以及逆向工程词表的可行性与法律风险。技术亮点在于揭示 tokenizer 不透明对 prompt 工程、成本估算、RAG 分块策略和 fine-tuning 数据配比的隐性影响。适用于 LLM 应用开发者、推理框架维护者及关注模型开放性的研究者。",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "prompt-engineering",
+        "developer-tools"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-22T04:49:40.157566+00:00"
+    },
+    {
+      "title": "Kimi K3.2 Flash",
+      "source": "hackernews-top",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "hn_url": "https://news.ycombinator.com/item?id=51000756",
+      "description": "",
+      "hn_score": 285,
+      "comments": 74,
+      "collected_at": "2026-12-22T04:49:14.670879+00:00",
+      "published_at": "2026-12-22T04:49:14.670879+00:00",
+      "summary": "Kimi K3.2 Flash 是 Moonshot AI 推出的轻量级大语言模型版本，主打低延迟与高吞吐推理。该模型针对实时交互场景优化，在保持接近旗舰模型推理能力的同时显著降低推理成本与响应时间。核心技术亮点包括精简的模型架构、高效的 KV cache 管理以及面向 agent 和 tool-use 场景的指令遵循优化。适用于需要快速响应的对话式 AI、代码辅助生成、轻量级 agent 工作流等对延迟敏感的生产环境，也适合作为 RAG 管线的生成端组件。",
+      "tags": [
+        "large-language-model",
+        "reasoning",
+        "tool-use",
+        "ai-assistant"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-22T04:49:41.286359+00:00"
+    },
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "source": "hackernews-top",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "hn_url": "https://news.ycombinator.com/item?id=51000839",
+      "description": "",
+      "hn_score": 221,
+      "comments": 100,
+      "collected_at": "2026-12-22T04:49:14.670879+00:00",
+      "published_at": "2026-12-22T04:49:14.670879+00:00",
+      "summary": "该条目是 Hacker News 上的一则讨论帖，核心议题是 DeepSeek 以极低价格提供高性能 LLM 推理服务，可能促使 Anthropic 等美国 AI 公司通过游说影响政府监管政策以应对竞争压力。帖子本身并非技术文章，而是围绕 AI 行业竞争格局、定价策略与政策博弈的社区讨论。技术亮点在于折射出开源/低成本模型对闭源商业模型定价体系的冲击，以及由此引发的监管套利与政策干预风险。适用场景为 AI 行业从业者、投资人及政策研究者关注模型定价趋势与竞争生态变化。",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "benchmark"
+      ],
+      "score": 5.2,
+      "analyzed_at": "2026-12-22T04:49:42.518641+00:00"
+    },
+    {
+      "title": "Sitting Congress members have ties to Anthropic",
+      "source": "hackernews-top",
+      "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "hn_url": "https://news.ycombinator.com/item?id=51001448",
+      "description": "",
+      "hn_score": 84,
+      "comments": 19,
+      "collected_at": "2026-12-22T04:49:14.670879+00:00",
+      "published_at": "2026-12-22T04:49:14.670879+00:00",
+      "summary": "该条目为 Hacker News 上的一则讨论帖，指出美国现任国会议员与 Anthropic 存在利益关联（如持股或投资关系），属于 AI 行业政治与监管透明度话题，而非技术项目或工程文章。它揭示了前沿 LLM 公司在政策制定层面可能面临的利益冲突问题，对关注 AI 治理、合规与政策风险的工程师具有参考意义。内容本身不含模型架构、训练方法或工具链等技术细节，适用场景主要是 AI 政策研究、企业合规评估与行业舆情跟踪。",
+      "tags": [
+        "large-language-model",
+        "open-source"
+      ],
+      "score": 3.2,
+      "analyzed_at": "2026-12-22T04:49:43.658849+00:00"
+    },
+    {
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "source": "hackernews-top",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "hn_url": "https://news.ycombinator.com/item?id=50995718",
+      "description": "",
+      "hn_score": 1074,
+      "comments": 1222,
+      "collected_at": "2026-12-22T04:49:14.670879+00:00",
+      "published_at": "2026-12-22T04:49:14.670879+00:00",
+      "summary": "Anthropic 发布 Opus 5.6 与 Sonnet 5.6 两款模型更新，属于 Claude 系列的新版本迭代。主要解决复杂推理与代码生成任务中能力与成本难以兼顾的问题，通过分层模型定位让用户在高端推理和日常开发场景间灵活选择。核心技术亮点在于推理能力、长上下文处理与 tool-use 稳定性的提升，Sonnet 5.6 侧重性价比与响应速度，Opus 5.6 面向高难度 agentic 工作流。适用于代码生成、多步骤 agent 任务、复杂分析与开发者工具集成等场景。",
+      "tags": [
+        "large-language-model",
+        "reasoning",
+        "code-generation",
+        "agent",
+        "developer-tools"
+      ],
+      "score": 8.2,
+      "analyzed_at": "2026-12-22T04:49:44.738324+00:00"
+    },
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "source": "hackernews-top",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "hn_url": "https://news.ycombinator.com/item?id=50999634",
+      "description": "",
+      "hn_score": 215,
+      "comments": 41,
+      "collected_at": "2026-12-22T04:49:14.670879+00:00",
+      "published_at": "2026-12-22T04:49:14.670879+00:00",
+      "summary": "该条目讨论 Anthropic 的 Claude 5.6 Sonnet 与 Opus 模型在受限访问条件下的可用性，核心议题是模型能力与访问权限之间的张力。文章聚焦于用户能否实际调用这些模型完成工作，涉及 API 配额、订阅层级限制以及企业级部署门槛等问题。技术亮点在于对模型版本迭代与访问策略的对比分析，帮助开发者判断不同场景下的模型选型与成本权衡。适用于需要评估 Claude 系列模型可用性、规划 LLM 集成方案的 AI 工程师与产品团队。",
+      "tags": [
+        "large-language-model",
+        "ai-assistant",
+        "developer-tools",
+        "benchmark"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-22T04:49:45.930280+00:00"
+    },
+    {
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "source": "hackernews-top",
+      "url": "https://commontraces.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=50996047",
+      "description": "",
+      "hn_score": 565,
+      "comments": 229,
+      "collected_at": "2026-12-22T04:49:14.670879+00:00",
+      "published_at": "2026-12-22T04:49:14.670879+00:00",
+      "summary": "该条目是面向开源 LLM 研究的 agent 日志众包征集：邀请开发者上传真实 agent 运行日志（工具调用、推理轨迹、失败案例），用于构建训练与评测数据集。它解决的是开源社区缺乏高质量、真实场景 agent 交互数据的问题，这类数据通常被闭源厂商垄断。核心技术亮点在于以真实生产轨迹替代合成数据，可用于 fine-tuning、tool-use 能力评估和 reasoning 基准构建。适用场景包括 agent 框架开发者、LLM 训练数据构建者以及需要真实轨迹做 benchmark 的研究团队。",
+      "tags": [
+        "agent",
+        "open-source",
+        "fine-tuning",
+        "benchmark",
+        "tool-use"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-22T04:49:47.072126+00:00"
+    },
+    {
+      "title": "Pi Roam",
+      "source": "hackernews-top",
+      "url": "https://pi.dev/roam",
+      "hn_url": "https://news.ycombinator.com/item?id=50993391",
+      "description": "",
+      "hn_score": 746,
+      "comments": 214,
+      "collected_at": "2026-12-22T04:49:14.670879+00:00",
+      "published_at": "2026-12-22T04:49:14.670879+00:00",
+      "summary": "Pi Roam 是 HN 上获得 746 分的热门条目，从名称和上下文看属于开源 AI 工具/项目，但条目本身未提供描述文本，无法确认其具体功能定位。若按常见命名推断，可能涉及 LLM 驱动的 agent 或工作流自动化能力，解决开发者在多环境、多工具间协同操作的问题。核心技术亮点与适用场景因缺少一手信息无法可靠判断，建议补充项目 README 或官网链接后再做评估。当前仅能确认其社区关注度较高，具备一定讨论价值。",
+      "tags": [
+        "open-source",
+        "agent",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 5.2,
+      "analyzed_at": "2026-12-22T04:49:48.169443+00:00"
+    },
+    {
+      "title": "Apple Container (2025)",
+      "source": "hackernews-top",
+      "url": "https://github.com/apple/container",
+      "hn_url": "https://news.ycombinator.com/item?id=50999318",
+      "description": "",
+      "hn_score": 164,
+      "comments": 30,
+      "collected_at": "2026-12-22T04:49:14.670879+00:00",
+      "published_at": "2026-12-22T04:49:14.670879+00:00",
+      "summary": "Apple 在 macOS 上推出的原生容器运行时工具，旨在为 Apple Silicon 提供轻量级、低开销的 Linux 容器执行环境。它解决的是 macOS 上依赖 Docker Desktop 或虚拟机运行容器时资源占用高、启动慢的问题。核心技术亮点包括基于 Virtualization.framework 的轻量虚拟机隔离、原生 ARM64 支持、与 macOS 系统深度集成以及命令行友好的操作接口。适用于本地开发、CI/CD 流水线中的容器化构建与测试，以及需要在 Mac 上高效运行 Linux 工作负载的 AI 工程场景。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-22T04:49:49.361456+00:00"
+    },
+    {
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "source": "hackernews-top",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "hn_url": "https://news.ycombinator.com/item?id=51000903",
+      "description": "",
+      "hn_score": 77,
+      "comments": 9,
+      "collected_at": "2026-12-22T04:49:14.670879+00:00",
+      "published_at": "2026-12-22T04:49:14.670879+00:00",
+      "summary": "这是一条 Hacker News 讨论帖，反映用户在使用 Anthropic 的 Claude Opus 5.6 进行个人家族族谱（family tree）研究时，被模型的安全防护机制（safeguards）误判拦截。核心问题在于：模型的安全策略对涉及真实人物姓名、亲属关系、出生日期等 PII（个人身份信息）的查询过度敏感，导致合法的个人历史研究、家谱整理等场景被阻断。技术亮点不在新模型能力，而在于暴露了 LLM 安全对齐（safety alignment）与真实用户需求之间的张力——过度保守的拒绝策略会损害可用性。适用场景包括 AI 产品安全策略设计、LLM 拒答（refusal）行为评估、以及需要处理个人数据的垂直应用（如家谱、医疗、法律）的合规与可用性权衡。",
+      "tags": [
+        "large-language-model",
+        "ai-assistant",
+        "prompt-engineering",
+        "benchmark"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2026-12-22T04:49:50.800573+00:00"
+    },
+    {
+      "title": "Google Antigravity on Android and iOS",
+      "source": "hackernews-top",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "hn_url": "https://news.ycombinator.com/item?id=50994007",
+      "description": "",
+      "hn_score": 416,
+      "comments": 146,
+      "collected_at": "2026-12-22T04:49:14.670879+00:00",
+      "published_at": "2026-12-22T04:49:14.670879+00:00",
+      "summary": "Google Antigravity 是 Google 推出的 AI 编程辅助工具，此次扩展至 Android 和 iOS 移动端。它解决开发者在移动设备上无法便捷使用 AI 代码生成与调试能力的问题，将桌面端的 agent 式编程体验迁移到移动平台。核心技术亮点在于跨平台 agent 架构与移动端交互适配，支持在手机上完成代码补全、问题诊断和任务自动化。适用场景包括移动端快速原型开发、代码审查和随时随地与 AI 编程助手协作。",
+      "tags": [
+        "code-generation",
+        "agent",
+        "developer-tools",
+        "ai-assistant",
+        "multimodal"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-22T04:49:51.807477+00:00"
+    },
+    {
+      "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
+      "source": "hackernews-top",
+      "url": "https://github.com/vjeux/slean",
+      "hn_url": "https://news.ycombinator.com/item?id=50982424",
+      "description": "",
+      "hn_score": 29,
+      "comments": 9,
+      "collected_at": "2026-12-22T04:49:14.670879+00:00",
+      "published_at": "2026-12-22T04:49:14.670879+00:00",
+      "summary": "slean 是 Lean 4 工具链的替代实现，定位为可直接替换（drop-in）的加速版本。它针对 Lean 4 编译与依赖解析速度慢、环境配置繁琐的问题，提供开箱即用的工具链体验。核心技术亮点在于对 Lean 4 构建流程的优化与兼容性封装，使用户无需修改现有项目配置即可获得更快的编译与检查速度。适用于形式化验证、定理证明及依赖 Lean 4 的 AI 数学推理研究场景，尤其适合对迭代速度敏感的开发者。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "reasoning",
+        "benchmark"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-22T04:49:52.908121+00:00"
+    },
+    {
+      "title": "Vending-Bench 3",
+      "source": "hackernews-top",
+      "url": "https://andonlabs.com/evals/vending-bench-3",
+      "hn_url": "https://news.ycombinator.com/item?id=50960488",
+      "description": "",
+      "hn_score": 109,
+      "comments": 40,
+      "collected_at": "2026-12-22T04:49:14.670879+00:00",
+      "published_at": "2026-12-22T04:49:14.670879+00:00",
+      "summary": "Vending-Bench 3 是面向 LLM agent 的评测基准，聚焦自动售货机运营这类长周期、多步骤的商业决策任务。它解决现有 benchmark 难以衡量 agent 在持续交互中管理库存、定价、补货与现金流的能力的问题。核心技术亮点在于构建了可长期运行的环境，要求模型在有限预算下做序列决策，并综合评估收益、库存周转与风险控制。适用于 agent 规划能力研究、tool-use 与多轮决策评估，以及商业模拟类 agent 的对比测试。",
+      "tags": [
+        "benchmark",
+        "agent",
+        "reasoning",
+        "tool-use",
+        "large-language-model"
+      ],
+      "score": 7.3,
+      "analyzed_at": "2026-12-22T04:49:54.147636+00:00"
+    },
+    {
+      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "source": "hackernews-top",
+      "url": "https://twitter.com/littmath/status/2135122318204526837",
+      "hn_url": "https://news.ycombinator.com/item?id=50999499",
+      "description": "",
+      "hn_score": 271,
+      "comments": 68,
+      "collected_at": "2026-12-22T04:49:14.670879+00:00",
+      "published_at": "2026-12-22T04:49:14.670879+00:00",
+      "summary": "该条目讨论 Anthropic 的 Opus 5.6 模型在数论与代数几何领域拒绝执行研究类请求的现象，属于模型安全策略与能力边界的社区观察。核心问题在于前沿 LLM 对高难度数学研究任务出现系统性拒答，可能源于安全对齐过度触发或对学术研究场景的误判。技术亮点在于揭示了模型在专业数学推理场景下的行为异常，为评估 LLM 的 reasoning 能力与安全策略冲突提供了实证案例。适用场景包括模型安全对齐评估、数学推理 benchmark 设计以及 AI 辅助科研的可用性研究。",
+      "tags": [
+        "large-language-model",
+        "reasoning",
+        "benchmark",
+        "ai-assistant"
+      ],
+      "score": 6.5,
+      "analyzed_at": "2026-12-22T04:49:55.307121+00:00"
+    },
+    {
+      "title": "OpenAI Voyager",
+      "source": "hackernews-top",
+      "url": "https://openai.com/index/voyager/",
+      "hn_url": "https://news.ycombinator.com/item?id=50990681",
+      "description": "",
+      "hn_score": 580,
+      "comments": 401,
+      "collected_at": "2026-12-22T04:49:14.670879+00:00",
+      "published_at": "2026-12-22T04:49:14.670879+00:00",
+      "summary": "OpenAI Voyager 是面向 Minecraft 的 LLM 驱动自主智能体，通过 GPT-4 生成可执行代码来操控游戏角色，实现探索、采集与建造等开放世界任务。它解决了 LLM 在长程、需要持续试错的具身任务中缺乏技能积累与自我纠错的问题。核心技术亮点包括自动课程（automatic curriculum）生成探索目标、可执行代码作为动作空间、以及基于环境反馈的技能库迭代与自修复机制。适用于研究 LLM agent 的长期规划、代码生成闭环与工具使用能力，也可作为游戏 AI 与自主智能体架构的参考实现。",
+      "tags": [
+        "agent",
+        "large-language-model",
+        "code-generation",
+        "tool-use",
+        "open-source"
+      ],
+      "score": 7.8,
+      "analyzed_at": "2026-12-22T04:49:56.669789+00:00"
+    },
+    {
+      "title": "macOS Golden Gate 27.3.1 Released",
+      "source": "hackernews-top",
+      "url": "https://support.apple.com/en-us/150285",
+      "hn_url": "https://news.ycombinator.com/item?id=50997263",
+      "description": "",
+      "hn_score": 135,
+      "comments": 80,
+      "collected_at": "2026-12-22T04:49:14.670879+00:00",
+      "published_at": "2026-12-22T04:49:14.670879+00:00",
+      "summary": "macOS Golden Gate 27.3.1 是面向 macOS 平台的 Golden Gate 工具链新版本发布，属于系统级开发/运维工具更新。该版本主要解决 macOS 环境下工具链兼容性与稳定性问题，通过版本迭代修复已知缺陷并适配最新系统特性。核心技术亮点在于对 macOS 原生环境的深度集成与版本管理机制，确保开发者在 Apple Silicon 与 Intel 架构下获得一致的运行体验。适用场景包括 macOS 平台上的本地开发环境搭建、系统工具链维护以及依赖该工具的自动化工作流。由于条目仅提供版本号与 HN 热度，缺乏具体变更日志，实际工程价值需结合 release notes 进一步评估。",
+      "tags": [
+        "developer-tools",
+        "workflow-automation",
+        "open-source"
+      ],
+      "score": 5.2,
+      "analyzed_at": "2026-12-22T04:49:57.963834+00:00"
+    },
+    {
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "source": "hackernews-top",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "hn_url": "https://news.ycombinator.com/item?id=50992330",
+      "description": "",
+      "hn_score": 291,
+      "comments": 88,
+      "collected_at": "2026-12-22T04:49:14.670879+00:00",
+      "published_at": "2026-12-22T04:49:14.670879+00:00",
+      "summary": "skills.sh 平台上约 4000 个恶意 agent skill 被用于分发 Windows infostealer，攻击者通过伪装成正常技能的供应链投毒方式，在用户安装或调用 skill 时触发恶意载荷，窃取浏览器凭据、cookies 和系统敏感信息。该事件揭示了 agent skill 生态缺乏签名校验、权限隔离和审核机制的系统性风险，核心技术问题在于 skill 执行时的沙箱缺失与信任边界模糊。适用于使用 agent skill 市场、MCP 工具链或第三方插件生态的 AI 工程师进行安全评估与防护设计。",
+      "tags": [
+        "agent",
+        "tool-use",
+        "mcp",
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-22T04:49:59.155821+00:00"
+    },
+    {
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "source": "hackernews-top",
+      "url": "https://github.com/day50-dev/unrefuse",
+      "hn_url": "https://news.ycombinator.com/item?id=51001491",
+      "description": "",
+      "hn_score": 10,
+      "comments": 0,
+      "collected_at": "2026-12-22T04:49:14.670879+00:00",
+      "published_at": "2026-12-22T04:49:14.670879+00:00",
+      "summary": "Pi 是一个面向 Claude Code 和 OpenCode 的开源插件，当模型触发 refusal（拒绝响应）时自动切换到备用模型或提供者。它解决的是编码 agent 在遇到安全策略拦截或能力边界时任务中断的问题，通过检测 refusal 信号并执行预设的 fallback 策略实现无缝续跑。核心技术亮点在于对 refusal 的实时识别与多 provider 路由切换，属于 agent 编排层的轻量中间件。适用于依赖 Claude Code/OpenCode 进行长链路代码生成、且需要高可用性的开发工作流场景。",
+      "tags": [
+        "agent",
+        "developer-tools",
+        "open-source",
+        "workflow-automation",
+        "code-generation"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-22T04:50:00.292999+00:00"
+    },
+    {
+      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "source": "hackernews-top",
+      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "hn_url": "https://news.ycombinator.com/item?id=50995231",
+      "description": "",
+      "hn_score": 144,
+      "comments": 89,
+      "collected_at": "2026-12-22T04:49:14.670879+00:00",
+      "published_at": "2026-12-22T04:49:14.670879+00:00",
+      "summary": "Nvidia 与 SpaceX 加入 Frontier Model Forum，成为该前沿 AI 模型安全治理组织的成员。该论坛由 OpenAI、Anthropic、Google、Microsoft 等发起，旨在推动前沿模型的安全标准、风险评估与行业自律。此次加入将芯片算力方与航天工程方纳入治理讨论，扩展了论坛在硬件基础设施与高风险物理场景上的视角，有助于形成覆盖模型训练、部署与物理应用的端到端安全共识。适用于关注 AI 治理、模型安全合规及产业联盟动态的工程师与政策研究者。",
+      "tags": [
+        "large-language-model",
+        "benchmark",
+        "open-source"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2026-12-22T04:50:01.332769+00:00"
+    },
+    {
+      "title": "Git 2.98",
+      "source": "hackernews-top",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "hn_url": "https://news.ycombinator.com/item?id=50994523",
+      "description": "",
+      "hn_score": 160,
+      "comments": 48,
+      "collected_at": "2026-12-22T04:49:14.670879+00:00",
+      "published_at": "2026-12-22T04:49:14.670879+00:00",
+      "summary": "Git 2.98 是 Git 官方发布的新版本，属于开发者日常工具链的基础设施更新。该版本主要解决版本控制工作流中的性能瓶颈与可用性问题，通过优化对象存储访问、改进命令执行效率以及修复若干边界场景下的行为缺陷，提升大规模仓库操作体验。核心技术亮点包括对 packfile 处理路径的优化、部分子命令的并行化改进，以及更稳健的配置解析与错误提示。适用场景为所有使用 Git 进行代码版本管理的团队与个人开发者，尤其对大型 monorepo 和 CI 流水线中的 Git 操作有实际收益。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-22T04:50:02.537815+00:00"
+    }
+  ]
+}

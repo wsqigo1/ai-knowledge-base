@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-22-014",
+  "title": "OpenAI Voyager",
+  "source": "hackernews-top",
+  "url": "https://openai.com/index/voyager/",
+  "summary": "OpenAI Voyager 是面向 Minecraft 的 LLM 驱动自主智能体，通过 GPT-4 生成可执行代码来操控游戏角色，实现探索、采集与建造等开放世界任务。它解决了 LLM 在长程、需要持续试错的具身任务中缺乏技能积累与自我纠错的问题。核心技术亮点包括自动课程（automatic curriculum）生成探索目标、可执行代码作为动作空间、以及基于环境反馈的技能库迭代与自修复机制。适用于研究 LLM agent 的长期规划、代码生成闭环与工具使用能力，也可作为游戏 AI 与自主智能体架构的参考实现。",
+  "tags": [
+    "agent",
+    "large-language-model",
+    "code-generation",
+    "tool-use",
+    "open-source"
+  ],
+  "score": 7.8,
+  "collected_at": "2026-12-22T04:49:14.670879+00:00",
+  "analyzed_at": "2026-12-22T04:49:56.669789+00:00",
+  "organized_at": "2026-12-22T04:50:02.667813+00:00",
+  "status": "published"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-22-005",
+  "title": "Kimi K3.2 Flash",
+  "source": "hackernews-top",
+  "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+  "summary": "Kimi K3.2 Flash 是 Moonshot AI 推出的轻量级大语言模型版本，主打低延迟与高吞吐推理。该模型针对实时交互场景优化，在保持接近旗舰模型推理能力的同时显著降低推理成本与响应时间。核心技术亮点包括精简的模型架构、高效的 KV cache 管理以及面向 agent 和 tool-use 场景的指令遵循优化。适用于需要快速响应的对话式 AI、代码辅助生成、轻量级 agent 工作流等对延迟敏感的生产环境，也适合作为 RAG 管线的生成端组件。",
+  "tags": [
+    "large-language-model",
+    "reasoning",
+    "tool-use",
+    "ai-assistant"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-22T04:49:14.670879+00:00",
+  "analyzed_at": "2026-12-22T04:49:41.286359+00:00",
+  "organized_at": "2026-12-22T04:50:02.667813+00:00",
+  "status": "published"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-22-015",
+  "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+  "source": "hackernews-top",
+  "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+  "summary": "skills.sh 平台上约 4000 个恶意 agent skill 被用于分发 Windows infostealer，攻击者通过伪装成正常技能的供应链投毒方式，在用户安装或调用 skill 时触发恶意载荷，窃取浏览器凭据、cookies 和系统敏感信息。该事件揭示了 agent skill 生态缺乏签名校验、权限隔离和审核机制的系统性风险，核心技术问题在于 skill 执行时的沙箱缺失与信任边界模糊。适用于使用 agent skill 市场、MCP 工具链或第三方插件生态的 AI 工程师进行安全评估与防护设计。",
+  "tags": [
+    "agent",
+    "tool-use",
+    "mcp",
+    "open-source",
+    "developer-tools"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-22T04:49:14.670879+00:00",
+  "analyzed_at": "2026-12-22T04:49:59.155821+00:00",
+  "organized_at": "2026-12-22T04:50:02.667813+00:00",
+  "status": "published"
+}

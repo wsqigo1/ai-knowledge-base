@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-22-009",
+  "title": "Apple Container (2025)",
+  "source": "hackernews-top",
+  "url": "https://github.com/apple/container",
+  "summary": "Apple 在 macOS 上推出的原生容器运行时工具，旨在为 Apple Silicon 提供轻量级、低开销的 Linux 容器执行环境。它解决的是 macOS 上依赖 Docker Desktop 或虚拟机运行容器时资源占用高、启动慢的问题。核心技术亮点包括基于 Virtualization.framework 的轻量虚拟机隔离、原生 ARM64 支持、与 macOS 系统深度集成以及命令行友好的操作接口。适用于本地开发、CI/CD 流水线中的容器化构建与测试，以及需要在 Mac 上高效运行 Linux 工作负载的 AI 工程场景。",
+  "tags": [
+    "developer-tools",
+    "open-source",
+    "workflow-automation"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-22T04:49:14.670879+00:00",
+  "analyzed_at": "2026-12-22T04:49:49.361456+00:00",
+  "organized_at": "2026-12-22T04:50:02.667813+00:00",
+  "status": "published"
+}

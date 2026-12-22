@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-22-002",
+  "title": "MiG-NJU/MiniSkydive",
+  "source": "github-trending",
+  "url": "https://github.com/MiG-NJU/MiniSkydive",
+  "summary": "MiniSkydive 是面向实时 Computer Use 与交互场景的开源全双工（Full-Duplex）Agent 框架，旨在解决传统 Agent 只能“听—想—说”串行轮转、无法在持续音视频流中即时响应的交互延迟问题。核心亮点在于将流式感知、并发推理与实时动作输出解耦，支持边接收屏幕/语音输入边生成响应，并保持对 GUI 操作的连续控制。项目以 Python 实现，提供可复现的 Agent 编排与评测入口，适合实时桌面自动化、语音驱动的 GUI 助手、在线客服与远程协作等需要低延迟双向交互的工程场景。",
+  "tags": [
+    "agent",
+    "multimodal",
+    "open-source",
+    "tool-use",
+    "ai-assistant"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-22T04:49:14.559338+00:00",
+  "analyzed_at": "2026-12-22T04:49:37.553248+00:00",
+  "organized_at": "2026-12-22T04:50:02.667813+00:00",
+  "status": "published"
+}

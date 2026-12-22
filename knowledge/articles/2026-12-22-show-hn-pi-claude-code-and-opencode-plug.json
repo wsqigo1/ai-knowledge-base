@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-22-016",
+  "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+  "source": "hackernews-top",
+  "url": "https://github.com/day50-dev/unrefuse",
+  "summary": "Pi 是一个面向 Claude Code 和 OpenCode 的开源插件，当模型触发 refusal（拒绝响应）时自动切换到备用模型或提供者。它解决的是编码 agent 在遇到安全策略拦截或能力边界时任务中断的问题，通过检测 refusal 信号并执行预设的 fallback 策略实现无缝续跑。核心技术亮点在于对 refusal 的实时识别与多 provider 路由切换，属于 agent 编排层的轻量中间件。适用于依赖 Claude Code/OpenCode 进行长链路代码生成、且需要高可用性的开发工作流场景。",
+  "tags": [
+    "agent",
+    "developer-tools",
+    "open-source",
+    "workflow-automation",
+    "code-generation"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-22T04:49:14.670879+00:00",
+  "analyzed_at": "2026-12-22T04:50:00.292999+00:00",
+  "organized_at": "2026-12-22T04:50:02.667813+00:00",
+  "status": "published"
+}

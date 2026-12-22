@@ -1,7 +1,270 @@
 {
   "updated_at": "2026-05-03T10:00:00Z",
-  "total_count": 3641,
+  "total_count": 3658,
   "entries": [
+    {
+      "id": "kb-2026-12-22-001",
+      "title": "yushu-ing/MacOverseas",
+      "source": "github-trending",
+      "url": "https://github.com/yushu-ing/MacOverseas",
+      "file": "2026-12-22-yushu-ingmacoverseas.json",
+      "tags": [
+        "ai-assistant",
+        "large-language-model",
+        "open-source",
+        "developer-tools",
+        "tool-use"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-22T04:50:02.667813+00:00"
+    },
+    {
+      "id": "kb-2026-12-22-002",
+      "title": "MiG-NJU/MiniSkydive",
+      "source": "github-trending",
+      "url": "https://github.com/MiG-NJU/MiniSkydive",
+      "file": "2026-12-22-mig-njuminiskydive.json",
+      "tags": [
+        "agent",
+        "multimodal",
+        "open-source",
+        "tool-use",
+        "ai-assistant"
+      ],
+      "score": 7.2,
+      "organized_at": "2026-12-22T04:50:02.667813+00:00"
+    },
+    {
+      "id": "kb-2026-12-22-003",
+      "title": "challmy/Sharkode",
+      "source": "github-trending",
+      "url": "https://github.com/challmy/Sharkode",
+      "file": "2026-12-22-challmysharkode.json",
+      "tags": [
+        "developer-tools",
+        "ai-assistant",
+        "workflow-automation",
+        "code-generation",
+        "open-source"
+      ],
+      "score": 7.1,
+      "organized_at": "2026-12-22T04:50:02.667813+00:00"
+    },
+    {
+      "id": "kb-2026-12-22-004",
+      "title": "\"I can't give you that tokenizer\"",
+      "source": "hackernews-top",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "file": "2026-12-22-i-cant-give-you-that-tokenizer.json",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "prompt-engineering",
+        "developer-tools"
+      ],
+      "score": 7.2,
+      "organized_at": "2026-12-22T04:50:02.667813+00:00"
+    },
+    {
+      "id": "kb-2026-12-22-005",
+      "title": "Kimi K3.2 Flash",
+      "source": "hackernews-top",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "file": "2026-12-22-kimi-k32-flash.json",
+      "tags": [
+        "large-language-model",
+        "reasoning",
+        "tool-use",
+        "ai-assistant"
+      ],
+      "score": 7.2,
+      "organized_at": "2026-12-22T04:50:02.667813+00:00"
+    },
+    {
+      "id": "kb-2026-12-22-006",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "source": "hackernews-top",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "file": "2026-12-22-opus-56-and-sonnet-56.json",
+      "tags": [
+        "large-language-model",
+        "reasoning",
+        "code-generation",
+        "agent",
+        "developer-tools"
+      ],
+      "score": 8.2,
+      "organized_at": "2026-12-22T04:50:02.667813+00:00"
+    },
+    {
+      "id": "kb-2026-12-22-007",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "source": "hackernews-top",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "file": "2026-12-22-claude-56-sonnet-and-opus-provided-anthr.json",
+      "tags": [
+        "large-language-model",
+        "ai-assistant",
+        "developer-tools",
+        "benchmark"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-22T04:50:02.667813+00:00"
+    },
+    {
+      "id": "kb-2026-12-22-008",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "source": "hackernews-top",
+      "url": "https://commontraces.org/",
+      "file": "2026-12-22-upload-your-agent-logs-to-accelerate-ope.json",
+      "tags": [
+        "agent",
+        "open-source",
+        "fine-tuning",
+        "benchmark",
+        "tool-use"
+      ],
+      "score": 7.2,
+      "organized_at": "2026-12-22T04:50:02.667813+00:00"
+    },
+    {
+      "id": "kb-2026-12-22-009",
+      "title": "Apple Container (2025)",
+      "source": "hackernews-top",
+      "url": "https://github.com/apple/container",
+      "file": "2026-12-22-apple-container-2025.json",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 7.2,
+      "organized_at": "2026-12-22T04:50:02.667813+00:00"
+    },
+    {
+      "id": "kb-2026-12-22-010",
+      "title": "Google Antigravity on Android and iOS",
+      "source": "hackernews-top",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "file": "2026-12-22-google-antigravity-on-android-and-ios.json",
+      "tags": [
+        "code-generation",
+        "agent",
+        "developer-tools",
+        "ai-assistant",
+        "multimodal"
+      ],
+      "score": 7.2,
+      "organized_at": "2026-12-22T04:50:02.667813+00:00"
+    },
+    {
+      "id": "kb-2026-12-22-011",
+      "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
+      "source": "hackernews-top",
+      "url": "https://github.com/vjeux/slean",
+      "file": "2026-12-22-slean-a-faster-drop-in-lean-4-toolchain-.json",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "reasoning",
+        "benchmark"
+      ],
+      "score": 6.2,
+      "organized_at": "2026-12-22T04:50:02.667813+00:00"
+    },
+    {
+      "id": "kb-2026-12-22-012",
+      "title": "Vending-Bench 3",
+      "source": "hackernews-top",
+      "url": "https://andonlabs.com/evals/vending-bench-3",
+      "file": "2026-12-22-vending-bench-3.json",
+      "tags": [
+        "benchmark",
+        "agent",
+        "reasoning",
+        "tool-use",
+        "large-language-model"
+      ],
+      "score": 7.3,
+      "organized_at": "2026-12-22T04:50:02.667813+00:00"
+    },
+    {
+      "id": "kb-2026-12-22-013",
+      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "source": "hackernews-top",
+      "url": "https://twitter.com/littmath/status/2135122318204526837",
+      "file": "2026-12-22-opus-56-blocks-any-research-in-number-th.json",
+      "tags": [
+        "large-language-model",
+        "reasoning",
+        "benchmark",
+        "ai-assistant"
+      ],
+      "score": 6.5,
+      "organized_at": "2026-12-22T04:50:02.667813+00:00"
+    },
+    {
+      "id": "kb-2026-12-22-014",
+      "title": "OpenAI Voyager",
+      "source": "hackernews-top",
+      "url": "https://openai.com/index/voyager/",
+      "file": "2026-12-22-openai-voyager.json",
+      "tags": [
+        "agent",
+        "large-language-model",
+        "code-generation",
+        "tool-use",
+        "open-source"
+      ],
+      "score": 7.8,
+      "organized_at": "2026-12-22T04:50:02.667813+00:00"
+    },
+    {
+      "id": "kb-2026-12-22-015",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "source": "hackernews-top",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "file": "2026-12-22-4k-malicious-agent-skills-on-skillssh-de.json",
+      "tags": [
+        "agent",
+        "tool-use",
+        "mcp",
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 7.2,
+      "organized_at": "2026-12-22T04:50:02.667813+00:00"
+    },
+    {
+      "id": "kb-2026-12-22-016",
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "source": "hackernews-top",
+      "url": "https://github.com/day50-dev/unrefuse",
+      "file": "2026-12-22-show-hn-pi-claude-code-and-opencode-plug.json",
+      "tags": [
+        "agent",
+        "developer-tools",
+        "open-source",
+        "workflow-automation",
+        "code-generation"
+      ],
+      "score": 6.2,
+      "organized_at": "2026-12-22T04:50:02.667813+00:00"
+    },
+    {
+      "id": "kb-2026-12-22-017",
+      "title": "Git 2.98",
+      "source": "hackernews-top",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "file": "2026-12-22-git-298.json",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "organized_at": "2026-12-22T04:50:02.667813+00:00"
+    },
     {
       "id": "kb-2026-12-21-001",
       "title": "Sudhendra/pretrain-index",
@@ -54836,5 +55099,5 @@
       "score": 8.2
     }
   ],
-  "last_updated": "2026-12-21T03:04:17.290697+00:00"
+  "last_updated": "2026-12-22T04:50:03.029065+00:00"
 }

@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-22-017",
+  "title": "Git 2.98",
+  "source": "hackernews-top",
+  "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+  "summary": "Git 2.98 是 Git 官方发布的新版本，属于开发者日常工具链的基础设施更新。该版本主要解决版本控制工作流中的性能瓶颈与可用性问题，通过优化对象存储访问、改进命令执行效率以及修复若干边界场景下的行为缺陷，提升大规模仓库操作体验。核心技术亮点包括对 packfile 处理路径的优化、部分子命令的并行化改进，以及更稳健的配置解析与错误提示。适用场景为所有使用 Git 进行代码版本管理的团队与个人开发者，尤其对大型 monorepo 和 CI 流水线中的 Git 操作有实际收益。",
+  "tags": [
+    "developer-tools",
+    "open-source",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-22T04:49:14.670879+00:00",
+  "analyzed_at": "2026-12-22T04:50:02.537815+00:00",
+  "organized_at": "2026-12-22T04:50:02.667813+00:00",
+  "status": "published"
+}

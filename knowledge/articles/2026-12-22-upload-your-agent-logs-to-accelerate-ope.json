@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-22-008",
+  "title": "Upload your agent logs to accelerate open-source LLM research",
+  "source": "hackernews-top",
+  "url": "https://commontraces.org/",
+  "summary": "该条目是面向开源 LLM 研究的 agent 日志众包征集：邀请开发者上传真实 agent 运行日志（工具调用、推理轨迹、失败案例），用于构建训练与评测数据集。它解决的是开源社区缺乏高质量、真实场景 agent 交互数据的问题，这类数据通常被闭源厂商垄断。核心技术亮点在于以真实生产轨迹替代合成数据，可用于 fine-tuning、tool-use 能力评估和 reasoning 基准构建。适用场景包括 agent 框架开发者、LLM 训练数据构建者以及需要真实轨迹做 benchmark 的研究团队。",
+  "tags": [
+    "agent",
+    "open-source",
+    "fine-tuning",
+    "benchmark",
+    "tool-use"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-22T04:49:14.670879+00:00",
+  "analyzed_at": "2026-12-22T04:49:47.072126+00:00",
+  "organized_at": "2026-12-22T04:50:02.667813+00:00",
+  "status": "published"
+}

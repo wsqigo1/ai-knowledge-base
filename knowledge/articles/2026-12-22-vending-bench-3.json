@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-22-012",
+  "title": "Vending-Bench 3",
+  "source": "hackernews-top",
+  "url": "https://andonlabs.com/evals/vending-bench-3",
+  "summary": "Vending-Bench 3 是面向 LLM agent 的评测基准，聚焦自动售货机运营这类长周期、多步骤的商业决策任务。它解决现有 benchmark 难以衡量 agent 在持续交互中管理库存、定价、补货与现金流的能力的问题。核心技术亮点在于构建了可长期运行的环境，要求模型在有限预算下做序列决策，并综合评估收益、库存周转与风险控制。适用于 agent 规划能力研究、tool-use 与多轮决策评估，以及商业模拟类 agent 的对比测试。",
+  "tags": [
+    "benchmark",
+    "agent",
+    "reasoning",
+    "tool-use",
+    "large-language-model"
+  ],
+  "score": 7.3,
+  "collected_at": "2026-12-22T04:49:14.670879+00:00",
+  "analyzed_at": "2026-12-22T04:49:54.147636+00:00",
+  "organized_at": "2026-12-22T04:50:02.667813+00:00",
+  "status": "published"
+}
