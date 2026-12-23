@@ -1,0 +1,393 @@
+{
+  "source": "hackernews-top",
+  "collected_at": "2026-12-23T03:58:26.402711+00:00",
+  "date": "2026-12-23",
+  "count": 20,
+  "items": [
+    {
+      "title": "Starship Caught",
+      "source": "hackernews-top",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "hn_url": "https://news.ycombinator.com/item?id=51012156",
+      "description": "",
+      "hn_score": 1172,
+      "comments": 630,
+      "collected_at": "2026-12-23T03:58:24.018792+00:00",
+      "published_at": "2026-12-23T03:58:24.018792+00:00",
+      "summary": "SpaceX 星舰（Starship）在第五次综合飞行测试中首次实现超重型助推器（Super Heavy）由发射塔机械臂（Mechazilla）空中捕获回收，这是可完全重复使用重型运载火箭的关键里程碑。该技术解决了助推器海上溅落回收后无法快速复用的核心工程难题，通过栅格舵精确制导、发动机多次点火减速与塔臂同步闭合实现厘米级对接。核心技术亮点包括助推器返回轨迹实时控制、热分离环（hot-stage ring）设计以及发射塔捕获机构的力学缓冲系统。适用场景为重型载荷入轨、月球与火星深空任务及高频次低成本发射体系构建。",
+      "tags": [
+        "open-source",
+        "benchmark",
+        "multimodal"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-23T03:58:54.600584+00:00"
+    },
+    {
+      "title": "Tell HN: Upvote interesting stories on /newest",
+      "source": "hackernews-top",
+      "url": "https://news.ycombinator.com/item?id=51008888",
+      "hn_url": "https://news.ycombinator.com/item?id=51008888",
+      "description": "",
+      "hn_score": 588,
+      "comments": 67,
+      "collected_at": "2026-12-23T03:58:24.018792+00:00",
+      "published_at": "2026-12-23T03:58:24.018792+00:00",
+      "summary": "这是 Hacker News 上的一条社区倡议帖，呼吁用户去 /newest 页面给有趣的故事投票，以对抗首页算法偏向高热度内容、导致新提交优质内容曝光不足的问题。帖子本身不涉及技术实现，核心是社区治理与内容分发机制的讨论：HN 的排名依赖 upvote 与时间衰减，/newest 是内容进入主流视野前的唯一入口，主动浏览并投票能改善信息流的多样性。适用场景是 HN 用户、开源社区运营者以及研究社区推荐算法与内容冷启动问题的工程师。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 3.2,
+      "analyzed_at": "2026-12-23T03:58:56.630349+00:00"
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "source": "hackernews-top",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "hn_url": "https://news.ycombinator.com/item?id=51008586",
+      "description": "",
+      "hn_score": 1366,
+      "comments": 273,
+      "collected_at": "2026-12-23T03:58:24.018792+00:00",
+      "published_at": "2026-12-23T03:58:24.018792+00:00",
+      "summary": "Mistral AI 面向科研人员推出的前沿模型访问计划，将旗舰级模型能力开放给学术界与独立研究者。该条目解决科研场景下高性能 LLM 获取门槛高、API 成本受限的问题，核心亮点在于以开放权重或低成本接入方式提供 frontier 级推理与生成能力，并配套科研友好的使用条款。适用于学术研究、科学计算辅助、论文写作与实验设计等需要强推理能力的场景，也适合作为开源模型生态的对照基准。",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "reasoning",
+        "benchmark"
+      ],
+      "score": 7.8,
+      "analyzed_at": "2026-12-23T03:58:57.804273+00:00"
+    },
+    {
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "source": "hackernews-top",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "hn_url": "https://news.ycombinator.com/item?id=51012951",
+      "description": "",
+      "hn_score": 389,
+      "comments": 172,
+      "collected_at": "2026-12-23T03:58:24.018792+00:00",
+      "published_at": "2026-12-23T03:58:24.018792+00:00",
+      "summary": "OpenRouter 推出 Verified ZDR（Zero Data Retention，零数据保留）认证机制，用于标识那些承诺不存储用户请求与响应数据的模型提供商。该功能解决的是开发者在使用多模型路由平台时难以核实各上游供应商数据留存政策的信任问题。核心亮点在于将 ZDR 从口头承诺升级为可验证的认证标签，在路由层面对模型端点进行合规性标注，使调用方能在选型时直接筛选符合数据隐私要求的模型。适用于对数据合规敏感的企业级 LLM 应用、涉及用户隐私数据的 agent 与 RAG 管线，以及需要满足 GDPR 等监管要求的开发场景。",
+      "tags": [
+        "large-language-model",
+        "developer-tools",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-23T03:58:59.209060+00:00"
+    },
+    {
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "source": "hackernews-top",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "hn_url": "https://news.ycombinator.com/item?id=51016411",
+      "description": "",
+      "hn_score": 239,
+      "comments": 26,
+      "collected_at": "2026-12-23T03:58:24.018792+00:00",
+      "published_at": "2026-12-23T03:58:24.018792+00:00",
+      "summary": "Cloudflare 悄然修改其 Responsible AI 页面，删除了此前关于“不会用客户数据训练 LLM”的表述，引发社区对数据隐私承诺可信度的质疑。该条目本身并非技术发布，而是对云服务商 AI 数据使用政策变化的观察，核心问题在于企业将数据托管给第三方 AI 基础设施时，训练数据边界是否清晰、承诺是否可追溯。亮点在于通过页面文本变更揭示政策漂移，提醒工程师在选型时审查 ToS 与数据条款。适用于使用 Cloudflare Workers AI、R2 等服务的团队做合规与风险评估。",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 5.6,
+      "analyzed_at": "2026-12-23T03:59:00.444845+00:00"
+    },
+    {
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "source": "hackernews-top",
+      "url": "https://mistral.ai/pricing/",
+      "hn_url": "https://news.ycombinator.com/item?id=51014479",
+      "description": "",
+      "hn_score": 195,
+      "comments": 44,
+      "collected_at": "2026-12-23T03:58:24.018792+00:00",
+      "published_at": "2026-12-23T03:58:24.018792+00:00",
+      "summary": "Mistral 推出新的 Max-Tier 订阅层级，附带价值约 $1.8k 的 Vibe 使用额度，属于商业定价与产品分层调整而非技术发布。该条目解决的是重度用户在高频调用 Mistral 模型时的成本与配额问题，通过打包大额使用量提供更可预测的支出结构。核心亮点在于将 usage credit 与订阅层级绑定，降低企业或团队规模化调用 API 的边际成本，但缺乏模型能力、推理性能或新功能层面的技术细节。适用场景为已采用 Mistral 模型、需要稳定大额推理配额的中小团队与独立开发者，对评估模型选型或架构设计的工程师参考价值有限。",
+      "tags": [
+        "large-language-model",
+        "developer-tools",
+        "open-source"
+      ],
+      "score": 4.2,
+      "analyzed_at": "2026-12-23T03:59:01.772491+00:00"
+    },
+    {
+      "title": "Clint Eastwood Dead at 96",
+      "source": "hackernews-top",
+      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51017091",
+      "description": "",
+      "hn_score": 295,
+      "comments": 72,
+      "collected_at": "2026-12-23T03:58:24.018792+00:00",
+      "published_at": "2026-12-23T03:58:24.018792+00:00",
+      "summary": "该条目为 Hacker News 首页新闻，报道美国演员克林特·伊斯特伍德（Clint Eastwood）去世，享年 96 岁。内容属于名人讣告类社会新闻，不涉及任何技术方案、工程问题或 AI/LLM 相关议题，无核心技术亮点，也不存在面向 AI 工程师的适用场景。仅因 HN 社区热度（Score 295）进入榜单，对技术研究与工程实践无参考价值。",
+      "tags": [
+        "open-source"
+      ],
+      "score": 1.2,
+      "analyzed_at": "2026-12-23T03:59:02.688779+00:00"
+    },
+    {
+      "title": "New York governor vetoes threat to the open web",
+      "source": "hackernews-top",
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "hn_url": "https://news.ycombinator.com/item?id=50998293",
+      "description": "",
+      "hn_score": 351,
+      "comments": 91,
+      "collected_at": "2026-12-23T03:58:24.018792+00:00",
+      "published_at": "2026-12-23T03:58:24.018792+00:00",
+      "summary": "纽约州州长否决了一项可能威胁开放网络的法案，该法案涉及对在线内容分发和平台责任的监管，若通过可能对开源社区、开发者工具和网络基础设施产生负面影响。否决决定保护了开放网络生态，避免了对互联网服务提供者和内容平台的过度限制。核心亮点在于政策层面对开放网络原则的维护，防止监管过度干预技术社区。适用于关注开源生态、网络中立性和开发者权益的工程师与政策研究者。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 5.2,
+      "analyzed_at": "2026-12-23T03:59:04.337246+00:00"
+    },
+    {
+      "title": "Google got Gemini back to the frontier",
+      "source": "hackernews-top",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "hn_url": "https://news.ycombinator.com/item?id=51012173",
+      "description": "",
+      "hn_score": 297,
+      "comments": 126,
+      "collected_at": "2026-12-23T03:58:24.018792+00:00",
+      "published_at": "2026-12-23T03:58:24.018792+00:00",
+      "summary": "该条目讨论 Google 如何将 Gemini 重新拉回前沿模型行列，核心是 Gemini 系列在推理、多模态与长上下文能力上的迭代，以及 Google 通过模型架构优化、训练数据与后训练策略（如 RLHF、推理增强）缩小与 OpenAI 前沿模型的差距。技术亮点包括 Gemini 2.x 的原生多模态输入输出、更长上下文窗口、以及面向 agent 的工具调用能力。适用场景为需要多模态理解、长文档处理与复杂推理的 AI 应用开发，以及评估前沿模型竞争格局的工程师。",
+      "tags": [
+        "large-language-model",
+        "multimodal",
+        "reasoning",
+        "benchmark",
+        "agent"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-23T03:59:05.568990+00:00"
+    },
+    {
+      "title": "The Blood programming language",
+      "source": "hackernews-top",
+      "url": "https://github.com/anomalyco/blood",
+      "hn_url": "https://news.ycombinator.com/item?id=51013015",
+      "description": "",
+      "hn_score": 373,
+      "comments": 187,
+      "collected_at": "2026-12-23T03:58:24.018792+00:00",
+      "published_at": "2026-12-23T03:58:24.018792+00:00",
+      "summary": "Blood 是一门面向系统级编程的开源编程语言，旨在解决现有语言在性能、安全性与开发效率之间难以兼顾的问题。其核心技术亮点在于采用独特的内存管理模型与编译期检查机制，在保持接近 C 级别性能的同时提供更强的安全保障，并简化了并发与底层资源控制的表达。该语言适合对性能和可靠性要求较高的系统软件开发场景，如操作系统组件、嵌入式程序和高性能服务端基础设施。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "code-generation"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-23T03:59:06.597335+00:00"
+    },
+    {
+      "title": "Linux on Apple Silicon M1-M6",
+      "source": "hackernews-top",
+      "url": "https://aurorasilicon.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=51006486",
+      "description": "",
+      "hn_score": 787,
+      "comments": 655,
+      "collected_at": "2026-12-23T03:58:24.018792+00:00",
+      "published_at": "2026-12-23T03:58:24.018792+00:00",
+      "summary": "该项目致力于在 Apple Silicon（M1 至 M6）芯片上运行 Linux，解决苹果硬件生态封闭、缺乏原生 Linux 支持的问题。核心技术亮点包括对 Apple 专有硬件（如 GPU、神经引擎、统一内存架构）的逆向工程与驱动适配，以及针对 ARM64 架构的内核移植和引导加载优化。适用于需要在 Mac 硬件上部署 Linux 环境的开发者、嵌入式工程师及开源爱好者，可用于本地开发、容器化测试和边缘计算实验。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "benchmark"
+      ],
+      "score": 7.5,
+      "analyzed_at": "2026-12-23T03:59:07.764271+00:00"
+    },
+    {
+      "title": "Ask HN: AI Labs, are there adults in the room?",
+      "source": "hackernews-top",
+      "url": "https://news.ycombinator.com/item?id=51017485",
+      "hn_url": "https://news.ycombinator.com/item?id=51017485",
+      "description": "",
+      "hn_score": 43,
+      "comments": 38,
+      "collected_at": "2026-12-23T03:58:24.018792+00:00",
+      "published_at": "2026-12-23T03:58:24.018792+00:00",
+      "summary": "这是一条 Hacker News 上的 Ask HN 讨论帖，标题质疑 AI Labs 是否还有“成年人在场”，即对当前 AI 实验室在安全治理、产品发布节奏和工程决策上的成熟度提出批评。帖子本身不提供技术方案，而是引发社区对 AI 行业治理、安全对齐与商业化压力之间张力的讨论。核心价值在于反映一线从业者对 AI 实验室决策透明度和责任机制的担忧，适合关注 AI 安全治理、行业伦理和开源社区舆论的工程师阅读，但不含可复用的技术实现细节。",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "reasoning"
+      ],
+      "score": 4.2,
+      "analyzed_at": "2026-12-23T03:59:09.602808+00:00"
+    },
+    {
+      "title": "Ask HN: Best book you read in 2026?",
+      "source": "hackernews-top",
+      "url": "https://news.ycombinator.com/item?id=51008021",
+      "hn_url": "https://news.ycombinator.com/item?id=51008021",
+      "description": "",
+      "hn_score": 263,
+      "comments": 405,
+      "collected_at": "2026-12-23T03:58:24.018792+00:00",
+      "published_at": "2026-12-23T03:58:24.018792+00:00",
+      "summary": "这是 Hacker News 上一条高热度讨论帖，标题为“Ask HN: Best book you read in 2026?”，本质是社区成员分享 2026 年读过的最佳书籍的开放式问答，而非具体技术文章或开源项目。它解决的是工程师在信息过载环境下筛选高质量阅读材料的问题，内容涵盖技术书籍、系统设计、AI 相关读物及非技术类经典。核心亮点在于 HN 社区的高质量评论与多元视角，可从中挖掘 AI 工程师群体关注的阅读趋势与知识盲区。适用场景为个人学习规划、团队读书会选书参考，以及观察技术社区的知识兴趣分布。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "large-language-model"
+      ],
+      "score": 4.5,
+      "analyzed_at": "2026-12-23T03:59:10.845956+00:00"
+    },
+    {
+      "title": "Endometriosis: A cancer-like phenomenon",
+      "source": "hackernews-top",
+      "url": "https://www.intechopen.com/chapters/1241764",
+      "hn_url": "https://news.ycombinator.com/item?id=51006911",
+      "description": "",
+      "hn_score": 512,
+      "comments": 169,
+      "collected_at": "2026-12-23T03:58:24.018792+00:00",
+      "published_at": "2026-12-23T03:58:24.018792+00:00",
+      "summary": "该条目是一篇关于子宫内膜异位症（Endometriosis）的医学研究文章，将其类比为“类癌症现象”，探讨其侵袭性生长、慢性炎症和复发特征与肿瘤生物学的相似性。文章旨在解释为何该疾病难以根治、诊断延迟严重，并借鉴肿瘤学思路提出潜在治疗方向。核心技术亮点在于跨学科视角：将癌症的分子机制（如血管生成、免疫逃逸、细胞迁移）映射到子宫内膜异位症的病理过程。适用场景为医学研究、生物信息学交叉领域及对疾病机制感兴趣的工程师，但与 AI 工程技术栈关联度低。",
+      "tags": [
+        "multimodal",
+        "reasoning",
+        "benchmark"
+      ],
+      "score": 3.2,
+      "analyzed_at": "2026-12-23T03:59:12.200980+00:00"
+    },
+    {
+      "title": "Anthropic's Crypto-Notes",
+      "source": "hackernews-top",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "hn_url": "https://news.ycombinator.com/item?id=51012335",
+      "description": "",
+      "hn_score": 170,
+      "comments": 65,
+      "collected_at": "2026-12-23T03:58:24.018792+00:00",
+      "published_at": "2026-12-23T03:58:24.018792+00:00",
+      "summary": "Anthropic 发布的 Crypto-Notes 是一个面向密码学与安全工程的开源技术笔记集合，聚焦于现代密码学原语、协议实现与安全审计要点。该项目旨在解决工程师在实现加密功能时缺乏系统化、可追溯参考资料的问题，将零散的密码学知识整理为结构化的技术文档。核心技术亮点在于覆盖对称/非对称加密、哈希函数、密钥管理与常见实现陷阱，并强调工程实践中的安全边界与威胁模型分析。适用场景包括安全工程师进行代码审计、开发者实现加密模块时的参考，以及 AI 安全研究者理解密码学基础设施。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "benchmark",
+        "reasoning"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-23T03:59:13.510576+00:00"
+    },
+    {
+      "title": "An update on OpenAI's approach to safety cases",
+      "source": "hackernews-top",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "hn_url": "https://news.ycombinator.com/item?id=51015090",
+      "description": "",
+      "hn_score": 64,
+      "comments": 17,
+      "collected_at": "2026-12-23T03:58:24.018792+00:00",
+      "published_at": "2026-12-23T03:58:24.018792+00:00",
+      "summary": "OpenAI 发布关于其安全案例（safety cases）方法的最新进展，阐述如何为前沿模型建立结构化的安全论证框架。该文旨在解决高风险 AI 系统部署前缺乏可审计、可复现安全证据的问题，核心亮点在于将安全案例方法论（类似航空与核工业的 assurance case）引入 LLM 开发流程，结合威胁建模、红队测试与部署后监控形成闭环论证。适用于关注 AI 安全治理、模型风险评估与合规审计的工程师和研究者，对日常应用开发直接价值有限。",
+      "tags": [
+        "large-language-model",
+        "benchmark",
+        "reasoning"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2026-12-23T03:59:14.661228+00:00"
+    },
+    {
+      "title": "My challenge to everyone making TLA+ model checkers",
+      "source": "hackernews-top",
+      "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+      "hn_url": "https://news.ycombinator.com/item?id=51012902",
+      "description": "",
+      "hn_score": 103,
+      "comments": 11,
+      "collected_at": "2026-12-23T03:58:24.018792+00:00",
+      "published_at": "2026-12-23T03:58:24.018792+00:00",
+      "summary": "这是一篇面向 TLA+ 模型检查器（model checker）开发者的挑战帖，作者提出对现有 TLA+ 模型检查工具在性能、可用性或功能上的改进诉求，并邀请社区回应。TLA+ 是用于形式化验证分布式系统与并发协议的语言，模型检查器负责穷举状态空间以验证不变式与活性属性，但状态爆炸和工具链体验长期是痛点。该帖的核心价值在于汇集了模型检查器实现者的技术讨论与优化思路，涉及状态空间缩减、符号化方法、工具集成等方向。适用于形式化方法研究者、分布式系统工程师以及希望将 TLA+ 引入 CI 流程的团队参考。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "reasoning",
+        "benchmark"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-23T03:59:16.753396+00:00"
+    },
+    {
+      "title": "Bike Around NYC",
+      "source": "hackernews-top",
+      "url": "https://bikenyc.netlify.app/",
+      "hn_url": "https://news.ycombinator.com/item?id=51000559",
+      "description": "",
+      "hn_score": 165,
+      "comments": 49,
+      "collected_at": "2026-12-23T03:58:24.018792+00:00",
+      "published_at": "2026-12-23T03:58:24.018792+00:00",
+      "summary": "Bike Around NYC 是一个展示纽约市自行车骑行路线与城市空间数据的交互式可视化项目，通过地图与轨迹数据呈现骑行路径、街区分布及城市骑行环境。该项目解决的是城市骑行路线规划与空间数据直观探索的问题，帮助用户理解不同区域的骑行可达性与路线选择。核心技术亮点在于地理空间数据的可视化渲染与交互式地图集成，可能涉及轨迹数据处理、地图图层叠加与前端性能优化。适用场景包括城市交通研究、骑行爱好者路线参考、地理信息可视化教学以及开源地图应用开发。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 5.5,
+      "analyzed_at": "2026-12-23T03:59:17.978095+00:00"
+    },
+    {
+      "title": "Ruby 4.1 is the most memory efficient version of Ruby",
+      "source": "hackernews-top",
+      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+      "hn_url": "https://news.ycombinator.com/item?id=50975459",
+      "description": "",
+      "hn_score": 202,
+      "comments": 117,
+      "collected_at": "2026-12-23T03:58:24.018792+00:00",
+      "published_at": "2026-12-23T03:58:24.018792+00:00",
+      "summary": "Ruby 4.1 是 Ruby 语言的最新版本，主打内存效率的显著提升。该版本通过优化对象分配、垃圾回收机制和内部数据结构，降低了运行时内存占用，解决了 Ruby 应用在高并发或长时间运行场景下内存膨胀的问题。核心技术亮点包括更紧凑的对象布局、改进的 GC 策略以及减少临时对象创建。适用于 Web 服务、后台任务处理等对内存敏感的生产环境，尤其适合部署在容器或资源受限环境中的 Ruby 应用。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "benchmark"
+      ],
+      "score": 6.5,
+      "analyzed_at": "2026-12-23T03:59:19.032336+00:00"
+    },
+    {
+      "title": "You probably want to train your own decision model",
+      "source": "hackernews-top",
+      "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+      "hn_url": "https://news.ycombinator.com/item?id=51009503",
+      "description": "",
+      "hn_score": 168,
+      "comments": 38,
+      "collected_at": "2026-12-23T03:58:24.018792+00:00",
+      "published_at": "2026-12-23T03:58:24.018792+00:00",
+      "summary": "该文主张AI工程师应训练自己的决策模型（decision model），而非依赖通用LLM完成所有任务。核心论点是：针对特定业务场景，用自有数据微调小模型做分类、路由、筛选等决策任务，成本更低、延迟更小、可控性更强。技术亮点在于将决策任务从prompt-engineering转向fine-tuning范式，强调数据标注与模型选型的工程权衡，并对比了LLM调用与自训模型在准确率、推理成本和可维护性上的差异。适用于需要高频、低延迟、可审计决策的工程场景，如内容审核、工单路由、推荐排序等。",
+      "tags": [
+        "fine-tuning",
+        "large-language-model",
+        "workflow-automation",
+        "developer-tools"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-23T03:59:21.003266+00:00"
+    }
+  ]
+}

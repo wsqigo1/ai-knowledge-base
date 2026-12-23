@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-23-005",
+  "title": "binkljinokef/rea",
+  "source": "github-trending",
+  "url": "https://github.com/binkljinokef/rea",
+  "summary": "rea 是一个面向逆向工程的开源工具，通过 claude-code、dsh、MCP 和 CLI 集成，将应用行为分析与原生二进制逆向流程自动化。它解决的是逆向工程门槛高、跨平台工具链分散、报告整理耗时的问题，支持 Android、Linux、Windows 和 macOS，并提供一键生成逆向报告的能力。核心技术亮点在于把 LLM agent 能力与逆向工程工作流结合，以 MCP 协议和插件形式接入现有开发环境，降低人工分析成本。适用场景包括安全研究、恶意软件分析、二进制兼容性排查以及需要快速理解闭源应用行为的开发与审计工作。",
+  "tags": [
+    "mcp",
+    "agent",
+    "developer-tools",
+    "open-source",
+    "tool-use"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-23T03:58:23.827153+00:00",
+  "analyzed_at": "2026-12-23T03:58:46.480770+00:00",
+  "organized_at": "2026-12-23T03:59:21.140845+00:00",
+  "status": "published"
+}

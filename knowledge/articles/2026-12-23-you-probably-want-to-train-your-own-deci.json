@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-23-020",
+  "title": "You probably want to train your own decision model",
+  "source": "hackernews-top",
+  "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+  "summary": "该文主张AI工程师应训练自己的决策模型（decision model），而非依赖通用LLM完成所有任务。核心论点是：针对特定业务场景，用自有数据微调小模型做分类、路由、筛选等决策任务，成本更低、延迟更小、可控性更强。技术亮点在于将决策任务从prompt-engineering转向fine-tuning范式，强调数据标注与模型选型的工程权衡，并对比了LLM调用与自训模型在准确率、推理成本和可维护性上的差异。适用于需要高频、低延迟、可审计决策的工程场景，如内容审核、工单路由、推荐排序等。",
+  "tags": [
+    "fine-tuning",
+    "large-language-model",
+    "workflow-automation",
+    "developer-tools"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-23T03:58:24.018792+00:00",
+  "analyzed_at": "2026-12-23T03:59:21.003266+00:00",
+  "organized_at": "2026-12-23T03:59:21.140845+00:00",
+  "status": "published"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-23-009",
+  "title": "biomklfasery/decepticon",
+  "source": "github-trending",
+  "url": "https://github.com/biomklfasery/decepticon",
+  "summary": "decepticon 是一个基于 LangGraph 编排的自主 AI 红队（red-team）agent，面向渗透测试全流程自动化。它把规划、侦察（recon）、漏洞验证与可审计的证据链（evidence chain）串联为可回溯的工作流，解决传统 pentest 中人工编排繁琐、过程难以留痕的问题。核心技术亮点在于用 LangGraph 做多阶段状态机式编排，强调 verification 与 reviewable evidence，而非单纯生成攻击载荷。适用于安全团队做授权范围内的自动化渗透测试、红队演练与漏洞复现验证。",
+  "tags": [
+    "agent",
+    "multi-agent",
+    "workflow-automation",
+    "tool-use",
+    "open-source"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-23T03:58:23.827153+00:00",
+  "analyzed_at": "2026-12-23T03:58:51.050912+00:00",
+  "organized_at": "2026-12-23T03:59:21.140845+00:00",
+  "status": "published"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-23-013",
+  "title": "OpenRouter Introduces \"Verified ZDR\"",
+  "source": "hackernews-top",
+  "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+  "summary": "OpenRouter 推出 Verified ZDR（Zero Data Retention，零数据保留）认证机制，用于标识那些承诺不存储用户请求与响应数据的模型提供商。该功能解决的是开发者在使用多模型路由平台时难以核实各上游供应商数据留存政策的信任问题。核心亮点在于将 ZDR 从口头承诺升级为可验证的认证标签，在路由层面对模型端点进行合规性标注，使调用方能在选型时直接筛选符合数据隐私要求的模型。适用于对数据合规敏感的企业级 LLM 应用、涉及用户隐私数据的 agent 与 RAG 管线，以及需要满足 GDPR 等监管要求的开发场景。",
+  "tags": [
+    "large-language-model",
+    "developer-tools",
+    "open-source",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-23T03:58:24.018792+00:00",
+  "analyzed_at": "2026-12-23T03:58:59.209060+00:00",
+  "organized_at": "2026-12-23T03:59:21.140845+00:00",
+  "status": "published"
+}

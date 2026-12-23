@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-23-019",
+  "title": "Ruby 4.1 is the most memory efficient version of Ruby",
+  "source": "hackernews-top",
+  "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+  "summary": "Ruby 4.1 是 Ruby 语言的最新版本，主打内存效率的显著提升。该版本通过优化对象分配、垃圾回收机制和内部数据结构，降低了运行时内存占用，解决了 Ruby 应用在高并发或长时间运行场景下内存膨胀的问题。核心技术亮点包括更紧凑的对象布局、改进的 GC 策略以及减少临时对象创建。适用于 Web 服务、后台任务处理等对内存敏感的生产环境，尤其适合部署在容器或资源受限环境中的 Ruby 应用。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "benchmark"
+  ],
+  "score": 6.5,
+  "collected_at": "2026-12-23T03:58:24.018792+00:00",
+  "analyzed_at": "2026-12-23T03:59:19.032336+00:00",
+  "organized_at": "2026-12-23T03:59:21.140845+00:00",
+  "status": "published"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-23-001",
+  "title": "qybaihe/skyphone",
+  "source": "github-trending",
+  "url": "https://github.com/qybaihe/skyphone",
+  "summary": "qybaihe/skyphone 是一个单二进制 Rust CLI 工具，通过 adb 连接 Android 设备，将手机屏幕以 WebRTC 实时流式传输到 ChatGPT 的 Skydive 实时 computer-use 引擎，并支持语音或文本指令在手机上实时执行操作。它解决了 AI agent 无法直接操控真实移动设备的问题，把 LLM 的 computer-use 能力延伸到 Android 端。核心技术亮点在于单二进制 Rust 实现、WebRTC 低延迟屏幕流、adb 集成与实时指令执行闭环。适用于移动端自动化测试、语音操控手机、AI 辅助无障碍交互及 agent 工具链集成等场景。",
+  "tags": [
+    "agent",
+    "multimodal",
+    "tool-use",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 7.4,
+  "collected_at": "2026-12-23T03:58:23.827153+00:00",
+  "analyzed_at": "2026-12-23T03:58:37.230693+00:00",
+  "organized_at": "2026-12-23T03:59:21.140845+00:00",
+  "status": "published"
+}

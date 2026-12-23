@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-23-018",
+  "title": "My challenge to everyone making TLA+ model checkers",
+  "source": "hackernews-top",
+  "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+  "summary": "这是一篇面向 TLA+ 模型检查器（model checker）开发者的挑战帖，作者提出对现有 TLA+ 模型检查工具在性能、可用性或功能上的改进诉求，并邀请社区回应。TLA+ 是用于形式化验证分布式系统与并发协议的语言，模型检查器负责穷举状态空间以验证不变式与活性属性，但状态爆炸和工具链体验长期是痛点。该帖的核心价值在于汇集了模型检查器实现者的技术讨论与优化思路，涉及状态空间缩减、符号化方法、工具集成等方向。适用于形式化方法研究者、分布式系统工程师以及希望将 TLA+ 引入 CI 流程的团队参考。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "reasoning",
+    "benchmark"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-23T03:58:24.018792+00:00",
+  "analyzed_at": "2026-12-23T03:59:16.753396+00:00",
+  "organized_at": "2026-12-23T03:59:21.140845+00:00",
+  "status": "published"
+}
