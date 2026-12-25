@@ -1,0 +1,390 @@
+{
+  "source": "hackernews-top",
+  "collected_at": "2026-12-25T03:49:30.038885+00:00",
+  "date": "2026-12-25",
+  "count": 20,
+  "items": [
+    {
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "source": "hackernews-top",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "hn_url": "https://news.ycombinator.com/item?id=51027595",
+      "description": "",
+      "hn_score": 1177,
+      "comments": 408,
+      "collected_at": "2026-12-25T03:49:27.762479+00:00",
+      "published_at": "2026-12-25T03:49:27.762479+00:00",
+      "summary": "开源 AI 支持者正在华盛顿组建政治游说力量，以应对监管立法对开源模型发展的潜在限制。该条目讨论的是开源 AI 社区如何通过组织化行动影响政策制定，解决开源模型在版权、安全审查和出口管制等法规下面临的合规不确定性。核心亮点在于将技术社区的政治参与机制化，而非具体技术方案。适用场景为关注 AI 政策合规、开源生态治理及监管风险的工程师与项目维护者。",
+      "tags": [
+        "open-source",
+        "large-language-model",
+        "benchmark"
+      ],
+      "score": 5.2,
+      "analyzed_at": "2026-12-25T03:49:56.964061+00:00"
+    },
+    {
+      "title": "Getting Started with Open Models",
+      "source": "hackernews-top",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "hn_url": "https://news.ycombinator.com/item?id=50991550",
+      "description": "",
+      "hn_score": 807,
+      "comments": 112,
+      "collected_at": "2026-12-25T03:49:27.762479+00:00",
+      "published_at": "2026-12-25T03:49:27.762479+00:00",
+      "summary": "这是一篇面向开发者的 Open Models 入门指南，系统梳理了当前主流开源大模型（如 Llama、Mistral、Qwen 等）的选型逻辑与部署路径。它解决的核心问题是：工程师在面对众多开源模型时，缺乏从硬件约束、推理框架到量化方案的系统性决策依据。技术亮点在于覆盖了本地推理工具链（llama.cpp、vLLM、Ollama）、量化与显存估算方法，以及 fine-tuning 与 RAG 的接入方式。适合希望自托管模型、构建私有 AI 应用或评估开源替代闭源 API 的团队参考。",
+      "tags": [
+        "open-source",
+        "large-language-model",
+        "fine-tuning",
+        "developer-tools",
+        "rag"
+      ],
+      "score": 7.8,
+      "analyzed_at": "2026-12-25T03:49:58.224490+00:00"
+    },
+    {
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "source": "hackernews-top",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "hn_url": "https://news.ycombinator.com/item?id=51041924",
+      "description": "",
+      "hn_score": 379,
+      "comments": 99,
+      "collected_at": "2026-12-25T03:49:27.762479+00:00",
+      "published_at": "2026-12-25T03:49:27.762479+00:00",
+      "summary": "该条目披露了上游 anacron 项目自 2025 年 12 月起被植入后门的安全事件，属于开源供应链攻击案例。anacron 是类 Unix 系统中用于执行周期性任务的守护进程，常被 cron 替代或补充使用，后门一旦进入发行版将影响大量服务器。核心技术关注点在于攻击者如何通过上游仓库提交、维护者账号或构建流程注入恶意代码，以及下游发行版打包与签名校验环节的检测盲区。该事件对依赖开源组件的 AI 基础设施与容器镜像构建流程具有直接警示意义，适用于供应链安全审计、SBOM 管理、CI/CD 完整性校验等场景。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-25T03:49:59.556616+00:00"
+    },
+    {
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "source": "hackernews-top",
+      "url": "https://calif.io/research/airdrop",
+      "hn_url": "https://news.ycombinator.com/item?id=51043148",
+      "description": "",
+      "hn_score": 183,
+      "comments": 58,
+      "collected_at": "2026-12-25T03:49:27.762479+00:00",
+      "published_at": "2026-12-25T03:49:27.762479+00:00",
+      "summary": "这是一篇关于 Apple AirDrop 协议安全漏洞的研究文章，展示了如何利用一个 TLS 实现缺陷构建完整的 0-click 攻击链，即在用户无需任何交互的情况下完成攻击。该研究解决的核心问题是揭示 AirDrop 在 TLS 握手与证书验证环节中的逻辑缺陷，并证明其可被远程利用。技术亮点在于将 TLS 层面的 bug 与 AirDrop 的发现、配对机制串联成端到端利用链，体现了协议分析与漏洞利用工程的高水准。此类内容适用于安全研究员、协议实现审计人员以及关注 Apple 生态安全性的工程师参考。",
+      "tags": [
+        "security",
+        "tls",
+        "airdrop",
+        "vulnerability-research",
+        "apple"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-25T03:50:00.845424+00:00"
+    },
+    {
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "source": "hackernews-top",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "hn_url": "https://news.ycombinator.com/item?id=51039008",
+      "description": "",
+      "hn_score": 446,
+      "comments": 211,
+      "collected_at": "2026-12-25T03:49:27.762479+00:00",
+      "published_at": "2026-12-25T03:49:27.762479+00:00",
+      "summary": "该项目展示了在 Arm 架构上构建 Hackintosh 并实现 AMD RDNA3 GPU 的 Metal 驱动，解决了 Apple Silicon 之外 Arm 平台缺乏 macOS 图形加速支持的问题。核心技术亮点在于为 RDNA3 系列 GPU 编写 Metal 驱动，使 macOS 能在非官方 Arm 硬件上调用 AMD 显卡进行图形渲染与计算。适用场景包括 Hackintosh 爱好者、Arm 平台 macOS 移植研究以及需要 Metal 加速的跨平台图形开发。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "multimodal"
+      ],
+      "score": 6.5,
+      "analyzed_at": "2026-12-25T03:50:01.925501+00:00"
+    },
+    {
+      "title": "Tell HN: Merry Christmas",
+      "source": "hackernews-top",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "hn_url": "https://news.ycombinator.com/item?id=51039205",
+      "description": "",
+      "hn_score": 995,
+      "comments": 322,
+      "collected_at": "2026-12-25T03:49:27.762479+00:00",
+      "published_at": "2026-12-25T03:49:27.762479+00:00",
+      "summary": "这是 Hacker News 上一条标题为“Tell HN: Merry Christmas”的节日问候帖，内容本身不包含任何技术信息、代码、论文或工具。该帖获得 995 分的高热度，反映的是 HN 社区在圣诞节期间的集体互动与情感共鸣，而非技术讨论。从 AI 工程师视角看，它不解决任何工程问题，没有核心技术亮点，也不适用于任何开发或研究场景。唯一可提取的信号是 HN 社区活跃度与节日氛围，对技术选型、模型评估或工程实践无参考价值。",
+      "tags": [
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 1.2,
+      "analyzed_at": "2026-12-25T03:50:03.056865+00:00"
+    },
+    {
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "source": "hackernews-top",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "hn_url": "https://news.ycombinator.com/item?id=51036098",
+      "description": "",
+      "hn_score": 712,
+      "comments": 1034,
+      "collected_at": "2026-12-25T03:49:27.762479+00:00",
+      "published_at": "2026-12-25T03:49:27.762479+00:00",
+      "summary": "荷兰法院裁定 Meta 必须停止在荷兰销售 Ray-Ban 智能眼镜，原因是该设备内置摄像头与语音助手可能构成对第三方隐私的持续侵犯，且缺乏充分的合规告知与数据保护措施。该判决针对的是可穿戴 AI 设备在公共空间采集音视频数据的法律边界问题，核心争议在于 multimodal 感知能力与 GDPR 隐私合规之间的冲突。技术层面涉及设备端摄像头、麦克风与云端 AI 助手的联动架构，以及数据最小化和用户同意机制的设计缺陷。对 AI 工程师而言，该案例提示在开发具备环境感知能力的 wearable AI 产品时，需将隐私合规作为系统架构的一等约束，适用于智能眼镜、随身 AI 助手等边缘感知设备的合规评估与产品设计。",
+      "tags": [
+        "multimodal",
+        "ai-assistant",
+        "open-source"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2026-12-25T03:50:04.739098+00:00"
+    },
+    {
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "source": "hackernews-top",
+      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "hn_url": "https://news.ycombinator.com/item?id=51030842",
+      "description": "",
+      "hn_score": 199,
+      "comments": 364,
+      "collected_at": "2026-12-25T03:49:27.762479+00:00",
+      "published_at": "2026-12-25T03:49:27.762479+00:00",
+      "summary": "该条目是一篇哲学/认知科学讨论文章，探讨“意识的难问题”（the hard problem of consciousness）为何无法与任何可测量的物理或行为指标相关联。文章核心论点是：主观体验（qualia）与神经活动、行为输出之间不存在可验证的对应关系，因此该问题在科学方法论上难以被实证检验。技术亮点在于对意识研究中的可证伪性、第一人称报告与第三人称测量之间的鸿沟进行了概念性剖析。适用场景为AI研究者思考机器意识、主观体验建模及LLM是否具备“理解”等哲学边界问题时的参考，但不涉及具体工程实现。",
+      "tags": [
+        "reasoning",
+        "benchmark"
+      ],
+      "score": 4.2,
+      "analyzed_at": "2026-12-25T03:50:06.233769+00:00"
+    },
+    {
+      "title": "Roc is sans-io",
+      "source": "hackernews-top",
+      "url": "https://arjunbajaj.com/roc-is-sans-io/",
+      "hn_url": "https://news.ycombinator.com/item?id=51042528",
+      "description": "",
+      "hn_score": 108,
+      "comments": 15,
+      "collected_at": "2026-12-25T03:49:27.762479+00:00",
+      "published_at": "2026-12-25T03:49:27.762479+00:00",
+      "summary": "Roc 编程语言采用 sans-io 设计理念，将 I/O 操作与核心逻辑解耦，使语言运行时本身不直接执行 I/O，而是通过外部宿主环境提供。这解决了纯函数式语言在系统编程中难以兼顾可测试性与平台适配的问题。核心技术亮点在于将效果系统与 I/O 边界分离，使 Roc 代码可在不同运行时（如 WebAssembly、原生）间移植，并简化单元测试与模拟。适用场景包括跨平台应用开发、嵌入式与 WASM 目标，以及对确定性和可测试性要求高的系统编程。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-25T03:50:07.490340+00:00"
+    },
+    {
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "source": "hackernews-top",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "hn_url": "https://news.ycombinator.com/item?id=51040075",
+      "description": "",
+      "hn_score": 212,
+      "comments": 97,
+      "collected_at": "2026-12-25T03:49:27.762479+00:00",
+      "published_at": "2026-12-25T03:49:27.762479+00:00",
+      "summary": "这是 Hacker News 上的一篇历史调查类文章，讨论美国中央情报局（CIA）在墨西哥城的站点与肯尼迪遇刺案最后一批解密档案之间的关系。文章梳理了 CIA 墨西哥城站点的情报活动、与刺杀案调查相关的档案线索，以及近期解密文件中仍被遮蔽或尚未公开的内容。它不涉及 AI/LLM 技术，核心价值在于历史档案研究与情报史分析，适合对肯尼迪遇刺案、CIA 历史和解密档案感兴趣的读者，对 AI 工程师的日常技术工作没有直接帮助。",
+      "tags": [
+        "open-source",
+        "benchmark"
+      ],
+      "score": 2.5,
+      "analyzed_at": "2026-12-25T03:50:08.838229+00:00"
+    },
+    {
+      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+      "source": "hackernews-top",
+      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51028723",
+      "description": "",
+      "hn_score": 142,
+      "comments": 76,
+      "collected_at": "2026-12-25T03:49:27.762479+00:00",
+      "published_at": "2026-12-25T03:49:27.762479+00:00",
+      "summary": "这是一篇关于墨西哥城下水道疏通工人的特写报道，讲述一位数十年如一日从事下水道清淤工作的老工人，以及为何无人愿意接替他的岗位。文章通过个体故事揭示城市基础设施维护中的人力短缺、职业尊严与社会认知问题，核心亮点在于以叙事方式呈现城市治理中被忽视的底层劳动，而非技术方案。该内容不涉及 AI/LLM 技术，对 AI 工程师的直接技术参考价值有限，更适合作为社会议题或城市基础设施管理讨论的素材。",
+      "tags": [
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 2.5,
+      "analyzed_at": "2026-12-25T03:50:10.066148+00:00"
+    },
+    {
+      "title": "Show HN: Say Sans – see how English sounds",
+      "source": "hackernews-top",
+      "url": "https://adam.am/saysans/",
+      "hn_url": "https://news.ycombinator.com/item?id=51028540",
+      "description": "",
+      "hn_score": 186,
+      "comments": 95,
+      "collected_at": "2026-12-25T03:49:27.762479+00:00",
+      "published_at": "2026-12-25T03:49:27.762479+00:00",
+      "summary": "Say Sans 是一个将英文文本可视化发音的 Web 工具，用户输入句子即可看到每个单词的音标与发音分解，帮助理解英语实际读音。它解决的是英语学习者难以从拼写推断发音、音标查询分散的问题，将整句发音信息集中呈现。核心技术亮点在于前端文本处理与音素映射，可能结合词典或 TTS 数据生成逐词音标，实现轻量级交互。适用场景包括英语学习辅助、发音教学演示、语言类产品原型参考，对 AI 工程师而言可借鉴其文本规范化与音素对齐思路，但本身与 LLM 技术栈关联较弱。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "multimodal"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2026-12-25T03:50:11.382816+00:00"
+    },
+    {
+      "title": "Shellvetica",
+      "source": "hackernews-top",
+      "url": "https://eieio.games/shellvetica/",
+      "hn_url": "https://news.ycombinator.com/item?id=51025885",
+      "description": "",
+      "hn_score": 1352,
+      "comments": 165,
+      "collected_at": "2026-12-25T03:49:27.762479+00:00",
+      "published_at": "2026-12-25T03:49:27.762479+00:00",
+      "summary": "Shellvetica 是一个在终端中渲染 Helvetica 字体的开源工具，通过将字体轮廓转换为 ASCII/Unicode 字符画，实现终端内的高质量文本排版。它解决了终端环境缺乏字体渲染能力、纯文本输出视觉层次单一的问题。核心技术亮点在于字体轮廓的栅格化与字符映射算法，能在有限字符集内还原字形细节，并支持自定义字号与样式。适用场景包括 CLI 工具的美化输出、终端仪表盘、日志高亮以及开发者工具的交互界面增强。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-25T03:50:12.637932+00:00"
+    },
+    {
+      "title": "An Ode to Header Files (2025)",
+      "source": "hackernews-top",
+      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51041097",
+      "description": "",
+      "hn_score": 115,
+      "comments": 85,
+      "collected_at": "2026-12-25T03:49:27.762479+00:00",
+      "published_at": "2026-12-25T03:49:27.762479+00:00",
+      "summary": "这是一篇关于 C/C++ 头文件（header files）设计哲学的评论文章，探讨头文件机制在模块化、编译依赖管理和接口契约表达上的价值。文章针对现代语言（如 Rust modules、C++20 modules）试图取代传统 #include 模式的趋势，重新审视头文件作为显式接口声明的优势与代价。核心技术亮点在于对编译期依赖图、前置声明（forward declaration）、include guard 与 ODR 等机制的工程权衡分析，并讨论头文件对构建系统与增量编译的影响。适用场景为 C/C++ 系统编程、构建工具链设计与大型代码库架构决策。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "code-generation"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2026-12-25T03:50:13.982283+00:00"
+    },
+    {
+      "title": "I spent three months investigating Pangram's false positives",
+      "source": "hackernews-top",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "hn_url": "https://news.ycombinator.com/item?id=51023662",
+      "description": "",
+      "hn_score": 109,
+      "comments": 57,
+      "collected_at": "2026-12-25T03:49:27.762479+00:00",
+      "published_at": "2026-12-25T03:49:27.762479+00:00",
+      "summary": "这是一篇针对 AI 文本检测工具 Pangram 的误报问题进行的为期三个月的系统性调查。Pangram 用于判断文本是否由 LLM 生成，但作者发现其存在大量 false positives，即把人类撰写的文本误判为 AI 生成。文章通过构造对照样本、分析检测器输出分布和边界案例，揭示了基于 perplexity 与分类器打分的检测方法在特定文体、非母语写作和编辑痕迹上的脆弱性。核心亮点在于提供了可复现的误报案例集与归因分析，而非简单抱怨。该内容适用于使用 AI 检测工具做学术诚信审查、内容审核或招聘筛选的工程师与产品团队，帮助其评估检测结果的可靠性并设计人工复核流程。",
+      "tags": [
+        "benchmark",
+        "large-language-model",
+        "developer-tools",
+        "reasoning"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-25T03:50:15.413816+00:00"
+    },
+    {
+      "title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "source": "hackernews-top",
+      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+      "hn_url": "https://news.ycombinator.com/item?id=51032936",
+      "description": "",
+      "hn_score": 133,
+      "comments": 60,
+      "collected_at": "2026-12-25T03:49:27.762479+00:00",
+      "published_at": "2026-12-25T03:49:27.762479+00:00",
+      "summary": "IBM 大型机（z/Architecture）架构与运行机制深度解析，涵盖 z/OS 操作系统、LPAR 分区、PR/SM 虚拟化、I/O 子系统（Channel Subsystem）及 RAS（可靠性、可用性、可服务性）设计。文章解释了大型机为何在金融、保险、航空等关键业务中持续存活：单机可承载数千并发事务、硬件级容错与热插拔、以及数十年的向后兼容性。核心技术亮点包括硬件辅助虚拟化、集中式 I/O 通道架构和 EAL5+ 安全认证。适用于对高可靠企业级计算、遗留系统现代化和虚拟化架构感兴趣的工程师。",
+      "tags": [
+        "developer-tools",
+        "workflow-automation",
+        "open-source"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2026-12-25T03:50:17.106214+00:00"
+    },
+    {
+      "title": "I built a live commentator for my kids' table hockey game",
+      "source": "hackernews-top",
+      "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+      "hn_url": "https://news.ycombinator.com/item?id=51035762",
+      "description": "",
+      "hn_score": 113,
+      "comments": 19,
+      "collected_at": "2026-12-25T03:49:27.762479+00:00",
+      "published_at": "2026-12-25T03:49:27.762479+00:00",
+      "summary": "这是一个为儿童桌上冰球游戏构建的实时解说系统，通过摄像头捕捉游戏画面并自动生成语音解说。它解决了家庭娱乐场景中缺乏专业解说氛围的问题，让普通桌游获得类似体育直播的体验。核心技术亮点在于结合计算机视觉进行实时物体追踪与事件检测，并利用LLM生成自然语言解说词，再通过TTS输出语音，形成端到端的实时解说流水线。适用场景包括家庭娱乐增强、小型体育赛事自动化解说、互动玩具开发等，展示了多模态AI在低门槛消费级场景中的创意应用。",
+      "tags": [
+        "multimodal",
+        "large-language-model",
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-25T03:50:18.520980+00:00"
+    },
+    {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "source": "hackernews-top",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "hn_url": "https://news.ycombinator.com/item?id=51036170",
+      "description": "",
+      "hn_score": 1117,
+      "comments": 682,
+      "collected_at": "2026-12-25T03:49:27.762479+00:00",
+      "published_at": "2026-12-25T03:49:27.762479+00:00",
+      "summary": "Nvidia CEO Jensen Huang 宣布 Nvidia 将转型为前沿 AI 模型公司，不再仅定位为 GPU 硬件供应商。此举旨在通过自研 frontier model 强化其在 AI 全栈生态中的话语权，应对云厂商自研芯片与模型公司的双重竞争。核心技术亮点在于 Nvidia 可依托自有算力基础设施与 CUDA 生态进行大规模模型训练与推理优化，形成硬件-模型协同设计优势。适用场景包括企业级 AI 基础设施规划、模型训练与推理成本评估，以及对 AI 产业链垂直整合趋势的研判。",
+      "tags": [
+        "large-language-model",
+        "benchmark",
+        "reasoning",
+        "developer-tools"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-25T03:50:19.711897+00:00"
+    },
+    {
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "source": "hackernews-top",
+      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "hn_url": "https://news.ycombinator.com/item?id=51035653",
+      "description": "",
+      "hn_score": 230,
+      "comments": 102,
+      "collected_at": "2026-12-25T03:49:27.762479+00:00",
+      "published_at": "2026-12-25T03:49:27.762479+00:00",
+      "summary": "该技术是一种基于微量血液样本的快速诊断平台，可在约一小时内同时检测四种致命疾病（如败血症、疟疾等），解决传统实验室检测耗时长、样本量大、依赖专业设备的问题。核心技术亮点在于微流控芯片与多重生物标志物检测的结合，实现低样本量下的高灵敏度并行分析。适用场景包括急诊分诊、资源匮乏地区的现场筛查以及床旁检测（POCT）。",
+      "tags": [
+        "multimodal",
+        "benchmark",
+        "developer-tools"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-25T03:50:20.672680+00:00"
+    },
+    {
+      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "source": "hackernews-top",
+      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+      "hn_url": "https://news.ycombinator.com/item?id=51043296",
+      "description": "",
+      "hn_score": 201,
+      "comments": 61,
+      "collected_at": "2026-12-25T03:49:27.762479+00:00",
+      "published_at": "2026-12-25T03:49:27.762479+00:00",
+      "summary": "该条目是 Hacker News 上的一篇调查报道，揭露 Amazon 仓库中怀孕员工被要求从事搬运、举升等重体力劳动，涉嫌违反职业安全法规。内容聚焦劳工权益与企业合规问题，不涉及任何 AI/LLM 技术方案或工程实践。核心信息来自调查取证与内部记录，属于社会议题而非技术条目。对 AI 工程师无直接技术参考价值，仅可作为企业伦理与合规风险的案例素材。",
+      "tags": [
+        "open-source",
+        "benchmark"
+      ],
+      "score": 2.1,
+      "analyzed_at": "2026-12-25T03:50:21.788410+00:00"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-25-004",
+  "title": "thom-heinrich/piratecontextprotocol",
+  "source": "github-trending",
+  "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+  "summary": "PCP（Pirate Context Protocol）是一个基于超媒体链接的 LLM 工具接入协议，核心思路是让 AI agent 通过打开 URL 来调用外部能力，无需 plugin、SDK 或厂商审批。它利用 GET 请求承载指令（作者自嘲为 evil），因为打开链接几乎是所有 agent 都具备的原生能力，从而绕开工具注册与集成门槛。技术上属于 hypermedia 驱动的 capability-urls 方案，强调 agent-to-agent 与去中心化能力发现。适用于希望以最小侵入方式将自有服务暴露给任意 LLM agent 的开发者，以及探索无插件工具调用范式的实验场景。",
+  "tags": [
+    "agent",
+    "tool-use",
+    "large-language-model",
+    "open-source",
+    "multi-agent"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-25T03:49:27.629498+00:00",
+  "analyzed_at": "2026-12-25T03:49:40.244603+00:00",
+  "organized_at": "2026-12-25T03:50:21.877219+00:00",
+  "status": "published"
+}

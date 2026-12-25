@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-25-016",
+  "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+  "source": "hackernews-top",
+  "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+  "summary": "该项目展示了在 Arm 架构上构建 Hackintosh 并实现 AMD RDNA3 GPU 的 Metal 驱动，解决了 Apple Silicon 之外 Arm 平台缺乏 macOS 图形加速支持的问题。核心技术亮点在于为 RDNA3 系列 GPU 编写 Metal 驱动，使 macOS 能在非官方 Arm 硬件上调用 AMD 显卡进行图形渲染与计算。适用场景包括 Hackintosh 爱好者、Arm 平台 macOS 移植研究以及需要 Metal 加速的跨平台图形开发。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "multimodal"
+  ],
+  "score": 6.5,
+  "collected_at": "2026-12-25T03:49:27.762479+00:00",
+  "analyzed_at": "2026-12-25T03:50:01.925501+00:00",
+  "organized_at": "2026-12-25T03:50:21.877219+00:00",
+  "status": "published"
+}

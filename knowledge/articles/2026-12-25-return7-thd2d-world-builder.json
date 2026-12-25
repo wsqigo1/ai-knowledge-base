@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-25-007",
+  "title": "Return7-T/hd2d-world-builder",
+  "source": "github-trending",
+  "url": "https://github.com/Return7-T/hd2d-world-builder",
+  "summary": "Return7-T/hd2d-world-builder 是一个基于 JavaScript 的开源工具，可将一句自然语言描述转化为可通行的 HD-2D 游戏地图。它解决的是游戏关卡原型制作中布局设计、通行性验证与美术资产生产割裂的问题：先用 AI 生成并比较多种布局方案，再以白模试走验证角色通行与镜头效果，随后自动制作模型与贴图。核心技术亮点在于把 LLM 驱动的布局生成、可通行性检查与资产生成串成闭环工作流，强调“能走”而非仅“好看”。适用于独立游戏、HD-2D 风格 RPG 的快速原型与关卡预研。",
+  "tags": [
+    "large-language-model",
+    "workflow-automation",
+    "multimodal",
+    "open-source",
+    "developer-tools"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-25T03:49:27.629498+00:00",
+  "analyzed_at": "2026-12-25T03:49:48.280929+00:00",
+  "organized_at": "2026-12-25T03:50:21.877219+00:00",
+  "status": "published"
+}

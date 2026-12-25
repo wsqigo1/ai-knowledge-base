@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-25-005",
+  "title": "erfanzar/inferrax",
+  "source": "github-trending",
+  "url": "https://github.com/erfanzar/inferrax",
+  "summary": "erfanzar/inferrax 是一个面向 Apple Silicon 的独立 Rust + Metal 4.1 LLM 推理与 serving 引擎，目标是在本地 Mac 上以有限统一内存运行大参数 MoE 模型，官方称可在约 23 GiB RAM 内跑 95B MoE。核心亮点是纯 Rust 实现、直接调用 Metal 4.1 做 GPU 加速，并兼容 Anthropic API 协议，便于接入现有工具链。适合希望在 Mac 本地部署大模型、做私有化推理或低成本实验的开发者。",
+  "tags": [
+    "large-language-model",
+    "open-source",
+    "developer-tools",
+    "inference",
+    "apple-silicon"
+  ],
+  "score": 7.4,
+  "collected_at": "2026-12-25T03:49:27.629498+00:00",
+  "analyzed_at": "2026-12-25T03:49:41.505690+00:00",
+  "organized_at": "2026-12-25T03:50:21.877219+00:00",
+  "status": "published"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-25-015",
+  "title": "A full 0-click AirDrop chain from a TLS bug",
+  "source": "hackernews-top",
+  "url": "https://calif.io/research/airdrop",
+  "summary": "这是一篇关于 Apple AirDrop 协议安全漏洞的研究文章，展示了如何利用一个 TLS 实现缺陷构建完整的 0-click 攻击链，即在用户无需任何交互的情况下完成攻击。该研究解决的核心问题是揭示 AirDrop 在 TLS 握手与证书验证环节中的逻辑缺陷，并证明其可被远程利用。技术亮点在于将 TLS 层面的 bug 与 AirDrop 的发现、配对机制串联成端到端利用链，体现了协议分析与漏洞利用工程的高水准。此类内容适用于安全研究员、协议实现审计人员以及关注 Apple 生态安全性的工程师参考。",
+  "tags": [
+    "security",
+    "tls",
+    "airdrop",
+    "vulnerability-research",
+    "apple"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-25T03:49:27.762479+00:00",
+  "analyzed_at": "2026-12-25T03:50:00.845424+00:00",
+  "organized_at": "2026-12-25T03:50:21.877219+00:00",
+  "status": "published"
+}

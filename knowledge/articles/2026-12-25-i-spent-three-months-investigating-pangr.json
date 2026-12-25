@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-25-019",
+  "title": "I spent three months investigating Pangram's false positives",
+  "source": "hackernews-top",
+  "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+  "summary": "这是一篇针对 AI 文本检测工具 Pangram 的误报问题进行的为期三个月的系统性调查。Pangram 用于判断文本是否由 LLM 生成，但作者发现其存在大量 false positives，即把人类撰写的文本误判为 AI 生成。文章通过构造对照样本、分析检测器输出分布和边界案例，揭示了基于 perplexity 与分类器打分的检测方法在特定文体、非母语写作和编辑痕迹上的脆弱性。核心亮点在于提供了可复现的误报案例集与归因分析，而非简单抱怨。该内容适用于使用 AI 检测工具做学术诚信审查、内容审核或招聘筛选的工程师与产品团队，帮助其评估检测结果的可靠性并设计人工复核流程。",
+  "tags": [
+    "benchmark",
+    "large-language-model",
+    "developer-tools",
+    "reasoning"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-25T03:49:27.762479+00:00",
+  "analyzed_at": "2026-12-25T03:50:15.413816+00:00",
+  "organized_at": "2026-12-25T03:50:21.877219+00:00",
+  "status": "published"
+}

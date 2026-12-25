@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-25-017",
+  "title": "Roc is sans-io",
+  "source": "hackernews-top",
+  "url": "https://arjunbajaj.com/roc-is-sans-io/",
+  "summary": "Roc 编程语言采用 sans-io 设计理念，将 I/O 操作与核心逻辑解耦，使语言运行时本身不直接执行 I/O，而是通过外部宿主环境提供。这解决了纯函数式语言在系统编程中难以兼顾可测试性与平台适配的问题。核心技术亮点在于将效果系统与 I/O 边界分离，使 Roc 代码可在不同运行时（如 WebAssembly、原生）间移植，并简化单元测试与模拟。适用场景包括跨平台应用开发、嵌入式与 WASM 目标，以及对确定性和可测试性要求高的系统编程。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-25T03:49:27.762479+00:00",
+  "analyzed_at": "2026-12-25T03:50:07.490340+00:00",
+  "organized_at": "2026-12-25T03:50:21.877219+00:00",
+  "status": "published"
+}

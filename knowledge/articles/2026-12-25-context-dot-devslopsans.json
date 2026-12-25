@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-25-006",
+  "title": "context-dot-dev/slopsans",
+  "source": "github-trending",
+  "url": "https://github.com/context-dot-dev/slopsans",
+  "summary": "slopsans 是一个 OpenType 字体项目，通过字体特性在用户输入时自动为 AI 陈词滥调（如 \"delve into\"、\"it's worth noting\" 等）添加下划线标记。它解决的是 AI 生成文本中高频套话泛滥、人工审校难以快速识别的问题。核心技术亮点在于利用 OpenType 的 GSUB/GPOS 特性与 Python 脚本构建字形替换规则，将检测逻辑下沉到字体渲染层，无需外部插件或编辑器集成即可在任意支持 OpenType 的浏览器或编辑器中生效。适用场景包括写作辅助、内容审校、AI 生成文本质量监控以及开发者对 LLM 输出风格的快速可视化排查。",
+  "tags": [
+    "developer-tools",
+    "large-language-model",
+    "open-source",
+    "prompt-engineering"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-25T03:49:27.629498+00:00",
+  "analyzed_at": "2026-12-25T03:49:43.232314+00:00",
+  "organized_at": "2026-12-25T03:50:21.877219+00:00",
+  "status": "published"
+}

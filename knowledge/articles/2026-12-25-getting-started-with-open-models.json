@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-25-013",
+  "title": "Getting Started with Open Models",
+  "source": "hackernews-top",
+  "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+  "summary": "这是一篇面向开发者的 Open Models 入门指南，系统梳理了当前主流开源大模型（如 Llama、Mistral、Qwen 等）的选型逻辑与部署路径。它解决的核心问题是：工程师在面对众多开源模型时，缺乏从硬件约束、推理框架到量化方案的系统性决策依据。技术亮点在于覆盖了本地推理工具链（llama.cpp、vLLM、Ollama）、量化与显存估算方法，以及 fine-tuning 与 RAG 的接入方式。适合希望自托管模型、构建私有 AI 应用或评估开源替代闭源 API 的团队参考。",
+  "tags": [
+    "open-source",
+    "large-language-model",
+    "fine-tuning",
+    "developer-tools",
+    "rag"
+  ],
+  "score": 7.8,
+  "collected_at": "2026-12-25T03:49:27.762479+00:00",
+  "analyzed_at": "2026-12-25T03:49:58.224490+00:00",
+  "organized_at": "2026-12-25T03:50:21.877219+00:00",
+  "status": "published"
+}

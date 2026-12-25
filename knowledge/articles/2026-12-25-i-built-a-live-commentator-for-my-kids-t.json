@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-25-020",
+  "title": "I built a live commentator for my kids' table hockey game",
+  "source": "hackernews-top",
+  "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+  "summary": "这是一个为儿童桌上冰球游戏构建的实时解说系统，通过摄像头捕捉游戏画面并自动生成语音解说。它解决了家庭娱乐场景中缺乏专业解说氛围的问题，让普通桌游获得类似体育直播的体验。核心技术亮点在于结合计算机视觉进行实时物体追踪与事件检测，并利用LLM生成自然语言解说词，再通过TTS输出语音，形成端到端的实时解说流水线。适用场景包括家庭娱乐增强、小型体育赛事自动化解说、互动玩具开发等，展示了多模态AI在低门槛消费级场景中的创意应用。",
+  "tags": [
+    "multimodal",
+    "large-language-model",
+    "open-source",
+    "developer-tools"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-25T03:49:27.762479+00:00",
+  "analyzed_at": "2026-12-25T03:50:18.520980+00:00",
+  "organized_at": "2026-12-25T03:50:21.877219+00:00",
+  "status": "published"
+}

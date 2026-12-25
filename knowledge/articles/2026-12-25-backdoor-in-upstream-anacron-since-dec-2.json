@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-25-014",
+  "title": "Backdoor in upstream anacron since Dec 2025",
+  "source": "hackernews-top",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+  "summary": "该条目披露了上游 anacron 项目自 2025 年 12 月起被植入后门的安全事件，属于开源供应链攻击案例。anacron 是类 Unix 系统中用于执行周期性任务的守护进程，常被 cron 替代或补充使用，后门一旦进入发行版将影响大量服务器。核心技术关注点在于攻击者如何通过上游仓库提交、维护者账号或构建流程注入恶意代码，以及下游发行版打包与签名校验环节的检测盲区。该事件对依赖开源组件的 AI 基础设施与容器镜像构建流程具有直接警示意义，适用于供应链安全审计、SBOM 管理、CI/CD 完整性校验等场景。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-25T03:49:27.762479+00:00",
+  "analyzed_at": "2026-12-25T03:49:59.556616+00:00",
+  "organized_at": "2026-12-25T03:50:21.877219+00:00",
+  "status": "published"
+}

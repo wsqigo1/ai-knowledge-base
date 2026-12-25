@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-25-008",
+  "title": "xllmApp/ai-model-access-guide",
+  "source": "github-trending",
+  "url": "https://github.com/xllmApp/ai-model-access-guide",
+  "summary": "这是一个面向 AI 模型使用者的排障指南仓库，聚焦模型拒答、提示词失效、上下文截断、artex 受限及 API 429 限流等常见失败场景。它把零散的“破甲/破限”经验整理成可检索的故障对照表，帮助开发者快速定位是提示词设计、上下文长度、服务端策略还是配额问题。核心亮点在于按失败现象分类给出排查路径与规避思路，而非泛泛的 prompt 技巧。适合需要稳定调用第三方 LLM API、处理内容策略拦截与限流重试的 AI 应用开发者参考。",
+  "tags": [
+    "prompt-engineering",
+    "large-language-model",
+    "developer-tools",
+    "open-source"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-25T03:49:27.629498+00:00",
+  "analyzed_at": "2026-12-25T03:49:49.472318+00:00",
+  "organized_at": "2026-12-25T03:50:21.877219+00:00",
+  "status": "published"
+}
