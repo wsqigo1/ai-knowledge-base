@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-26-020",
+  "title": "Hy4.1 Flash",
+  "source": "hackernews-top",
+  "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+  "summary": "Hy4.1 Flash 是腾讯混元系列新发布的高效推理模型，定位为面向生产环境的高吞吐、低延迟 LLM 服务方案。该模型主要解决大模型部署中推理成本高、响应速度慢的痛点，通过 MoE 稀疏激活架构与量化优化，在保持接近旗舰模型能力的同时显著降低单次推理开销。核心技术亮点包括混合专家路由效率优化、长上下文支持以及针对 agent 与 tool-use 场景的指令遵循增强。适合需要大规模并发调用、成本敏感的 AI 应用场景，如对话助手、RAG 管线中的生成环节以及自动化工作流中的推理节点。",
+  "tags": [
+    "large-language-model",
+    "reasoning",
+    "open-source",
+    "agent",
+    "benchmark"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-26T03:47:03.116758+00:00",
+  "analyzed_at": "2026-12-26T03:47:59.460641+00:00",
+  "organized_at": "2026-12-26T03:47:59.594045+00:00",
+  "status": "published"
+}

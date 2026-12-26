@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-26-018",
+  "title": "Bash is the only tool a coding agent needs",
+  "source": "hackernews-top",
+  "url": "https://ytimesy.com/blog/bash-only",
+  "summary": "该文主张 coding agent 只需 Bash 一个工具即可完成绝大多数工程任务，无需为每个能力单独封装专用工具。它针对当前 agent 工具链过度复杂、工具定义与调度开销高的问题，提出以 shell 作为统一执行接口，通过文件系统、管道和标准 Unix 工具组合实现代码读写、测试运行、依赖管理与环境操作。核心亮点在于用极简工具集换取更高的泛化能力与更低的 prompt 复杂度，并借助 Bash 的可组合性覆盖长尾任务。适用于代码生成、仓库级重构、CI 自动化等需要 agent 自主执行命令的开发者工具场景。",
+  "tags": [
+    "agent",
+    "tool-use",
+    "code-generation",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-26T03:47:03.116758+00:00",
+  "analyzed_at": "2026-12-26T03:47:55.163957+00:00",
+  "organized_at": "2026-12-26T03:47:59.594045+00:00",
+  "status": "published"
+}

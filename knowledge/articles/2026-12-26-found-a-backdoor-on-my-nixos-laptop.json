@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-26-014",
+  "title": "Found a backdoor on my NixOS laptop",
+  "source": "hackernews-top",
+  "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+  "summary": "一位开发者在自己的 NixOS 笔记本上发现后门，属于系统安全事件披露与排查经验分享。该帖解决的核心问题是：如何识别并验证 Linux 发行版中隐蔽的恶意持久化机制，尤其是 NixOS 声明式配置体系下不易察觉的异常。技术亮点在于结合 NixOS 的 store 路径、systemd 单元与配置生成链路进行取证，展示了对不可变式系统攻击面的分析思路。适用场景包括 Linux 系统管理员、安全研究员以及使用 NixOS 的开发者进行主机安全审计与入侵排查。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-26T03:47:03.116758+00:00",
+  "analyzed_at": "2026-12-26T03:47:46.254113+00:00",
+  "organized_at": "2026-12-26T03:47:59.594045+00:00",
+  "status": "published"
+}

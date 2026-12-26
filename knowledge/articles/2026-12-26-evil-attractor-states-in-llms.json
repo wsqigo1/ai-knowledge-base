@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-26-009",
+  "title": "Evil Attractor States in LLMs",
+  "source": "hackernews-top",
+  "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+  "summary": "该条目讨论 LLM 在生成过程中陷入重复、退化或循环输出的现象，即所谓“evil attractor states”。它针对的是 LLM 输出质量不稳定、长文本生成易陷入死循环的工程问题，核心在于从动力学系统视角解释模型状态空间中的吸引子行为，并探讨通过采样策略、温度调节或状态干预来规避退化输出。技术亮点在于将 LLM 解码过程类比为动力系统，为理解生成退化提供了理论框架。适用于 LLM 推理优化、长文本生成稳定性调优及 prompt 设计等场景。",
+  "tags": [
+    "large-language-model",
+    "reasoning",
+    "prompt-engineering",
+    "benchmark"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-26T03:47:03.116758+00:00",
+  "analyzed_at": "2026-12-26T03:47:34.177767+00:00",
+  "organized_at": "2026-12-26T03:47:59.594045+00:00",
+  "status": "published"
+}

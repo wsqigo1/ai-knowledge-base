@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-26-006",
+  "title": "danielwh2/dormer",
+  "source": "github-trending",
+  "url": "https://github.com/danielwh2/dormer",
+  "summary": "dormer 是一个用 Rust 编写的确定性渲染引擎，面向 macOS 平台，通过 WebKit 视图和硬件媒体（AVFoundation）实现浏览器自动化与页面渲染。它解决的核心问题是让 AI agent 在 macOS 上以可复现、确定性的方式驱动浏览器和媒体内容，避免传统无头浏览器在渲染结果上的不确定性。技术亮点包括 Rust 实现的确定性渲染管线、原生 WebKit 视图集成、Apple Silicon 硬件媒体加速，以及面向 agent 的自动化接口设计。适用于 macOS 上的浏览器自动化、agent 工具链、需要稳定渲染输出的测试与抓取场景。",
+  "tags": [
+    "agent",
+    "developer-tools",
+    "workflow-automation",
+    "open-source"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-26T03:47:03.004146+00:00",
+  "analyzed_at": "2026-12-26T03:47:24.279616+00:00",
+  "organized_at": "2026-12-26T03:47:59.594045+00:00",
+  "status": "published"
+}

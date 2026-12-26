@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-26-016",
+  "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+  "source": "hackernews-top",
+  "url": "https://news.ycombinator.com/item?id=51050528",
+  "summary": "这是一条 Hacker News 上的讨论帖，标题为“Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?”，即用户询问 Anthropic 是否将用户选择退出（opted-out）的 Claude 对话轨迹用于构建强化学习（RL）环境。该问题涉及大模型训练数据隐私与合规边界：用户 opt-out 的数据是否仍被用于 RL 训练或环境构建。核心争议在于数据使用政策透明度、opt-out 机制的实际效力，以及 RL 环境构建对真实对话轨迹的依赖。适用场景为 AI 工程师、隐私合规研究者及关注 LLM 训练数据治理的从业者。",
+  "tags": [
+    "large-language-model",
+    "fine-tuning",
+    "reasoning"
+  ],
+  "score": 6.5,
+  "collected_at": "2026-12-26T03:47:03.116758+00:00",
+  "analyzed_at": "2026-12-26T03:47:51.944361+00:00",
+  "organized_at": "2026-12-26T03:47:59.594045+00:00",
+  "status": "published"
+}

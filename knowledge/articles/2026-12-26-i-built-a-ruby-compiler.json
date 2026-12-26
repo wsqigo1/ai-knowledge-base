@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-26-011",
+  "title": "I Built a Ruby Compiler",
+  "source": "hackernews-top",
+  "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+  "summary": "作者从零实现了一个 Ruby 编译器，将 Ruby 源码编译为可执行代码而非解释执行。该项目针对 Ruby 解释器性能瓶颈与缺乏原生编译路径的问题，探索了语言前端解析、AST 转换、字节码或机器码生成等编译管线。核心技术亮点在于处理 Ruby 动态特性（如元编程、开放类、method_missing）在静态编译场景下的语义保持，以及类型推断与运行时支持的权衡设计。适合对编译器构造、语言运行时实现、Ruby 生态性能优化感兴趣的工程师参考，也可作为教学型编译项目案例。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "code-generation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-26T03:47:03.116758+00:00",
+  "analyzed_at": "2026-12-26T03:47:39.543084+00:00",
+  "organized_at": "2026-12-26T03:47:59.594045+00:00",
+  "status": "published"
+}

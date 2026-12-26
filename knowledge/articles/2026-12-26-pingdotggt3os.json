@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-26-001",
+  "title": "pingdotgg/t3os",
+  "source": "github-trending",
+  "url": "https://github.com/pingdotgg/t3os",
+  "summary": "t3os 是一个面向 AI agent 的操作系统层项目，定位为让 agent 直接接管计算机环境（computer-use），支持 Claude Code、Codex 等编码 agent 的自动安装与运行。它试图解决 agent 在真实机器上执行任务时缺乏统一运行时、环境配置繁琐的问题，通过 autoinstall 机制降低 agent 部署门槛。核心亮点在于将 OS 级抽象与 agent 工作流结合，提供开箱即用的 agent 执行环境。当前处于早期 alpha 阶段，作者自述较为粗糙，适合探索 computer-use、agent 自动化编码与本地 agent 沙箱的实验性场景，不建议生产使用。",
+  "tags": [
+    "agent",
+    "computer-use",
+    "developer-tools",
+    "open-source",
+    "workflow-automation"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-26T03:47:03.004146+00:00",
+  "analyzed_at": "2026-12-26T03:47:13.216035+00:00",
+  "organized_at": "2026-12-26T03:47:59.594045+00:00",
+  "status": "published"
+}

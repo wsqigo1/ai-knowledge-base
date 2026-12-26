@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-26-017",
+  "title": "Hardening Neural Networks for Space",
+  "source": "hackernews-top",
+  "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+  "summary": "该条目讨论面向航天环境的神经网络加固（hardening）方法，核心是解决神经网络在太空辐射、单粒子翻转（SEU）等极端条件下推理可靠性下降的问题。技术亮点可能涉及模型容错设计、冗余计算、量化与剪枝后的鲁棒性验证，以及在辐射环境下的故障注入测试。适用场景包括卫星边缘推理、星载AI载荷和抗辐射嵌入式系统，对高可靠AI部署有参考价值，但HN热度较低，具体实现细节需查阅原文。",
+  "tags": [
+    "benchmark",
+    "open-source",
+    "developer-tools"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-26T03:47:03.116758+00:00",
+  "analyzed_at": "2026-12-26T03:47:53.154795+00:00",
+  "organized_at": "2026-12-26T03:47:59.594045+00:00",
+  "status": "published"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-26-010",
+  "title": "Inference Cooperative",
+  "source": "hackernews-top",
+  "url": "https://docs.inference.coop/",
+  "summary": "Inference Cooperative 是一个面向 LLM 推理的协作式开源项目，旨在解决个人和小团队难以承担大规模模型推理算力成本的问题。其核心思路是将分散的推理节点组织成协作网络，通过任务调度与负载均衡让多个参与者共享 GPU 推理资源，降低单点部署门槛。技术亮点在于分布式推理编排、节点贡献与收益的协作机制，以及对现有推理框架的兼容性设计。适用于希望低成本运行开源大模型、探索去中心化推理基础设施的开发者与研究者。",
+  "tags": [
+    "large-language-model",
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-26T03:47:03.116758+00:00",
+  "analyzed_at": "2026-12-26T03:47:35.379679+00:00",
+  "organized_at": "2026-12-26T03:47:59.594045+00:00",
+  "status": "published"
+}

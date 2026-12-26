@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-26-019",
+  "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+  "source": "hackernews-top",
+  "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+  "summary": "Google 基于 ADK（Agent Development Kit）与 MCP（Model Context Protocol）构建数据中心供应链 AI 平台，用于应对供应链预测、库存调度与异常响应等复杂决策场景。核心亮点在于以 ADK 编排多 agent 协作流程，并通过 MCP 标准化 agent 与外部数据源、工具之间的连接，使供应链系统可被 LLM 安全调用；同时体现 Google 将 agent 平台化落地到企业级运营的工程实践。适用于数据中心运营、供应链管理与多 agent 工具集成场景。",
+  "tags": [
+    "agent",
+    "mcp",
+    "multi-agent",
+    "tool-use",
+    "workflow-automation"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-26T03:47:03.116758+00:00",
+  "analyzed_at": "2026-12-26T03:47:58.034178+00:00",
+  "organized_at": "2026-12-26T03:47:59.594045+00:00",
+  "status": "published"
+}
