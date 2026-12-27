@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-27-015",
+  "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+  "source": "hackernews-top",
+  "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+  "summary": "这是一个基于 ESPHome 和 LVGL 的开源项目，为 Home Assistant 提供嵌入式触摸屏界面方案。它解决了智能家居中本地化、低延迟人机交互的痛点，让用户无需依赖云端或手机 App 即可在 ESP32 等微控制器上运行图形化控制面板。核心技术亮点在于将 LVGL 图形库与 ESPHome 的声明式配置结合，支持触摸事件、页面切换和实体绑定，并可复用 Home Assistant 的实体状态。适用场景包括墙面控制面板、桌面智能终端和自定义家居中控设备，适合 DIY 智能家居开发者和嵌入式工程师。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-27T03:21:02.862634+00:00",
+  "analyzed_at": "2026-12-27T03:21:58.290853+00:00",
+  "organized_at": "2026-12-27T03:22:02.880427+00:00",
+  "status": "published"
+}

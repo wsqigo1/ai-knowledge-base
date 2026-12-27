@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-27-018",
+  "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+  "source": "hackernews-top",
+  "url": "https://github.com/RavenscarAI/WholeChip",
+  "summary": "WholeChip 是一个基于 Swift 和 Metal 4.1 的开源 FP8 训练框架，面向 Apple Silicon 平台，旨在解决本地设备上大模型训练效率低、现有 MLX 框架吞吐不足的问题。其核心技术亮点包括：利用 Metal 4.1 的 FP8 低精度计算能力实现 2.1–2.4 倍于 MLX 的训练吞吐，并提供 M6 芯片探针以适配新硬件特性。该工具适用于在 Mac 上进行小规模 LLM 微调、原型验证及边缘端模型训练的工程师。",
+  "tags": [
+    "fine-tuning",
+    "open-source",
+    "benchmark",
+    "large-language-model"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-27T03:21:02.862634+00:00",
+  "analyzed_at": "2026-12-27T03:22:02.811007+00:00",
+  "organized_at": "2026-12-27T03:22:02.880427+00:00",
+  "status": "published"
+}

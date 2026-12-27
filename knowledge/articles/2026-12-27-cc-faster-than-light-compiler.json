@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-27-013",
+  "title": "C/C++: Faster Than Light Compiler",
+  "source": "hackernews-top",
+  "url": "https://rysana.com/ftlc",
+  "summary": "Faster Than Light Compiler 是一个面向 C/C++ 的开源编译器项目，旨在通过更快的编译流程缩短大型 C/C++ 代码库的构建等待时间。其核心思路是优化编译管线中的前端解析、依赖处理与增量编译机制，减少重复工作并提升并行度，从而在保持与现有工具链兼容的前提下显著降低编译延迟。该项目适合需要频繁迭代构建的 C/C++ 开发者、嵌入式与系统软件团队，以及希望改善 CI/CD 构建效率的工程场景。",
+  "tags": [
+    "developer-tools",
+    "open-source",
+    "code-generation",
+    "benchmark"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-27T03:21:02.862634+00:00",
+  "analyzed_at": "2026-12-27T03:21:54.066689+00:00",
+  "organized_at": "2026-12-27T03:22:02.880427+00:00",
+  "status": "published"
+}

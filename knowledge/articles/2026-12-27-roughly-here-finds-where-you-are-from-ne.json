@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-27-009",
+  "title": "Roughly Here: Finds where you are from network delay alone",
+  "source": "hackernews-top",
+  "url": "https://roughlyhere.com/",
+  "summary": "Roughly Here 是一个仅凭网络延迟（RTT）推断设备地理位置的定位工具，无需 GPS、Wi-Fi 扫描或 IP 地理库。它通过向多个已知位置的探测节点发送请求并测量往返时延，利用延迟与物理距离的相关性进行三角定位或约束求解，从而估算用户所在区域。核心技术亮点在于纯延迟驱动的定位思路，规避了对权限和第三方数据库的依赖，在隐私敏感场景下具有独特价值。适用场景包括隐私友好的粗粒度定位、无 GPS 设备的区域感知、网络诊断与 CDN 选路辅助，以及作为 IP 定位的补充校验手段。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "benchmark"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-27T03:21:02.862634+00:00",
+  "analyzed_at": "2026-12-27T03:21:44.779662+00:00",
+  "organized_at": "2026-12-27T03:22:02.880427+00:00",
+  "status": "published"
+}

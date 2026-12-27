@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-27-007",
+  "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+  "source": "hackernews-top",
+  "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+  "summary": "该 HN 讨论帖探讨 Qwen3-32B 在 buffer overflow 检测任务上的表现是否已达到“干净”（即高准确率、低误报）水平。核心问题是评估开源 LLM 在安全漏洞检测这一代码理解任务上的实际能力边界，涉及模型对 C/C++ 内存安全缺陷的识别精度。技术亮点在于以具体漏洞类型为切入点，对比模型输出与真实缺陷，检验其推理可靠性而非泛化 benchmark 分数。适用场景包括 AI 辅助代码审计、静态分析工具增强、安全漏洞检测流水线中的模型选型评估。",
+  "tags": [
+    "large-language-model",
+    "code-generation",
+    "benchmark",
+    "reasoning",
+    "open-source"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-27T03:21:02.862634+00:00",
+  "analyzed_at": "2026-12-27T03:21:36.282163+00:00",
+  "organized_at": "2026-12-27T03:22:02.880427+00:00",
+  "status": "published"
+}

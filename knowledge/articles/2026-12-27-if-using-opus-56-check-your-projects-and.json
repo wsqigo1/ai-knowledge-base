@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-27-016",
+  "title": "If using Opus 5.6, check your projects and skills with a different provider",
+  "source": "hackernews-top",
+  "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+  "summary": "该条目讨论在 Opus 5.6 模型下使用不同 provider 检查项目与 skills 的实践。核心问题是单一模型或供应商可能掩盖提示词、工具调用与技能定义中的兼容性缺陷，导致迁移或切换时行为漂移。做法是用另一家 provider 交叉验证同一套 projects 与 skills，暴露 prompt 依赖、tool-use 格式差异和上下文处理不一致等隐患。亮点在于以低成本对照实验提升可移植性与可靠性，而非依赖单一模型表现。适用于多模型部署、agent 工具链开发及需要供应商冗余的生产场景。",
+  "tags": [
+    "large-language-model",
+    "tool-use",
+    "developer-tools",
+    "agent",
+    "prompt-engineering"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-27T03:21:02.862634+00:00",
+  "analyzed_at": "2026-12-27T03:21:59.664386+00:00",
+  "organized_at": "2026-12-27T03:22:02.880427+00:00",
+  "status": "published"
+}

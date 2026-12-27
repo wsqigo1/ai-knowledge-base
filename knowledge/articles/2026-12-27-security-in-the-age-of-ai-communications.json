@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-27-017",
+  "title": "Security in the Age of AI – Communications of the ACM",
+  "source": "hackernews-top",
+  "url": "https://cacm.acm.org/blogcacm/security-in-the-age-of-ai/",
+  "summary": "ACM Communications 刊发的 AI 时代安全综述文章，聚焦大模型与 AI 系统引入的新型攻击面。文章梳理了 prompt injection、数据投毒、模型窃取、供应链攻击等威胁模型，并讨论防御思路，包括输入过滤、权限隔离、红队测试与安全评估框架。核心亮点在于将传统安全工程（威胁建模、纵深防御）映射到 LLM 应用场景，强调 AI 系统安全需在架构层而非仅靠模型对齐解决。适用于构建 LLM 应用的安全工程师、平台架构师及需要制定 AI 安全策略的团队。",
+  "tags": [
+    "large-language-model",
+    "prompt-engineering",
+    "benchmark",
+    "developer-tools"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-27T03:21:02.862634+00:00",
+  "analyzed_at": "2026-12-27T03:22:01.114179+00:00",
+  "organized_at": "2026-12-27T03:22:02.880427+00:00",
+  "status": "published"
+}

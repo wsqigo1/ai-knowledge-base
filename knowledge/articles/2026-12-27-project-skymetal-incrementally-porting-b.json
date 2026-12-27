@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-27-011",
+  "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+  "source": "hackernews-top",
+  "url": "https://github.com/bazelbuild/bazel/issues/32824",
+  "summary": "Google 的 Project Skymetal 将 Bazel 构建系统从 Java 增量迁移到 Rust，目标是降低构建工具的内存占用与启动延迟，同时保持与现有 Starlark 规则和 BUILD 文件的兼容性。核心技术亮点在于增量式移植策略：通过 Java/Rust 互操作层逐步替换核心模块，而非一次性重写，并借助 Rust 的所有权模型优化并发调度与依赖图计算。该实践对大型 monorepo 构建性能优化、跨语言系统迁移以及构建工具链的长期演进具有参考价值，适合构建系统开发者与基础设施工程师关注。",
+  "tags": [
+    "developer-tools",
+    "open-source",
+    "workflow-automation"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-27T03:21:02.862634+00:00",
+  "analyzed_at": "2026-12-27T03:21:50.825009+00:00",
+  "organized_at": "2026-12-27T03:22:02.880427+00:00",
+  "status": "published"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-27-010",
+  "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+  "source": "hackernews-top",
+  "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+  "summary": "Proxmox VE 存在权限提升漏洞，容器控制台用户可借此在宿主机上以 root 身份执行命令。该漏洞暴露了容器隔离边界被突破的风险，影响虚拟化平台的多租户安全。核心技术点在于容器 console 权限与宿主机 root 权限之间的不当映射，攻击者无需额外提权即可横向逃逸。适用于运行 Proxmox VE 的运维团队、虚拟化安全研究人员及企业基础设施管理员，需及时关注补丁与缓解措施。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "security",
+    "virtualization",
+    "container"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-27T03:21:02.862634+00:00",
+  "analyzed_at": "2026-12-27T03:21:49.096125+00:00",
+  "organized_at": "2026-12-27T03:22:02.880427+00:00",
+  "status": "published"
+}

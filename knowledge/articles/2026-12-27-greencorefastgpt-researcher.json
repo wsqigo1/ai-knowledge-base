@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-27-003",
+  "title": "GreenCoreFast/gpt-researcher",
+  "source": "github-trending",
+  "url": "https://github.com/GreenCoreFast/gpt-researcher",
+  "summary": "GreenCoreFast/gpt-researcher 是一个用 Rust 实现的 AI 研究工具，通过多步 web 搜索自动收集信息并生成带引用的研究报告。它解决的是传统 LLM 无法访问实时网络信息、研究过程需人工串联检索与整理的问题。核心技术亮点在于用 Rust 构建 agent 驱动的多步搜索流水线，将检索、信息聚合与引用标注整合为自动化 workflow，兼顾性能与可部署性。适用场景包括技术调研、竞品分析、学术资料整理等需要快速产出可溯源报告的工程与研究任务。",
+  "tags": [
+    "agent",
+    "large-language-model",
+    "workflow-automation",
+    "open-source",
+    "tool-use"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-27T03:21:02.723301+00:00",
+  "analyzed_at": "2026-12-27T03:21:30.603722+00:00",
+  "organized_at": "2026-12-27T03:22:02.880427+00:00",
+  "status": "published"
+}
