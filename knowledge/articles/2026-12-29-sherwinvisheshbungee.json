@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-29-003",
+  "title": "sherwinvishesh/bungee",
+  "source": "github-trending",
+  "url": "https://github.com/sherwinvishesh/bungee",
+  "summary": "Bungee 是一款基于 TypeScript 的开源桌面 AI agent，核心卖点是可回滚（rewind）的操作能力：用户用自然语言描述任务，agent 在本地桌面应用中自动执行，并支持将状态快照回退到任意步骤。它解决的是桌面自动化 agent 执行不可逆、出错难恢复的痛点，通过可逆操作日志与状态快照机制实现安全试错。技术亮点包括桌面应用控制、可回滚执行轨迹、与 Anthropic 模型集成，以及面向 accessibility 的交互设计。适用于需要跨应用自动化但要求可审计、可撤销的个人生产力与企业流程场景。",
+  "tags": [
+    "agent",
+    "workflow-automation",
+    "open-source",
+    "ai-assistant",
+    "tool-use"
+  ],
+  "score": 7.0,
+  "collected_at": "2026-12-29T05:14:58.143124+00:00",
+  "analyzed_at": "2026-12-29T05:15:10.660676+00:00",
+  "organized_at": "2026-12-29T05:16:01.922504+00:00",
+  "status": "published"
+}

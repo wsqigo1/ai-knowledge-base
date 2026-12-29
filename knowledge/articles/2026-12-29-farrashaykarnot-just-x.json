@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-29-005",
+  "title": "farrashaykar/not-just-x",
+  "source": "github-trending",
+  "url": "https://github.com/farrashaykar/not-just-x",
+  "summary": "not-just-x 是一个面向多语言写作的 anti-slop 与 humanizer skill，支持英语、印尼语和中文（beta），以 Claude Code plugin 和 agent-skills 形式分发。它针对 LLM 生成文本中常见的机器化习惯（模板化句式、空洞修饰、事实漂移）进行检测与改写，在保留事实与作者语气的前提下降低“AI 味”。核心亮点是无需 frontier model 即可运行，依赖规则与轻量启发式而非大模型推理，因此成本低、可离线、可嵌入写作流水线。适用场景包括内容编辑、多语言本地化润色、agent 输出后处理，以及需要规避 AI 检测或提升可读性的写作工作流。",
+  "tags": [
+    "prompt-engineering",
+    "ai-assistant",
+    "agent",
+    "open-source",
+    "developer-tools"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-29T05:14:58.143124+00:00",
+  "analyzed_at": "2026-12-29T05:15:13.995516+00:00",
+  "organized_at": "2026-12-29T05:16:01.922504+00:00",
+  "status": "published"
+}

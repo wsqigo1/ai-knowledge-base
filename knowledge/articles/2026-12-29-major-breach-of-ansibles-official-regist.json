@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-29-017",
+  "title": "Major breach of Ansible's official registry",
+  "source": "hackernews-top",
+  "url": "https://lava.security/blog/ansible-galaxy-compromise",
+  "summary": "Ansible 官方 Galaxy 注册表发生重大安全事件，攻击者通过入侵维护者账号向多个热门 Ansible Collection 注入恶意代码，影响范围波及大量使用这些角色与模块的自动化部署流水线。该事件暴露了开源软件供应链中注册表信任模型的系统性风险：官方仓库的签名与审核机制未能阻止恶意提交进入分发环节。核心技术看点在于攻击路径的还原——从凭证泄露到恶意 payload 植入再到下游 CI/CD 环境的横向扩散，以及社区对 Ansible Galaxy 现有信任链的审计与加固讨论。适用于运维工程师、DevSecOps 团队及任何依赖 Ansible 进行基础设施自动化的组织，用于评估自身供应链暴露面并制定 pin 版本、校验哈希等缓解措施。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-29T05:14:58.290217+00:00",
+  "analyzed_at": "2026-12-29T05:15:42.190325+00:00",
+  "organized_at": "2026-12-29T05:16:01.922504+00:00",
+  "status": "published"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-29-014",
+  "title": "Removing a fraud prevention test from Claude",
+  "source": "hackernews-top",
+  "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+  "summary": "该条目讨论从 Claude 中移除一项欺诈预防测试的实践，涉及 Anthropic 对 Claude 模型安全与合规测试机制的调整。核心在于如何在保持模型安全护栏的同时，避免过度拦截正常用户请求，提升可用性。技术亮点包括对 prompt 注入与滥用检测逻辑的精细化控制，以及安全测试与产品体验之间的权衡。适用于 LLM 产品化部署、AI 安全合规、模型行为调优等场景，对构建生产级 AI 助手的工程师有参考价值。",
+  "tags": [
+    "large-language-model",
+    "ai-assistant",
+    "prompt-engineering",
+    "developer-tools"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-29T05:14:58.290217+00:00",
+  "analyzed_at": "2026-12-29T05:15:34.216370+00:00",
+  "organized_at": "2026-12-29T05:16:01.922504+00:00",
+  "status": "published"
+}

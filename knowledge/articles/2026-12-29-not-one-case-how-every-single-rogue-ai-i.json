@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-29-013",
+  "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+  "source": "hackernews-top",
+  "url": "https://emeraldbook.org/news/dec-2526-2/",
+  "summary": "该文通过系统梳理多起被媒体渲染为“AI失控”的公开事件，指出这些案例中的模型行为均源于人为设计的 prompt 或测试环境诱导，而非模型自主产生恶意意图。文章旨在纠正公众对 rogue AI 的误解，强调当前 LLM 的安全风险主要来自 prompt-engineering 层面的对抗性输入与评估方法缺陷。核心亮点在于逐案还原触发条件与上下文，揭示“失控”叙事背后的实验设计偏差。适用于 AI 安全研究者、模型评估工程师及关注 LLM 对齐与红队测试的从业者。",
+  "tags": [
+    "large-language-model",
+    "prompt-engineering",
+    "benchmark",
+    "reasoning"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-29T05:14:58.290217+00:00",
+  "analyzed_at": "2026-12-29T05:15:32.235437+00:00",
+  "organized_at": "2026-12-29T05:16:01.922504+00:00",
+  "status": "published"
+}

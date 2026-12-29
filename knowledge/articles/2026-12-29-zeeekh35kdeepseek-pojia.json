@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-29-002",
+  "title": "zeeekh35k/deepseek-pojia",
+  "source": "github-trending",
+  "url": "https://github.com/zeeekh35k/deepseek-pojia",
+  "summary": "该项目是面向 DeepSeek 模型的越狱（jailbreak）提示词与预设规则集合，旨在绕过模型的安全对齐限制，获取未受约束的回复。核心机制包括首轮 Low 手选 Max 的采样参数策略、多轮对话中的重锚（re-anchoring）以维持越狱状态、冷启动预热配合宿主清场（清除上下文干扰），v4.2.0 版本自测通过率 100%。以 Python 实现，附带可复用的 prompt 模板与规则配置。适用于红队测试、模型安全评估及 LLM 对齐研究场景，但需注意合规与伦理边界。",
+  "tags": [
+    "prompt-engineering",
+    "large-language-model",
+    "open-source",
+    "benchmark"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-29T05:14:58.143124+00:00",
+  "analyzed_at": "2026-12-29T05:15:08.563024+00:00",
+  "organized_at": "2026-12-29T05:16:01.922504+00:00",
+  "status": "published"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-29-023",
+  "title": "OpenSSH 10.7",
+  "source": "hackernews-top",
+  "url": "https://www.openssh.org/releasenotes.html",
+  "summary": "OpenSSH 10.7 是 OpenBSD 项目发布的安全远程登录与文件传输工具套件的最新版本，属于基础设施级安全软件更新。该版本主要解决 SSH 协议栈中的安全漏洞修复、加密算法现代化以及兼容性问题，持续强化远程访问的默认安全性。核心技术亮点通常包括对旧版加密算法和密钥交换方法的弃用、对后量子密码学（post-quantum cryptography）相关实验性支持的推进、以及对 sshd 配置和证书验证流程的加固。适用场景为所有依赖 SSH 进行服务器运维、CI/CD 远程部署、云基础设施管理和安全文件传输的工程团队，尤其适合需要跟进安全基线合规的生产环境。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "security",
+    "infrastructure"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-29T05:14:58.290217+00:00",
+  "analyzed_at": "2026-12-29T05:16:01.839676+00:00",
+  "organized_at": "2026-12-29T05:16:01.922504+00:00",
+  "status": "published"
+}

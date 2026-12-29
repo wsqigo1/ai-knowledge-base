@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-29-015",
+  "title": "Claymation with Three.js",
+  "source": "hackernews-top",
+  "url": "https://github.com/fournarin/claymation",
+  "summary": "这是一个基于 Three.js 的黏土动画（Claymation）风格渲染技术演示，通过程序化材质与着色器模拟黏土质感，解决 Web 端实时渲染中难以低成本呈现手工动画风格的问题。核心技术亮点在于利用 Three.js 的材质系统与自定义 shader 实现黏土表面的凹凸、指纹纹理与柔和光照，并结合帧率控制模拟定格动画的顿挫感。该方案无需外部模型资源，纯代码生成，适合创意编程、交互式网页艺术、品牌营销页面等需要独特视觉风格的场景。",
+  "tags": [
+    "developer-tools",
+    "multimodal",
+    "open-source"
+  ],
+  "score": 6.5,
+  "collected_at": "2026-12-29T05:14:58.290217+00:00",
+  "analyzed_at": "2026-12-29T05:15:36.910724+00:00",
+  "organized_at": "2026-12-29T05:16:01.922504+00:00",
+  "status": "published"
+}

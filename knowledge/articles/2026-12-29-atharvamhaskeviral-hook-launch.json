@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-29-010",
+  "title": "atharvamhaske/viral-hook-launch",
+  "source": "github-trending",
+  "url": "https://github.com/atharvamhaske/viral-hook-launch",
+  "summary": "这是一个基于 TypeScript 的 Agent skill，输入一个网站链接即可自动生成 7 秒产品发布视频。它通过解析目标网站的 logo、配色、字体和截图，结合 Remotion 进行程序化视频渲染，解决独立开发者和小团队制作 launch video 成本高、周期长的问题。核心技术亮点在于将网页视觉资产提取与 motion graphics 生成管线封装为可被 Claude Code 等 agent 调用的 skill，实现从 URL 到成片的端到端自动化。适用于产品发布、社交媒体推广和快速原型演示等场景。",
+  "tags": [
+    "agent",
+    "tool-use",
+    "workflow-automation",
+    "multimodal",
+    "developer-tools"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-29T05:14:58.143124+00:00",
+  "analyzed_at": "2026-12-29T05:15:26.001212+00:00",
+  "organized_at": "2026-12-29T05:16:01.922504+00:00",
+  "status": "published"
+}

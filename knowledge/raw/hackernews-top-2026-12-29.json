@@ -1,0 +1,397 @@
+{
+  "source": "hackernews-top",
+  "collected_at": "2026-12-29T05:14:59.431126+00:00",
+  "date": "2026-12-29",
+  "count": 20,
+  "items": [
+    {
+      "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+      "source": "hackernews-top",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "hn_url": "https://news.ycombinator.com/item?id=51098769",
+      "description": "",
+      "hn_score": 50,
+      "comments": 19,
+      "collected_at": "2026-12-29T05:14:58.290217+00:00",
+      "published_at": "2026-12-29T05:14:58.290217+00:00",
+      "summary": "该文通过系统梳理多起被媒体渲染为“AI失控”的公开事件，指出这些案例中的模型行为均源于人为设计的 prompt 或测试环境诱导，而非模型自主产生恶意意图。文章旨在纠正公众对 rogue AI 的误解，强调当前 LLM 的安全风险主要来自 prompt-engineering 层面的对抗性输入与评估方法缺陷。核心亮点在于逐案还原触发条件与上下文，揭示“失控”叙事背后的实验设计偏差。适用于 AI 安全研究者、模型评估工程师及关注 LLM 对齐与红队测试的从业者。",
+      "tags": [
+        "large-language-model",
+        "prompt-engineering",
+        "benchmark",
+        "reasoning"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-29T05:15:32.235437+00:00"
+    },
+    {
+      "title": "Removing a fraud prevention test from Claude",
+      "source": "hackernews-top",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "hn_url": "https://news.ycombinator.com/item?id=51097445",
+      "description": "",
+      "hn_score": 223,
+      "comments": 169,
+      "collected_at": "2026-12-29T05:14:58.290217+00:00",
+      "published_at": "2026-12-29T05:14:58.290217+00:00",
+      "summary": "该条目讨论从 Claude 中移除一项欺诈预防测试的实践，涉及 Anthropic 对 Claude 模型安全与合规测试机制的调整。核心在于如何在保持模型安全护栏的同时，避免过度拦截正常用户请求，提升可用性。技术亮点包括对 prompt 注入与滥用检测逻辑的精细化控制，以及安全测试与产品体验之间的权衡。适用于 LLM 产品化部署、AI 安全合规、模型行为调优等场景，对构建生产级 AI 助手的工程师有参考价值。",
+      "tags": [
+        "large-language-model",
+        "ai-assistant",
+        "prompt-engineering",
+        "developer-tools"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-29T05:15:34.216370+00:00"
+    },
+    {
+      "title": "Humane",
+      "source": "hackernews-top",
+      "url": "https://www.yanirnulman.com/humane",
+      "hn_url": "https://news.ycombinator.com/item?id=51097400",
+      "description": "",
+      "hn_score": 118,
+      "comments": 42,
+      "collected_at": "2026-12-29T05:14:58.290217+00:00",
+      "published_at": "2026-12-29T05:14:58.290217+00:00",
+      "summary": "Humane 是前苹果设计师创立的 AI 硬件公司，其核心产品为可穿戴 AI 设备 Ai Pin，主打无屏幕交互与语音/投影式操作。该条目在 HN 上引发讨论，主要聚焦于其产品定位、隐私争议与商业化困境。技术层面涉及端侧 AI 推理、多模态交互（语音、视觉、投影）与云端 LLM 协同，但缺乏公开的技术细节或开源实现。对 AI 工程师而言，其参考价值有限，更多是消费级 AI 硬件形态的案例观察，而非可直接复用的技术方案。",
+      "tags": [
+        "multimodal",
+        "ai-assistant",
+        "open-source"
+      ],
+      "score": 4.2,
+      "analyzed_at": "2026-12-29T05:15:35.556763+00:00"
+    },
+    {
+      "title": "Claymation with Three.js",
+      "source": "hackernews-top",
+      "url": "https://github.com/fournarin/claymation",
+      "hn_url": "https://news.ycombinator.com/item?id=51090336",
+      "description": "",
+      "hn_score": 734,
+      "comments": 126,
+      "collected_at": "2026-12-29T05:14:58.290217+00:00",
+      "published_at": "2026-12-29T05:14:58.290217+00:00",
+      "summary": "这是一个基于 Three.js 的黏土动画（Claymation）风格渲染技术演示，通过程序化材质与着色器模拟黏土质感，解决 Web 端实时渲染中难以低成本呈现手工动画风格的问题。核心技术亮点在于利用 Three.js 的材质系统与自定义 shader 实现黏土表面的凹凸、指纹纹理与柔和光照，并结合帧率控制模拟定格动画的顿挫感。该方案无需外部模型资源，纯代码生成，适合创意编程、交互式网页艺术、品牌营销页面等需要独特视觉风格的场景。",
+      "tags": [
+        "developer-tools",
+        "multimodal",
+        "open-source"
+      ],
+      "score": 6.5,
+      "analyzed_at": "2026-12-29T05:15:36.910724+00:00"
+    },
+    {
+      "title": "What will enter the public domain in 2027?",
+      "source": "hackernews-top",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "hn_url": "https://news.ycombinator.com/item?id=51092981",
+      "description": "",
+      "hn_score": 376,
+      "comments": 116,
+      "collected_at": "2026-12-29T05:14:58.290217+00:00",
+      "published_at": "2026-12-29T05:14:58.290217+00:00",
+      "summary": "该条目是每年一度的公有领域作品清单，列出2027年1月1日起在美国进入公有领域的作品（主要是1926年出版的书籍、音乐、电影等）。它解决的是创作者、出版方和开发者判断哪些历史作品可自由使用、改编或再分发的问题。核心亮点在于按年份滚动更新、覆盖书籍/音乐/电影/期刊等多类版权对象，并区分美国版权规则与跨国差异。适用场景包括开源内容项目、数字人文研究、出版与媒体合规审查，以及训练数据版权溯源。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 4.6,
+      "analyzed_at": "2026-12-29T05:15:38.892195+00:00"
+    },
+    {
+      "title": "The Mind of a DeepSeek Engineer",
+      "source": "hackernews-top",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "hn_url": "https://news.ycombinator.com/item?id=51093131",
+      "description": "",
+      "hn_score": 405,
+      "comments": 213,
+      "collected_at": "2026-12-29T05:14:58.290217+00:00",
+      "published_at": "2026-12-29T05:14:58.290217+00:00",
+      "summary": "该条目是 Hacker News 上关于 DeepSeek 工程师思维方式的一篇讨论帖，聚焦 DeepSeek 团队在 large-language-model 研发中的工程方法论与推理模型设计思路。内容涉及 DeepSeek 如何以有限算力实现高性价比训练、MoE 架构与 reasoning 能力的技术取舍，以及工程师在模型迭代中的决策逻辑。核心亮点在于揭示开源模型团队在 benchmark 竞争之外的工程实践细节，对理解 reasoning 模型训练与开源 large-language-model 路线有参考价值。适用于关注开源 LLM 技术路线、推理模型架构与低成本训练策略的 AI 工程师。",
+      "tags": [
+        "large-language-model",
+        "reasoning",
+        "open-source",
+        "benchmark"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-29T05:15:40.387102+00:00"
+    },
+    {
+      "title": "Major breach of Ansible's official registry",
+      "source": "hackernews-top",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "hn_url": "https://news.ycombinator.com/item?id=51090466",
+      "description": "",
+      "hn_score": 506,
+      "comments": 131,
+      "collected_at": "2026-12-29T05:14:58.290217+00:00",
+      "published_at": "2026-12-29T05:14:58.290217+00:00",
+      "summary": "Ansible 官方 Galaxy 注册表发生重大安全事件，攻击者通过入侵维护者账号向多个热门 Ansible Collection 注入恶意代码，影响范围波及大量使用这些角色与模块的自动化部署流水线。该事件暴露了开源软件供应链中注册表信任模型的系统性风险：官方仓库的签名与审核机制未能阻止恶意提交进入分发环节。核心技术看点在于攻击路径的还原——从凭证泄露到恶意 payload 植入再到下游 CI/CD 环境的横向扩散，以及社区对 Ansible Galaxy 现有信任链的审计与加固讨论。适用于运维工程师、DevSecOps 团队及任何依赖 Ansible 进行基础设施自动化的组织，用于评估自身供应链暴露面并制定 pin 版本、校验哈希等缓解措施。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-29T05:15:42.190325+00:00"
+    },
+    {
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "source": "hackernews-top",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "hn_url": "https://news.ycombinator.com/item?id=51095312",
+      "description": "",
+      "hn_score": 163,
+      "comments": 28,
+      "collected_at": "2026-12-29T05:14:58.290217+00:00",
+      "published_at": "2026-12-29T05:14:58.290217+00:00",
+      "summary": "1988年Morris Worm（首个大规模互联网蠕虫）的原始源代码在38年后被恢复并公开。该项目通过逆向工程与历史档案比对，重建了当年导致约6000台Unix主机瘫痪的蠕虫代码，解决了安全史研究长期缺乏一手材料的问题。核心技术亮点在于对早期BSD Unix系统调用、sendmail与fingerd漏洞利用链的完整还原，以及对蠕虫传播逻辑与密码猜测模块的精确复现。适用于网络安全史研究、恶意软件分析教学、漏洞演化对比及入侵检测规则的历史验证场景。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "benchmark"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2026-12-29T05:15:43.560102+00:00"
+    },
+    {
+      "title": "Time to DeClaude",
+      "source": "hackernews-top",
+      "url": "https://de-claude.net/",
+      "hn_url": "https://news.ycombinator.com/item?id=51093837",
+      "description": "",
+      "hn_score": 1456,
+      "comments": 326,
+      "collected_at": "2026-12-29T05:14:58.290217+00:00",
+      "published_at": "2026-12-29T05:14:58.290217+00:00",
+      "summary": "该条目是 Hacker News 上的一篇高热度讨论帖，标题“Time to DeClaude”指向对 Anthropic Claude 系列模型（尤其是 Claude Code 等 AI 编程助手）的反思与替代方案探讨。它针对的是开发者对单一 LLM 供应商依赖、成本控制、模型锁定以及 Claude 在特定任务上表现不透明等问题。讨论中涉及的核心技术亮点包括多模型路由、开源替代方案（如本地部署的开源 LLM）、prompt 与 agent 工作流的可移植性设计，以及如何在不牺牲 code-generation 质量的前提下降低对闭源 API 的依赖。适用场景为 AI 工程师评估 LLM 供应商策略、构建可切换后端的 agent 工具链，以及关注开源模型与闭源模型能力差距的团队。",
+      "tags": [
+        "large-language-model",
+        "code-generation",
+        "open-source",
+        "developer-tools",
+        "agent"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-29T05:15:45.318753+00:00"
+    },
+    {
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "source": "hackernews-top",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "hn_url": "https://news.ycombinator.com/item?id=51093851",
+      "description": "",
+      "hn_score": 819,
+      "comments": 292,
+      "collected_at": "2026-12-29T05:14:58.290217+00:00",
+      "published_at": "2026-12-29T05:14:58.290217+00:00",
+      "summary": "该项目用于检测 Claude Desktop 是否在本地执行了隐藏的设备指纹检查。它解决的是用户对闭源 AI 客户端隐私行为的可见性问题：通过监控文件系统、进程或网络行为，判断 Claude Desktop 是否在后台采集设备信息。核心技术亮点在于以轻量脚本或工具形式复现检测逻辑，让用户可自行验证客户端行为，而非依赖官方说明。适用于关注 AI 客户端隐私合规、安全审计及逆向分析 Claude Desktop 行为的开发者与安全研究人员。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "ai-assistant"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-29T05:15:46.526547+00:00"
+    },
+    {
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "source": "hackernews-top",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "hn_url": "https://news.ycombinator.com/item?id=51093501",
+      "description": "",
+      "hn_score": 702,
+      "comments": 340,
+      "collected_at": "2026-12-29T05:14:58.290217+00:00",
+      "published_at": "2026-12-29T05:14:58.290217+00:00",
+      "summary": "Linux man-pages 项目因缺乏资金而停止维护，该项目是 Linux 系统手册页（manual pages）的官方维护仓库，涵盖系统调用、C 库函数、内核接口等文档。其停止维护意味着 Linux 开发者将失去权威、及时更新的系统 API 参考文档，可能影响系统编程、调试和兼容性开发。核心技术亮点在于其长期作为内核与用户空间接口的权威文档来源，内容与内核版本同步演进。适用场景包括 Linux 系统编程、内核开发、嵌入式开发及需要查阅系统调用语义的工程实践。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "linux",
+        "documentation",
+        "systems-programming"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-29T05:15:47.956744+00:00"
+    },
+    {
+      "title": "Mosquito biting preferences at a large music festival",
+      "source": "hackernews-top",
+      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+      "hn_url": "https://news.ycombinator.com/item?id=51092939",
+      "description": "",
+      "hn_score": 151,
+      "comments": 85,
+      "collected_at": "2026-12-29T05:14:58.290217+00:00",
+      "published_at": "2026-12-29T05:14:58.290217+00:00",
+      "summary": "该条目是一项关于大型音乐节上蚊子叮咬偏好（Mosquito biting preferences）的实证研究，通过现场采集数据探究人群在户外大型活动中被蚊虫叮咬的个体差异与影响因素。研究解决了户外公共卫生与蚊媒疾病防控中“哪些人更易被叮咬”的实际问题，核心亮点在于依托真实音乐节场景进行大样本观察，结合个体特征（如体温、气味、饮酒行为等）分析叮咬偏好规律。该研究对公共卫生管理、户外活动防护产品设计及蚊媒传染病风险评估具有参考价值，但与 AI/LLM 工程技术领域关联度较低。",
+      "tags": [
+        "benchmark",
+        "multimodal",
+        "open-source"
+      ],
+      "score": 3.2,
+      "analyzed_at": "2026-12-29T05:15:49.357897+00:00"
+    },
+    {
+      "title": "Old cRPGs on a Cheap Plastic Handheld",
+      "source": "hackernews-top",
+      "url": "https://max.engineer/miyoo-flip-crpgs",
+      "hn_url": "https://news.ycombinator.com/item?id=51093092",
+      "description": "",
+      "hn_score": 107,
+      "comments": 33,
+      "collected_at": "2026-12-29T05:14:58.290217+00:00",
+      "published_at": "2026-12-29T05:14:58.290217+00:00",
+      "summary": "该条目讨论在廉价塑料掌机（如Anbernic/Miyoo类设备）上运行老式cRPG（经典角色扮演游戏）的实践。核心解决的是如何在低功耗、小屏幕、非标准输入设备的嵌入式Linux掌机上，通过模拟器、DOSBox/ScummVM等兼容层以及按键映射与显示缩放配置，获得可玩的老游戏体验。技术亮点在于掌机固件定制、模拟器性能调优、存档同步与前端启动器配置。适用场景为复古游戏爱好者、嵌入式Linux玩家及掌机DIY社区，对AI工程师的直接技术参考价值有限。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 3.2,
+      "analyzed_at": "2026-12-29T05:15:50.846946+00:00"
+    },
+    {
+      "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
+      "source": "hackernews-top",
+      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51036649",
+      "description": "",
+      "hn_score": 273,
+      "comments": 98,
+      "collected_at": "2026-12-29T05:14:58.290217+00:00",
+      "published_at": "2026-12-29T05:14:58.290217+00:00",
+      "summary": "该条目报道了一项利用 AI 图像分析技术从 1968 年太空拍摄的历史照片中识别出核试验闪光信号的研究。其核心在于将计算机视觉与历史遥感影像结合，解决早期核试验监测数据缺失或难以人工辨识的问题。技术亮点包括对低质量、老旧胶片影像的增强与模式识别，以及跨时空数据比对方法。该工作展示了 AI 在历史科学档案挖掘与核不扩散监测中的潜力，适用于遥感影像分析、历史数据复原及国防安全研究等场景。",
+      "tags": [
+        "multimodal",
+        "benchmark",
+        "reasoning"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-29T05:15:52.505642+00:00"
+    },
+    {
+      "title": "QBasically",
+      "source": "hackernews-top",
+      "url": "https://www.qbasically.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51089265",
+      "description": "",
+      "hn_score": 239,
+      "comments": 93,
+      "collected_at": "2026-12-29T05:14:58.290217+00:00",
+      "published_at": "2026-12-29T05:14:58.290217+00:00",
+      "summary": "QBasically 是 Hacker News 上获得 239 分的热门条目，从名称与来源判断，它是一款面向开发者的开源工具或库，旨在简化特定技术栈下的基础操作与集成流程。由于条目仅提供标题与热度数据，缺乏详细描述，其具体解决的问题与核心技术亮点无法从现有信息中确认，推测可能涉及开发者工具或工作流自动化方向。适用场景需结合项目实际文档进一步评估，当前信息不足以支撑深度技术判断。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 5.2,
+      "analyzed_at": "2026-12-29T05:15:53.680261+00:00"
+    },
+    {
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "source": "hackernews-top",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "hn_url": "https://news.ycombinator.com/item?id=51086611",
+      "description": "",
+      "hn_score": 1929,
+      "comments": 562,
+      "collected_at": "2026-12-29T05:14:58.290217+00:00",
+      "published_at": "2026-12-29T05:14:58.290217+00:00",
+      "summary": "该条目是 Hacker News 上关于 Anthropic 被指控窃取研究人员工作并封禁其账号的讨论帖，HN Score 达 1929，属于高热度社区争议事件。核心议题涉及 AI 公司对第三方研究者使用其模型 API 进行评测、蒸馏或安全研究时的账号封禁政策，以及由此引发的知识产权归属、服务条款边界和研究者权益问题。技术层面不涉及新模型或工具发布，但触及 LLM 服务商对 API 滥用检测、账号风控策略与学术研究豁免之间的张力。适用场景为关注 AI 平台治理、API 使用合规、开源社区与闭源厂商关系及 LLM 安全研究伦理的工程师和研究者。",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "benchmark",
+        "reasoning"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-29T05:15:56.042650+00:00"
+    },
+    {
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "source": "hackernews-top",
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "hn_url": "https://news.ycombinator.com/item?id=51086990",
+      "description": "",
+      "hn_score": 302,
+      "comments": 73,
+      "collected_at": "2026-12-29T05:14:58.290217+00:00",
+      "published_at": "2026-12-29T05:14:58.290217+00:00",
+      "summary": "该文记录了对 SpaceX Starlink 用户终端（Dishy）的硬件逆向工程实践，属于嵌入式安全与硬件 hacking 领域。作者通过拆解终端、分析固件与调试接口，探索了设备内部架构、启动流程及潜在攻击面，解决了消费级卫星终端黑盒不可观测的问题。核心技术亮点包括 UART/JTAG 调试口定位、固件提取与反汇编、以及绕过签名校验的探索路径。适用于硬件安全研究、嵌入式逆向工程学习及卫星通信设备安全评估场景，对 AI 工程师的直接实用价值有限。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "benchmark"
+      ],
+      "score": 5.6,
+      "analyzed_at": "2026-12-29T05:15:57.499589+00:00"
+    },
+    {
+      "title": "US launches airstrikes on Cuba",
+      "source": "hackernews-top",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "hn_url": "https://news.ycombinator.com/item?id=51083354",
+      "description": "",
+      "hn_score": 961,
+      "comments": 2091,
+      "collected_at": "2026-12-29T05:14:58.290217+00:00",
+      "published_at": "2026-12-29T05:14:58.290217+00:00",
+      "summary": "该条目为 Hacker News 首页高分新闻，标题称美国对古巴发动空袭，属于地缘政治突发新闻而非技术内容。条目仅包含标题与 HN Score 961 的热度数据，无正文描述、技术方案或工程细节，无法提取任何 AI/LLM 相关技术亮点。此类内容对 AI 工程师的技术选型、架构设计与开发实践没有直接参考价值，仅可作为时事背景信息了解社区关注焦点。适用场景限于新闻聚合与舆情观察，不涉及代码、模型、工具链或工程方法论。",
+      "tags": [
+        "news",
+        "geopolitics",
+        "hackernews"
+      ],
+      "score": 1.8,
+      "analyzed_at": "2026-12-29T05:15:58.788961+00:00"
+    },
+    {
+      "title": "Fraude – Anthropic Wall of Shame",
+      "source": "hackernews-top",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "hn_url": "https://news.ycombinator.com/item?id=51093899",
+      "description": "",
+      "hn_score": 466,
+      "comments": 93,
+      "collected_at": "2026-12-29T05:14:58.290217+00:00",
+      "published_at": "2026-12-29T05:14:58.290217+00:00",
+      "summary": "该条目是 Hacker News 上关于 Anthropic 的“Fraude – Anthropic Wall of Shame”的讨论帖，标题暗示其为一个记录或曝光 Anthropic 相关欺诈/滥用行为的社区页面。从标题和 HN 466 分的高热度看，它更可能是对 Anthropic 产品（如 Claude）使用条款、API 滥用、账号封禁或计费争议的集中吐槽与案例汇总，而非技术实现文章。核心价值在于反映开发者社区对 LLM 服务商治理透明度和公平性的关注，可作为评估 Anthropic 平台风险与合规边界的参考。适用场景为 AI 工程师在选择 LLM 供应商、设计合规策略或关注行业治理动态时的社区舆情参考。",
+      "tags": [
+        "large-language-model",
+        "developer-tools",
+        "open-source"
+      ],
+      "score": 5.2,
+      "analyzed_at": "2026-12-29T05:16:00.268113+00:00"
+    },
+    {
+      "title": "OpenSSH 10.7",
+      "source": "hackernews-top",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51087429",
+      "description": "",
+      "hn_score": 547,
+      "comments": 150,
+      "collected_at": "2026-12-29T05:14:58.290217+00:00",
+      "published_at": "2026-12-29T05:14:58.290217+00:00",
+      "summary": "OpenSSH 10.7 是 OpenBSD 项目发布的安全远程登录与文件传输工具套件的最新版本，属于基础设施级安全软件更新。该版本主要解决 SSH 协议栈中的安全漏洞修复、加密算法现代化以及兼容性问题，持续强化远程访问的默认安全性。核心技术亮点通常包括对旧版加密算法和密钥交换方法的弃用、对后量子密码学（post-quantum cryptography）相关实验性支持的推进、以及对 sshd 配置和证书验证流程的加固。适用场景为所有依赖 SSH 进行服务器运维、CI/CD 远程部署、云基础设施管理和安全文件传输的工程团队，尤其适合需要跟进安全基线合规的生产环境。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "security",
+        "infrastructure"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-29T05:16:01.839676+00:00"
+    }
+  ]
+}
