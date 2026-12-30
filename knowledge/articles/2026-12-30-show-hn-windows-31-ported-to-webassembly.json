@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-30-018",
+  "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+  "source": "hackernews-top",
+  "url": "https://john-leitch.github.io/win31.html",
+  "summary": "该项目将 Windows 3.1 直接移植到 WebAssembly，无需模拟器或虚拟机即可在浏览器中运行。它解决了传统操作系统模拟依赖重型虚拟化层、启动慢、资源占用高的问题。核心技术亮点在于将 x86 指令与系统调用直接编译为 Wasm 模块，绕过完整 CPU 仿真，实现接近原生的执行效率与极小的运行时开销。适用场景包括复古计算教学、浏览器内遗留软件演示、以及 WebAssembly 系统级编程的参考案例。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "benchmark"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-30T04:04:55.872392+00:00",
+  "analyzed_at": "2026-12-30T04:05:48.465382+00:00",
+  "organized_at": "2026-12-30T04:05:52.725133+00:00",
+  "status": "published"
+}

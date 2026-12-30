@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-30-019",
+  "title": "Small, quirky, needy: building language models from scratch [video]",
+  "source": "hackernews-top",
+  "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+  "summary": "这是一场关于从零构建小型语言模型的演讲视频，作者分享了训练一个体积小、行为古怪且需求感强的语言模型的全过程。内容聚焦于不依赖大规模预训练权重、完全自建 tokenizer、数据管道与训练循环的实践路径，核心亮点在于揭示小模型训练中的工程细节与反直觉现象（如模型对数据质量和训练配置的敏感度）。适合对 LLM 底层原理感兴趣、希望动手复现训练流程或探索边缘端小模型部署的工程师。",
+  "tags": [
+    "large-language-model",
+    "open-source",
+    "fine-tuning",
+    "developer-tools"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-30T04:04:55.872392+00:00",
+  "analyzed_at": "2026-12-30T04:05:51.294872+00:00",
+  "organized_at": "2026-12-30T04:05:52.725133+00:00",
+  "status": "published"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-30-001",
+  "title": "andrew-babo/gflow4ai",
+  "source": "github-trending",
+  "url": "https://github.com/andrew-babo/gflow4ai",
+  "summary": "gflow4ai 是一个开源 Windows 桌面应用，作为 Google Flow 的本地代理层，让 Claude、ChatGPT、Cursor 等支持 MCP/REST 的 AI agent 直接调用用户自己的 Google Flow 账号生成图像和视频。它解决了 AI agent 缺乏原生多模态生成能力、以及第三方生成服务账号与配额难以复用的痛点。核心亮点在于以 MCP/REST 双协议暴露生成接口，将桌面端账号会话封装为 agent 可调用的工具，并支持多种主流 agent 客户端接入。适用于需要让 coding agent 或对话式助手在本地工作流中产出视觉素材的开发者与创作者。",
+  "tags": [
+    "mcp",
+    "multimodal",
+    "agent",
+    "tool-use",
+    "open-source"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-30T04:04:55.750107+00:00",
+  "analyzed_at": "2026-12-30T04:05:01.038554+00:00",
+  "organized_at": "2026-12-30T04:05:52.725133+00:00",
+  "status": "published"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-30-016",
+  "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+  "source": "hackernews-top",
+  "url": "https://github.com/simeronAI/marlin",
+  "summary": "Marlin-4B 是一个仅 2.6GB 的 4B 参数开源语言模型，宣称在推理吞吐上达到 115 tokens/s，并在部分基准上超过 Mistral 24B 与 Gemma 12B。它主要解决小参数模型在本地或边缘设备上难以兼顾质量与速度的问题。核心技术亮点在于极小的模型体积配合高吞吐推理，强调单位算力下的性能效率。适用场景包括本地部署、低延迟对话、资源受限环境下的推理服务与轻量级 agent 后端。",
+  "tags": [
+    "large-language-model",
+    "open-source",
+    "benchmark",
+    "reasoning"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-30T04:04:55.872392+00:00",
+  "analyzed_at": "2026-12-30T04:05:44.637007+00:00",
+  "organized_at": "2026-12-30T04:05:52.725133+00:00",
+  "status": "published"
+}

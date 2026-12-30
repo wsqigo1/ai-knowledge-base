@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-30-005",
+  "title": "alesha-pro/Tundra",
+  "source": "github-trending",
+  "url": "https://github.com/alesha-pro/Tundra",
+  "summary": "Tundra 是一个面向 NVIDIA Ampere 架构 GPU 的 LLM 推理引擎，使用 C++ 编写并支持 GGUF 模型格式。它针对 Ampere 系列显卡（如 A100、RTX 30 系）的 Tensor Core 与显存带宽特性做底层优化，试图解决通用推理框架在特定硬件上利用率不足、延迟偏高的问题。核心技术亮点在于 Ampere-first 的 kernel 设计与 GGUF 量化模型加载，减少对 CUDA 生态通用层的依赖。适合需要在 Ampere 硬件上部署本地 LLM、追求低延迟推理的工程师，但项目仍处早期，社区规模较小。",
+  "tags": [
+    "large-language-model",
+    "open-source",
+    "developer-tools",
+    "benchmark"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-30T04:04:55.750107+00:00",
+  "analyzed_at": "2026-12-30T04:05:14.750601+00:00",
+  "organized_at": "2026-12-30T04:05:52.725133+00:00",
+  "status": "published"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-30-017",
+  "title": "String operations are evil",
+  "source": "hackernews-top",
+  "url": "https://boppreh.com/strings",
+  "summary": "该条目是一篇讨论字符串操作陷阱的技术文章，核心观点是字符串处理看似简单却容易引入性能、编码与安全缺陷。文章通过具体案例剖析了隐式编码转换、正则回溯、不可变字符串拼接开销等常见问题，并给出更安全的替代方案。技术亮点在于将语言层面的字符串语义与底层内存、Unicode 处理联系起来，强调边界条件与输入校验。适用于后端开发、文本处理管线、日志与解析器实现等场景，对 AI 工程师处理 tokenizer 与 prompt 拼接也有参考价值。",
+  "tags": [
+    "developer-tools",
+    "code-generation",
+    "prompt-engineering"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-30T04:04:55.872392+00:00",
+  "analyzed_at": "2026-12-30T04:05:47.262814+00:00",
+  "organized_at": "2026-12-30T04:05:52.725133+00:00",
+  "status": "published"
+}

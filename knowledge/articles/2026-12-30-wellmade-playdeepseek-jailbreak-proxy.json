@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-30-006",
+  "title": "wellmade-play/deepseek-jailbreak-proxy",
+  "source": "github-trending",
+  "url": "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
+  "summary": "这是一个面向 DeepSeek V4.1 Flash 1214 的本地代理工具，通过 OpenAI-compatible 接口封装模型调用，解决模型输出被安全策略拒绝时请求中断的问题。核心机制包括 refusal detection（拒绝检测）、自动 retry pipeline（重试流水线）以及 opencode 集成支持，可在检测到拒答后自动改写提示并重试，提升复杂任务下的可用性。适用于需要稳定调用 DeepSeek 进行代码生成、agent 工作流或本地开发调试的工程师，尤其适合配合 opencode 等 CLI 工具使用。",
+  "tags": [
+    "large-language-model",
+    "developer-tools",
+    "prompt-engineering",
+    "tool-use",
+    "open-source"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-30T04:04:55.750107+00:00",
+  "analyzed_at": "2026-12-30T04:05:15.910120+00:00",
+  "organized_at": "2026-12-30T04:05:52.725133+00:00",
+  "status": "published"
+}

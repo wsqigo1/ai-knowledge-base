@@ -1,0 +1,16 @@
+{
+  "id": "kb-2026-12-30-009",
+  "title": "A 26-year-old glibc bug that gives you root without a password",
+  "source": "hackernews-top",
+  "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+  "summary": "glibc 中存在长达 26 年的漏洞，攻击者无需密码即可获取 root 权限。该漏洞源于 glibc 的 NSS（Name Service Switch）模块加载机制，当系统调用 getpwnam 等函数时，若攻击者能控制特定环境变量或配置文件路径，可诱导 glibc 加载恶意共享库，从而以 root 权限执行任意代码。核心技术亮点在于漏洞潜伏时间极长且利用链简洁，影响几乎所有 Linux 发行版。适用场景为 Linux 系统安全审计、渗透测试与漏洞修复，对 AI 工程实践的直接关联度较低。",
+  "tags": [
+    "open-source",
+    "developer-tools"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-30T04:04:55.872392+00:00",
+  "analyzed_at": "2026-12-30T04:05:25.271812+00:00",
+  "organized_at": "2026-12-30T04:05:52.725133+00:00",
+  "status": "published"
+}

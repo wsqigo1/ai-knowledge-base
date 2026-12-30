@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-30-014",
+  "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+  "source": "hackernews-top",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+  "summary": "ConfusedTCP 是一个针对 Linux 内核 TCP 协议栈的远程内存破坏漏洞研究，在默认配置下即可触发，无需特殊内核参数或非默认模块。它揭示了 TCP 连接状态机与内存管理路径中的竞态/混淆缺陷，攻击者可借此实现远程 kernel memory corruption，进而可能提升为本地提权或拒绝服务。核心技术亮点在于对 TCP 状态转换与 sk_buff 生命周期处理的深度审计，以及构造可复现的远程触发序列。适用场景为 Linux 内核安全研究、漏洞挖掘方法论参考、以及云主机/容器宿主机等默认配置环境的威胁建模与加固评估。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "benchmark"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-30T04:04:55.872392+00:00",
+  "analyzed_at": "2026-12-30T04:05:40.745692+00:00",
+  "organized_at": "2026-12-30T04:05:52.725133+00:00",
+  "status": "published"
+}

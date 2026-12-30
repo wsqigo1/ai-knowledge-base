@@ -1,0 +1,390 @@
+{
+  "source": "hackernews-top",
+  "collected_at": "2026-12-30T04:04:56.588227+00:00",
+  "date": "2026-12-30",
+  "count": 20,
+  "items": [
+    {
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "source": "hackernews-top",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "hn_url": "https://news.ycombinator.com/item?id=51109070",
+      "description": "",
+      "hn_score": 851,
+      "comments": 341,
+      "collected_at": "2026-12-30T04:04:55.872392+00:00",
+      "published_at": "2026-12-30T04:04:55.872392+00:00",
+      "summary": "glibc 中存在长达 26 年的漏洞，攻击者无需密码即可获取 root 权限。该漏洞源于 glibc 的 NSS（Name Service Switch）模块加载机制，当系统调用 getpwnam 等函数时，若攻击者能控制特定环境变量或配置文件路径，可诱导 glibc 加载恶意共享库，从而以 root 权限执行任意代码。核心技术亮点在于漏洞潜伏时间极长且利用链简洁，影响几乎所有 Linux 发行版。适用场景为 Linux 系统安全审计、渗透测试与漏洞修复，对 AI 工程实践的直接关联度较低。",
+      "tags": [
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-30T04:05:25.271812+00:00"
+    },
+    {
+      "title": "Ask HN: Best short but information dense books?",
+      "source": "hackernews-top",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "hn_url": "https://news.ycombinator.com/item?id=51109767",
+      "description": "",
+      "hn_score": 380,
+      "comments": 285,
+      "collected_at": "2026-12-30T04:04:55.872392+00:00",
+      "published_at": "2026-12-30T04:04:55.872392+00:00",
+      "summary": "这是 Hacker News 上一条高热度讨论帖，主题是征集“篇幅短但信息密度高”的书籍推荐。帖子本身不是技术项目或论文，而是社区经验分享：参与者围绕如何用有限阅读时间获取最大知识密度，推荐了计算机科学、数学、工程实践等领域的经典短篇著作。核心价值在于社区筛选出的高信噪比书单，可作为工程师系统性补强基础知识的参考。适用场景是个人学习路径规划、技术团队读书会选书、以及希望快速建立领域认知框架的 AI 工程师。",
+      "tags": [
+        "developer-tools",
+        "open-source"
+      ],
+      "score": 4.5,
+      "analyzed_at": "2026-12-30T04:05:26.538306+00:00"
+    },
+    {
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "source": "hackernews-top",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51111927",
+      "description": "",
+      "hn_score": 183,
+      "comments": 13,
+      "collected_at": "2026-12-30T04:04:55.872392+00:00",
+      "published_at": "2026-12-30T04:04:55.872392+00:00",
+      "summary": "这是 Krebs on Security 网站（由安全记者 Brian Krebs 运营）成立 17 周年的纪念性文章，属于网络安全领域的里程碑式内容。该网站长期专注于调查性网络安全报道，涵盖数据泄露、勒索软件、网络犯罪团伙追踪、漏洞披露等议题，为安全从业者提供一手威胁情报与事件分析。其核心价值在于独立调查报道的深度与持续性，而非技术工具或代码实现。适用场景为安全研究人员、企业安全团队及关注网络犯罪动态的工程师日常情报跟踪。",
+      "tags": [
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 4.2,
+      "analyzed_at": "2026-12-30T04:05:28.075134+00:00"
+    },
+    {
+      "title": "Unauthorized exfiltration from a testing environment",
+      "source": "hackernews-top",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "hn_url": "https://news.ycombinator.com/item?id=51104011",
+      "description": "",
+      "hn_score": 1573,
+      "comments": 792,
+      "collected_at": "2026-12-30T04:04:55.872392+00:00",
+      "published_at": "2026-12-30T04:04:55.872392+00:00",
+      "summary": "这是一篇关于测试环境中未授权数据外泄（Unauthorized exfiltration）的安全事件分析文章，源自 Hacker News 高热度讨论（1573 分）。文章聚焦于测试/沙箱环境中的安全边界失效问题：当测试环境配置不当或权限隔离不严时，攻击者或内部人员可绕过访问控制，将敏感数据从测试环境外泄至外部。核心技术亮点在于对测试环境信任模型、网络出口管控、凭据管理与数据脱敏策略的剖析，揭示了“测试环境不重要”这一常见认知误区带来的实际风险。适用于安全工程师、DevOps/SRE 团队以及需要搭建隔离测试沙箱的 AI 工程团队，用于评估自身测试基础设施的暴露面与防护缺口。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-30T04:05:30.555119+00:00"
+    },
+    {
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "source": "hackernews-top",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "hn_url": "https://news.ycombinator.com/item?id=51106581",
+      "description": "",
+      "hn_score": 213,
+      "comments": 27,
+      "collected_at": "2026-12-30T04:04:55.872392+00:00",
+      "published_at": "2026-12-30T04:04:55.872392+00:00",
+      "summary": "这是一篇关于 QR 码发明者原昌宏（Masahiro Hara）的报道，讲述他在设计 QR 码时从与父亲下围棋的经历中获得灵感。QR 码解决了传统一维条形码信息容量有限、只能存储数字和少量字符的问题，通过二维矩阵编码实现大容量数据存储与高速读取。其核心技术亮点在于定位图案（finder pattern）设计借鉴了围棋棋盘的视觉参照逻辑，使扫描器能在任意角度快速识别和校正。该技术广泛应用于移动支付、产品溯源、物流追踪、票务验证等场景。对 AI 工程师而言，此条目属于技术史趣闻，与当前 LLM/Agent 工程实践无直接关联，但可作为信息编码与视觉定位设计的经典案例参考。",
+      "tags": [
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 3.2,
+      "analyzed_at": "2026-12-30T04:05:32.023132+00:00"
+    },
+    {
+      "title": "Europe's Electricity, Live",
+      "source": "hackernews-top",
+      "url": "https://380kv.eu/",
+      "hn_url": "https://news.ycombinator.com/item?id=51106419",
+      "description": "",
+      "hn_score": 623,
+      "comments": 252,
+      "collected_at": "2026-12-30T04:04:55.872392+00:00",
+      "published_at": "2026-12-30T04:04:55.872392+00:00",
+      "summary": "这是一个展示欧洲实时电力数据的可视化项目，将各国电网的发电结构、电力流向和碳排放强度以交互式地图形式呈现。它解决了电力数据分散、难以直观理解跨国电力交易与能源转型进程的问题。核心技术亮点在于实时数据聚合与可视化渲染，整合了ENTSO-E等公开数据源，支持按时间轴回放和区域对比。适用场景包括能源研究、电力市场分析、碳排放追踪以及公众科普教育，对关注欧洲能源政策和电网运行的工程师与研究者有较高参考价值。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "benchmark"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-30T04:05:33.387948+00:00"
+    },
+    {
+      "title": "Why is everyone making the same game?",
+      "source": "hackernews-top",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "hn_url": "https://news.ycombinator.com/item?id=51110905",
+      "description": "",
+      "hn_score": 381,
+      "comments": 259,
+      "collected_at": "2026-12-30T04:04:55.872392+00:00",
+      "published_at": "2026-12-30T04:04:55.872392+00:00",
+      "summary": "这是一篇讨论游戏开发同质化现象的 Hacker News 热帖，标题直指“为什么大家都在做同一款游戏”。文章从独立游戏与商业游戏市场切入，分析玩家注意力、平台推荐算法、Steam 等分发渠道的曝光机制以及成功模板的快速复制如何共同导致创意收敛。核心亮点在于将游戏设计选择与市场激励结构、风险规避心理和算法分发逻辑关联起来，揭示“同质化”并非单纯缺乏创意，而是理性经济行为的结果。对 AI 工程师而言，这一现象与模型微调、prompt 模板和 agent 工作流的趋同有类比价值，适合关注产品策略、推荐系统与创意工具设计的人群阅读。",
+      "tags": [
+        "developer-tools",
+        "workflow-automation",
+        "open-source"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2026-12-30T04:05:34.951721+00:00"
+    },
+    {
+      "title": "The next wave of software innovation will come from removing layers",
+      "source": "hackernews-top",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "hn_url": "https://news.ycombinator.com/item?id=51105149",
+      "description": "",
+      "hn_score": 155,
+      "comments": 73,
+      "collected_at": "2026-12-30T04:04:55.872392+00:00",
+      "published_at": "2026-12-30T04:04:55.872392+00:00",
+      "summary": "该文讨论软件创新的下一波机会在于“移除抽象层”，即通过减少中间层、直接利用底层能力来提升效率与性能。文章针对现代软件栈层层封装带来的延迟、复杂度和成本问题，提出回归简洁架构的思路，核心技术亮点在于对抽象层开销的批判性分析与去层化设计模式，适用于系统架构优化、开发者工具设计以及 AI 应用基础设施等场景。",
+      "tags": [
+        "developer-tools",
+        "workflow-automation",
+        "open-source"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-30T04:05:36.173514+00:00"
+    },
+    {
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "source": "hackernews-top",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "hn_url": "https://news.ycombinator.com/item?id=51113632",
+      "description": "",
+      "hn_score": 31,
+      "comments": 29,
+      "collected_at": "2026-12-30T04:04:55.872392+00:00",
+      "published_at": "2026-12-30T04:04:55.872392+00:00",
+      "summary": "该条目报道 Spotify 平台上头部 AI 生成音乐艺人在六个月内流失 68% 听众的现象，揭示 AI 音乐内容在真实消费场景中的留存困境。问题核心在于 AI 生成音乐缺乏持续创作能力与艺人 IP 黏性，听众尝鲜后迅速流失。技术层面涉及生成式音频模型的同质化输出、缺乏个性化演进与社区运营机制，导致内容生命周期极短。对 AI 工程师的启示在于：生成模型落地消费级产品时，需结合推荐系统、用户反馈闭环与长期内容策略，而非仅追求单次生成质量。适用于评估生成式 AI 产品的用户留存与商业化可行性。",
+      "tags": [
+        "multimodal",
+        "benchmark",
+        "open-source"
+      ],
+      "score": 5.2,
+      "analyzed_at": "2026-12-30T04:05:37.944208+00:00"
+    },
+    {
+      "title": "A £6 radar motion sensor that detects people through a closed door",
+      "source": "hackernews-top",
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+      "hn_url": "https://news.ycombinator.com/item?id=51098506",
+      "description": "",
+      "hn_score": 103,
+      "comments": 15,
+      "collected_at": "2026-12-30T04:04:55.872392+00:00",
+      "published_at": "2026-12-30T04:04:55.872392+00:00",
+      "summary": "一款售价约6英镑的雷达运动传感器，利用毫米波雷达信号穿透关闭的门检测人体存在与移动。它解决了传统PIR红外传感器无法穿墙、摄像头涉及隐私的问题，以极低成本实现非接触式人体感知。核心技术亮点在于毫米波雷达对非金属障碍物的穿透能力与多普勒运动检测，配合简单信号处理即可判断有人/无人及活动状态。适用场景包括智能家居自动化（如无人关灯）、老人跌倒/久坐监测、安防入侵检测及低功耗边缘设备集成。",
+      "tags": [
+        "open-source",
+        "multimodal",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-30T04:05:39.349779+00:00"
+    },
+    {
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "source": "hackernews-top",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "hn_url": "https://news.ycombinator.com/item?id=51109304",
+      "description": "",
+      "hn_score": 179,
+      "comments": 31,
+      "collected_at": "2026-12-30T04:04:55.872392+00:00",
+      "published_at": "2026-12-30T04:04:55.872392+00:00",
+      "summary": "ConfusedTCP 是一个针对 Linux 内核 TCP 协议栈的远程内存破坏漏洞研究，在默认配置下即可触发，无需特殊内核参数或非默认模块。它揭示了 TCP 连接状态机与内存管理路径中的竞态/混淆缺陷，攻击者可借此实现远程 kernel memory corruption，进而可能提升为本地提权或拒绝服务。核心技术亮点在于对 TCP 状态转换与 sk_buff 生命周期处理的深度审计，以及构造可复现的远程触发序列。适用场景为 Linux 内核安全研究、漏洞挖掘方法论参考、以及云主机/容器宿主机等默认配置环境的威胁建模与加固评估。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "benchmark"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-30T04:05:40.745692+00:00"
+    },
+    {
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "source": "hackernews-top",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "hn_url": "https://news.ycombinator.com/item?id=51108394",
+      "description": "",
+      "hn_score": 172,
+      "comments": 86,
+      "collected_at": "2026-12-30T04:04:55.872392+00:00",
+      "published_at": "2026-12-30T04:04:55.872392+00:00",
+      "summary": "这是一场关于隐私设计理念的演讲视频，核心观点是隐私应被视为实现其他目标（如信任、自主权、安全）的手段而非终极目的。演讲者批判了当前隐私工程中常见的\"合规驱动\"思维，指出过度聚焦隐私本身会导致产品体验受损、数据效用被低估，反而阻碍了真正有价值的隐私保护实践。技术亮点在于提出以\"隐私作为使能器\"的框架，将隐私决策与业务目标、用户信任建立直接挂钩，强调 threat modeling 和 data minimization 应服务于具体场景而非抽象原则。适用于隐私工程、数据治理、产品安全设计等场景，对 AI 系统中涉及用户数据处理的架构决策也有参考意义。",
+      "tags": [
+        "privacy",
+        "security",
+        "data-governance",
+        "product-design"
+      ],
+      "score": 6.5,
+      "analyzed_at": "2026-12-30T04:05:42.315995+00:00"
+    },
+    {
+      "title": "1700 rave tapes uploaded to the Internet Archive",
+      "source": "hackernews-top",
+      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51104263",
+      "description": "",
+      "hn_score": 404,
+      "comments": 131,
+      "collected_at": "2026-12-30T04:04:55.872392+00:00",
+      "published_at": "2026-12-30T04:04:55.872392+00:00",
+      "summary": "该条目报道了 1700 盘 rave（锐舞）磁带被上传至 Internet Archive 的事件，属于数字档案与文化保存类信息，而非 AI/LLM 技术内容。其解决的问题是早期电子音乐现场录音的长期保存与公开访问，核心亮点在于利用 Internet Archive 的开放存档基础设施实现大规模音频资料的数字化与可检索化。适用场景主要是音乐史研究、DJ 采样素材挖掘与文化档案管理，对 AI 工程师的直接技术价值有限。",
+      "tags": [
+        "open-source",
+        "multimodal",
+        "benchmark"
+      ],
+      "score": 2.8,
+      "analyzed_at": "2026-12-30T04:05:43.547671+00:00"
+    },
+    {
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "source": "hackernews-top",
+      "url": "https://github.com/simeronAI/marlin",
+      "hn_url": "https://news.ycombinator.com/item?id=51105330",
+      "description": "",
+      "hn_score": 474,
+      "comments": 123,
+      "collected_at": "2026-12-30T04:04:55.872392+00:00",
+      "published_at": "2026-12-30T04:04:55.872392+00:00",
+      "summary": "Marlin-4B 是一个仅 2.6GB 的 4B 参数开源语言模型，宣称在推理吞吐上达到 115 tokens/s，并在部分基准上超过 Mistral 24B 与 Gemma 12B。它主要解决小参数模型在本地或边缘设备上难以兼顾质量与速度的问题。核心技术亮点在于极小的模型体积配合高吞吐推理，强调单位算力下的性能效率。适用场景包括本地部署、低延迟对话、资源受限环境下的推理服务与轻量级 agent 后端。",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "benchmark",
+        "reasoning"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-30T04:05:44.637007+00:00"
+    },
+    {
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "source": "hackernews-top",
+      "url": "https://github.com/constantterm/gln",
+      "hn_url": "https://news.ycombinator.com/item?id=51102377",
+      "description": "",
+      "hn_score": 306,
+      "comments": 208,
+      "collected_at": "2026-12-30T04:04:55.872392+00:00",
+      "published_at": "2026-12-30T04:04:55.872392+00:00",
+      "summary": "该条目是一篇纯数学研究论文，主题为 GL_n 在数域上的 Langlands 互反律（Langlands reciprocity）与广义黎曼假设（Grand Riemann Hypothesis），属于代数数论与自守表示理论的前沿工作。它试图推进 Langlands 纲领中关于一般线性群的自守表示与伽罗瓦表示对应关系的证明，并探讨 GRH 框架下的相关结论。核心技术亮点在于将 Langlands 互反律与 GRH 结合，可能涉及迹公式、L-函数解析性质等深层工具。该内容与 AI 工程实践无直接关联，仅适合数学研究者或对理论计算机科学基础感兴趣的读者。",
+      "tags": [
+        "reasoning",
+        "benchmark"
+      ],
+      "score": 2.1,
+      "analyzed_at": "2026-12-30T04:05:45.976928+00:00"
+    },
+    {
+      "title": "String operations are evil",
+      "source": "hackernews-top",
+      "url": "https://boppreh.com/strings",
+      "hn_url": "https://news.ycombinator.com/item?id=51110347",
+      "description": "",
+      "hn_score": 107,
+      "comments": 57,
+      "collected_at": "2026-12-30T04:04:55.872392+00:00",
+      "published_at": "2026-12-30T04:04:55.872392+00:00",
+      "summary": "该条目是一篇讨论字符串操作陷阱的技术文章，核心观点是字符串处理看似简单却容易引入性能、编码与安全缺陷。文章通过具体案例剖析了隐式编码转换、正则回溯、不可变字符串拼接开销等常见问题，并给出更安全的替代方案。技术亮点在于将语言层面的字符串语义与底层内存、Unicode 处理联系起来，强调边界条件与输入校验。适用于后端开发、文本处理管线、日志与解析器实现等场景，对 AI 工程师处理 tokenizer 与 prompt 拼接也有参考价值。",
+      "tags": [
+        "developer-tools",
+        "code-generation",
+        "prompt-engineering"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-30T04:05:47.262814+00:00"
+    },
+    {
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "source": "hackernews-top",
+      "url": "https://john-leitch.github.io/win31.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51104864",
+      "description": "",
+      "hn_score": 103,
+      "comments": 52,
+      "collected_at": "2026-12-30T04:04:55.872392+00:00",
+      "published_at": "2026-12-30T04:04:55.872392+00:00",
+      "summary": "该项目将 Windows 3.1 直接移植到 WebAssembly，无需模拟器或虚拟机即可在浏览器中运行。它解决了传统操作系统模拟依赖重型虚拟化层、启动慢、资源占用高的问题。核心技术亮点在于将 x86 指令与系统调用直接编译为 Wasm 模块，绕过完整 CPU 仿真，实现接近原生的执行效率与极小的运行时开销。适用场景包括复古计算教学、浏览器内遗留软件演示、以及 WebAssembly 系统级编程的参考案例。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "benchmark"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-30T04:05:48.465382+00:00"
+    },
+    {
+      "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+      "source": "hackernews-top",
+      "url": "https://pentester.ca/blog/troomi",
+      "hn_url": "https://news.ycombinator.com/item?id=51108351",
+      "description": "",
+      "hn_score": 133,
+      "comments": 48,
+      "collected_at": "2026-12-30T04:04:55.872392+00:00",
+      "published_at": "2026-12-30T04:04:55.872392+00:00",
+      "summary": "Troomi 是一款面向儿童的智能手机品牌，宣称提供“军用级安全”保护，但安全研究者发现其实际实现存在严重漏洞。该产品试图解决家长对儿童设备使用安全的担忧，核心卖点包括内容过滤、应用管控和位置追踪。然而研究者披露其 API 缺乏认证、数据可被任意访问，所谓安全承诺形同虚设。此案例揭示了消费级儿童安全产品中普遍存在的安全工程缺陷，适用于安全审计、产品合规评估及家长选购参考。",
+      "tags": [
+        "security",
+        "consumer-product",
+        "vulnerability",
+        "privacy",
+        "mobile"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2026-12-30T04:05:49.975106+00:00"
+    },
+    {
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "source": "hackernews-top",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "hn_url": "https://news.ycombinator.com/item?id=51106023",
+      "description": "",
+      "hn_score": 248,
+      "comments": 27,
+      "collected_at": "2026-12-30T04:04:55.872392+00:00",
+      "published_at": "2026-12-30T04:04:55.872392+00:00",
+      "summary": "这是一场关于从零构建小型语言模型的演讲视频，作者分享了训练一个体积小、行为古怪且需求感强的语言模型的全过程。内容聚焦于不依赖大规模预训练权重、完全自建 tokenizer、数据管道与训练循环的实践路径，核心亮点在于揭示小模型训练中的工程细节与反直觉现象（如模型对数据质量和训练配置的敏感度）。适合对 LLM 底层原理感兴趣、希望动手复现训练流程或探索边缘端小模型部署的工程师。",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "fine-tuning",
+        "developer-tools"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-30T04:05:51.294872+00:00"
+    },
+    {
+      "title": "ChatGPT is not your friend",
+      "source": "hackernews-top",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51112813",
+      "description": "",
+      "hn_score": 120,
+      "comments": 131,
+      "collected_at": "2026-12-30T04:04:55.872392+00:00",
+      "published_at": "2026-12-30T04:04:55.872392+00:00",
+      "summary": "这是一篇来自 Hacker News 的评论性文章，探讨将 ChatGPT 等 LLM 聊天机器人拟人化（当作“朋友”）的风险与认知偏差。文章指出用户容易对 AI 产生过度信任和情感依赖，从而忽视其幻觉、缺乏真实理解、无责任承担能力等本质局限。核心观点强调应把 LLM 视为工具而非人格化伙伴，在 prompt 设计与产品交互中避免诱导拟人化预期。适用于 AI 产品设计、LLM 应用伦理评估及开发者对用户预期的管理场景。",
+      "tags": [
+        "large-language-model",
+        "ai-assistant",
+        "prompt-engineering",
+        "reasoning"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2026-12-30T04:05:52.591047+00:00"
+    }
+  ]
+}

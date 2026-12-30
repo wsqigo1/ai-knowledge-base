@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-30-004",
+  "title": "abedelez/assemblium",
+  "source": "github-trending",
+  "url": "https://github.com/abedelez/assemblium",
+  "summary": "assemblium 是一个用纯 x86-64 NASM 汇编实现、体积不足 1MB 的现代浏览器与 AI-agent 运行时，零 libc、零外部依赖。它试图解决浏览器引擎体积膨胀与依赖链复杂的问题，在极小的二进制内集成 PQ TLS 1.3、HTTP/3、H.264/AAC 解码与 MSE、Shadow DOM、Set-of-Mark 视觉标注、10 工具 MCP、Playwright CDP 控制以及 AVX2 JIT 的 WebGPU 与 DOOM 演示。技术亮点在于全汇编手写协议栈与 JIT，跨 Linux/Windows/macOS 三平台。适用于嵌入式、沙箱化 agent 浏览器、极简 headless 自动化等对体积与可控性敏感的场景。",
+  "tags": [
+    "agent",
+    "mcp",
+    "developer-tools",
+    "open-source",
+    "tool-use"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-30T04:04:55.750107+00:00",
+  "analyzed_at": "2026-12-30T04:05:13.482609+00:00",
+  "organized_at": "2026-12-30T04:05:52.725133+00:00",
+  "status": "published"
+}
