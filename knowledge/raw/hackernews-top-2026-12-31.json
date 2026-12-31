@@ -1,0 +1,393 @@
+{
+  "source": "hackernews-top",
+  "collected_at": "2026-12-31T04:16:32.330386+00:00",
+  "date": "2026-12-31",
+  "count": 20,
+  "items": [
+    {
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "source": "hackernews-top",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "hn_url": "https://news.ycombinator.com/item?id=51125724",
+      "description": "",
+      "hn_score": 405,
+      "comments": 242,
+      "collected_at": "2026-12-31T04:16:31.049294+00:00",
+      "published_at": "2026-12-31T04:16:31.049294+00:00",
+      "summary": "NIST 发布的密码算法迁移指南，系统梳理了从传统密码算法（如 RSA、ECC、SHA-2）向抗量子密码（PQC）算法过渡的路线图与时间表。该条目解决的核心问题是：面对量子计算对现有公钥密码体系的潜在威胁，工程团队需要明确何时、以何种顺序替换哪些算法，以及如何管理混合部署与兼容性风险。技术亮点在于给出了分阶段的迁移策略、算法选择建议（如 ML-KEM、ML-DSA、SLH-DSA 等标准化 PQC 算法）以及与现有 TLS、代码签名、固件验证等场景的衔接方式。适用于安全架构师、密码学工程师和需要做长期密码资产盘点的后端/基础设施团队。",
+      "tags": [
+        "benchmark",
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-31T04:16:58.332076+00:00"
+    },
+    {
+      "title": "Ladybird is now available for Windows",
+      "source": "hackernews-top",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "hn_url": "https://news.ycombinator.com/item?id=51120999",
+      "description": "",
+      "hn_score": 1002,
+      "comments": 472,
+      "collected_at": "2026-12-31T04:16:31.049294+00:00",
+      "published_at": "2026-12-31T04:16:31.049294+00:00",
+      "summary": "Ladybird 是一个从零开始独立编写的开源浏览器引擎，现已正式支持 Windows 平台。该项目旨在摆脱对 Chromium/Blink 和 Gecko 的依赖，提供真正独立、非衍生自现有引擎的浏览器实现，解决 Web 生态被少数引擎垄断的问题。核心技术亮点在于完全自研的渲染引擎、JavaScript 引擎（LibJS）和 Web 标准实现，采用现代 C++ 架构，强调规范符合性与安全性。适用场景包括浏览器引擎研究、Web 标准测试、嵌入式 Web 渲染以及对浏览器多样性有需求的开发者与组织。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "browser-engine",
+        "windows",
+        "web-standards"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-31T04:16:59.677026+00:00"
+    },
+    {
+      "title": "How LLMs work, an intuitive and visual guide",
+      "source": "hackernews-top",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "hn_url": "https://news.ycombinator.com/item?id=51120884",
+      "description": "",
+      "hn_score": 839,
+      "comments": 180,
+      "collected_at": "2026-12-31T04:16:31.049294+00:00",
+      "published_at": "2026-12-31T04:16:31.049294+00:00",
+      "summary": "这是一篇面向工程师的 LLM 工作原理可视化科普指南，通过直观图解拆解 Transformer 架构、tokenization、attention 机制、embedding 与自回归生成流程。它解决的是 LLM 内部机制过于抽象、文档晦涩导致工程师难以建立心智模型的问题。核心亮点在于用视觉化方式串联从输入文本到概率输出的完整链路，降低理解门槛。适合需要快速建立 LLM 基础认知的开发者、产品经理及准备深入 fine-tuning 或 prompt-engineering 的入门者。",
+      "tags": [
+        "large-language-model",
+        "reasoning",
+        "developer-tools"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2026-12-31T04:17:01.477787+00:00"
+    },
+    {
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "source": "hackernews-top",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51120890",
+      "description": "",
+      "hn_score": 238,
+      "comments": 105,
+      "collected_at": "2026-12-31T04:16:31.049294+00:00",
+      "published_at": "2026-12-31T04:16:31.049294+00:00",
+      "summary": "该条目讨论的是过去60年间蔬菜营养密度下降约一半的现象，属于农业与食品科学领域的研究话题，而非AI工程技术内容。核心议题是现代农业种植方式（土壤退化、高产品种选育、化肥使用等）对作物微量营养素含量的影响，涉及营养学、土壤科学与农业生产体系的交叉。对AI工程师而言，该条目与LLM、agent、RAG等技术栈无直接关联，仅在构建食品营养数据库、农业数据分析或健康推荐系统时可能作为背景知识参考。",
+      "tags": [
+        "open-source",
+        "benchmark"
+      ],
+      "score": 2.5,
+      "analyzed_at": "2026-12-31T04:17:02.775357+00:00"
+    },
+    {
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "source": "hackernews-top",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "hn_url": "https://news.ycombinator.com/item?id=51127182",
+      "description": "",
+      "hn_score": 205,
+      "comments": 52,
+      "collected_at": "2026-12-31T04:16:31.049294+00:00",
+      "published_at": "2026-12-31T04:16:31.049294+00:00",
+      "summary": "该 HN 条目讨论 Anthropic 在 Claude 产品中替换了此前被曝光的隐蔽监控/遥测组件（代号 Umber Finch），换成了新的 Glistening Summit。核心问题是 AI 助手客户端在用户不知情下收集数据、缺乏透明度，引发隐私与信任争议。技术亮点在于对客户端遥测机制的逆向分析与对比，揭示新组件的行为差异与数据流向。对 AI 工程师而言，适用于评估 LLM 产品隐私合规、客户端安全审计及企业部署前的数据治理审查，但缺乏官方技术文档支撑，需结合一手分析验证。",
+      "tags": [
+        "large-language-model",
+        "ai-assistant",
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-31T04:17:04.228987+00:00"
+    },
+    {
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "source": "hackernews-top",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51125212",
+      "description": "",
+      "hn_score": 129,
+      "comments": 41,
+      "collected_at": "2026-12-31T04:16:31.049294+00:00",
+      "published_at": "2026-12-31T04:16:31.049294+00:00",
+      "summary": "这是关于 Busy Beaver 函数 BBB(3,3) 下界突破的数学研究条目，证明该值大于 10↑↑↑3（三箭头超运算）。它解决的是可计算性理论中 Busy Beaver 函数精确值难以界定的经典难题，通过构造特定图灵机并验证其停机行为来给出新的下界。核心技术亮点在于对 3 状态 3 符号图灵机的穷举搜索与形式化验证，涉及超大规模状态空间剪枝和停机证明。该成果对理论计算机科学、可计算性研究及形式化验证领域有参考价值，但与 AI 工程实践的直接关联较弱。",
+      "tags": [
+        "reasoning",
+        "benchmark",
+        "open-source"
+      ],
+      "score": 4.2,
+      "analyzed_at": "2026-12-31T04:17:05.578773+00:00"
+    },
+    {
+      "title": "Down the USB-C rabbit hole",
+      "source": "hackernews-top",
+      "url": "https://chuck.is/usb-c/",
+      "hn_url": "https://news.ycombinator.com/item?id=51121362",
+      "description": "",
+      "hn_score": 356,
+      "comments": 220,
+      "collected_at": "2026-12-31T04:16:31.049294+00:00",
+      "published_at": "2026-12-31T04:16:31.049294+00:00",
+      "summary": "这是一篇关于 USB-C 协议栈与硬件调试的深度技术文章，作者记录了逆向分析 USB-C 接口行为、排查充电与数据传输异常的全过程。文章针对 USB-C 生态中协议复杂、厂商实现不一致导致的实际兼容性问题，展示了如何借助逻辑分析仪、协议抓包和固件层分析定位问题根因。核心技术亮点在于对 USB Power Delivery 协商流程、Alternate Mode 切换以及 CC 线信号时序的细致拆解，并给出了可复现的调试方法论。适用于嵌入式硬件工程师、消费电子固件开发者以及需要排查 USB-C 兼容性故障的从业者参考。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-31T04:17:06.908218+00:00"
+    },
+    {
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "source": "hackernews-top",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "hn_url": "https://news.ycombinator.com/item?id=51120843",
+      "description": "",
+      "hn_score": 450,
+      "comments": 143,
+      "collected_at": "2026-12-31T04:16:31.049294+00:00",
+      "published_at": "2026-12-31T04:16:31.049294+00:00",
+      "summary": "Shrooms.md 是一个面向 AI agent 的开源项目，以 Markdown 文件形式提供类似“娱乐性药物”的模拟效果，让 agent 在运行时进入不同的“精神状态”（如幻觉、亢奋、偏执等），用于测试和探索 LLM agent 在非标准认知模式下的行为表现。它解决的是 agent 行为多样性不足、压力测试场景单一的问题，通过轻量级的 prompt/配置注入即可改变 agent 的推理风格与输出倾向。核心技术亮点在于以极简的 Markdown 定义实现可插拔的“状态调制”，无需 fine-tuning 或复杂框架。适用于 agent 鲁棒性评估、红队测试、创意生成实验以及教学演示等场景。",
+      "tags": [
+        "agent",
+        "prompt-engineering",
+        "open-source",
+        "benchmark",
+        "large-language-model"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-31T04:17:09.123492+00:00"
+    },
+    {
+      "title": "RSS is the modern web at a more sensible pace",
+      "source": "hackernews-top",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51123718",
+      "description": "",
+      "hn_score": 356,
+      "comments": 136,
+      "collected_at": "2026-12-31T04:16:31.049294+00:00",
+      "published_at": "2026-12-31T04:16:31.049294+00:00",
+      "summary": "这是一篇关于 RSS 作为现代 Web 信息获取方式的观点文章，主张以更从容的节奏消费网络内容。文章针对信息过载、算法推荐流和社交媒体噪音问题，提出 RSS 作为去中心化、用户自主控制的订阅机制，让读者按自己的节奏获取更新。核心技术亮点在于 RSS/Atom 协议的开放标准、feed reader 生态以及自托管聚合工具（如 FreshRSS、Miniflux）的复兴，强调无算法干预、无追踪、可过滤的内容管道。适用场景包括开发者、研究者构建个人知识输入流，以及需要稳定追踪技术博客、开源项目发布和新闻源的工程师。",
+      "tags": [
+        "developer-tools",
+        "workflow-automation",
+        "open-source"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2026-12-31T04:17:10.616866+00:00"
+    },
+    {
+      "title": "Terminal Graphics Kit",
+      "source": "hackernews-top",
+      "url": "https://www.tgk.dev/",
+      "hn_url": "https://news.ycombinator.com/item?id=51123381",
+      "description": "",
+      "hn_score": 132,
+      "comments": 67,
+      "collected_at": "2026-12-31T04:16:31.049294+00:00",
+      "published_at": "2026-12-31T04:16:31.049294+00:00",
+      "summary": "Terminal Graphics Kit 是一个面向终端环境的图形渲染工具包，旨在让开发者在纯文本终端中实现图像、图表和富媒体内容的可视化展示。它解决了传统 CLI 工具缺乏图形表达能力的问题，使终端应用能够呈现更直观的交互界面。核心技术亮点包括基于字符的像素级渲染、跨终端兼容性处理以及对多种图形格式的支持。该工具适用于构建 TUI 应用、终端仪表盘、数据可视化工具以及需要富媒体输出的开发者工具场景，对 AI 工程师在构建 CLI 交互界面时具有参考价值。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-31T04:17:11.935867+00:00"
+    },
+    {
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "source": "hackernews-top",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51076195",
+      "description": "",
+      "hn_score": 177,
+      "comments": 57,
+      "collected_at": "2026-12-31T04:16:31.049294+00:00",
+      "published_at": "2026-12-31T04:16:31.049294+00:00",
+      "summary": "该文章深入剖析了一个鲜为人知的硬件 JVM 实现，展示了如何在 ARM 架构上直接运行 Java 字节码。它解决了传统 JVM 在嵌入式或资源受限 ARM 设备上性能与内存开销过大的问题，核心亮点在于绕过软件解释器，利用硬件特性实现字节码执行，并详细拆解了其指令映射与内存模型设计。适合对 JVM 底层实现、嵌入式 Java 或 ARM 平台优化感兴趣的工程师阅读。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "benchmark"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-31T04:17:12.990901+00:00"
+    },
+    {
+      "title": "Oooops they did it again [video]",
+      "source": "hackernews-top",
+      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+      "hn_url": "https://news.ycombinator.com/item?id=51112272",
+      "description": "",
+      "hn_score": 70,
+      "comments": 30,
+      "collected_at": "2026-12-31T04:16:31.049294+00:00",
+      "published_at": "2026-12-31T04:16:31.049294+00:00",
+      "summary": "该条目是 Hacker News 上一条仅含视频链接的讨论帖，标题“Oooops they did it again”指向某技术演示或发布视频，但描述与附加信息均未提供具体内容，无法确认其涉及的具体技术栈、解决的问题或核心亮点。从 HN Score 70 判断，该视频在社区内有一定关注度，可能涉及 AI 或软件工程领域的热点话题，但缺乏可验证的技术细节，无法评估其实际工程价值。适用场景不明，建议补充视频主题与关键内容后再做判断。",
+      "tags": [
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 3.5,
+      "analyzed_at": "2026-12-31T04:17:14.213268+00:00"
+    },
+    {
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "source": "hackernews-top",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "hn_url": "https://news.ycombinator.com/item?id=51118740",
+      "description": "",
+      "hn_score": 186,
+      "comments": 53,
+      "collected_at": "2026-12-31T04:16:31.049294+00:00",
+      "published_at": "2026-12-31T04:16:31.049294+00:00",
+      "summary": "该演讲探讨通过终端环境变量（如TERM=xterm-256color）对在线用户进行指纹识别与追踪的技术。它揭示了看似无害的终端配置如何成为浏览器指纹之外的隐蔽识别向量，解决传统Web指纹在CLI/SSH场景下失效的问题。核心技术亮点在于利用终端类型、颜色能力、环境变量组合等特征构建高熵指纹，并分析其稳定性与碰撞率。适用于安全研究、隐私保护、反欺诈及终端会话管理场景，对AI工程师理解工具链指纹与沙箱隔离亦有参考价值。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "benchmark"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2026-12-31T04:17:15.591395+00:00"
+    },
+    {
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "source": "hackernews-top",
+      "url": "https://news.ycombinator.com/item?id=51090202",
+      "hn_url": "https://news.ycombinator.com/item?id=51090202",
+      "description": "",
+      "hn_score": 1100,
+      "comments": 742,
+      "collected_at": "2026-12-31T04:16:31.049294+00:00",
+      "published_at": "2026-12-31T04:16:31.049294+00:00",
+      "summary": "Hacker News 上一条高热度讨论帖，提问者称某公司招聘编码测试要求候选人授予 Full Disk Access 权限，质疑这种做法是否已成为常态。帖子聚焦招聘环节中的隐私与安全边界问题：Full Disk Access 在 macOS 上几乎等同于读取用户全部文件与敏感数据，将其作为 coding test 的前置条件存在明显越权风险。讨论核心在于区分合理的技术评估需求（如沙箱化运行环境、容器隔离）与不必要的高权限索取，并涉及招聘方对候选人设备的信任模型、企业合规与数据保护责任。适用于开发者招聘流程设计、安全合规审查及求职者风险识别等场景。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 5.2,
+      "analyzed_at": "2026-12-31T04:17:17.066673+00:00"
+    },
+    {
+      "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+      "source": "hackernews-top",
+      "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+      "hn_url": "https://news.ycombinator.com/item?id=51121758",
+      "description": "",
+      "hn_score": 280,
+      "comments": 233,
+      "collected_at": "2026-12-31T04:16:31.049294+00:00",
+      "published_at": "2026-12-31T04:16:31.049294+00:00",
+      "summary": "IBM 宣布其咨询部门大多数岗位不再提供美国工作签证担保，仅保留少数例外。该政策针对的是人才招聘与移民合规问题，而非技术产品，核心影响在于跨国 AI 工程师的就业路径与人才流动策略。对 AI 工程师而言，这意味着依赖 H-1B 等签证赴美从事咨询类 AI 落地的通道收窄，需更关注雇主担保政策、远程协作或本地化岗位。适用场景为求职决策、跨国团队组建与人才市场分析。",
+      "tags": [
+        "developer-tools",
+        "workflow-automation",
+        "open-source"
+      ],
+      "score": 3.2,
+      "analyzed_at": "2026-12-31T04:17:18.418816+00:00"
+    },
+    {
+      "title": "A rare portrait of the newsroom on the night the Titanic sank",
+      "source": "hackernews-top",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51077779",
+      "description": "",
+      "hn_score": 171,
+      "comments": 118,
+      "collected_at": "2026-12-31T04:16:31.049294+00:00",
+      "published_at": "2026-12-31T04:16:31.049294+00:00",
+      "summary": "这是一篇关于泰坦尼克号沉没当晚新闻编辑室运作的历史叙事文章，通过罕见的一手资料还原了当时新闻机构在突发灾难中的信息采集与报道流程。文章不涉及任何 AI 或软件工程技术，核心价值在于展示早期新闻业在通信受限条件下的应急响应机制与信息核实方式。对 AI 工程师而言，其参考意义仅限于作为信息传播与危机响应的历史案例，缺乏可迁移的技术方法或工程实践。",
+      "tags": [
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 2.1,
+      "analyzed_at": "2026-12-31T04:17:19.609784+00:00"
+    },
+    {
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "source": "hackernews-top",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "hn_url": "https://news.ycombinator.com/item?id=51125217",
+      "description": "",
+      "hn_score": 178,
+      "comments": 60,
+      "collected_at": "2026-12-31T04:16:31.049294+00:00",
+      "published_at": "2026-12-31T04:16:31.049294+00:00",
+      "summary": "美国、英国、澳大利亚等五眼联盟国家联合发布后量子密码（PQC）迁移后续声明，重申2030-2035年前完成关键系统向抗量子算法迁移的时间表，并呼吁产业界加速采用NIST标准化的ML-KEM、ML-DSA等算法。该声明解决的是量子计算成熟后现有RSA/ECC公钥体系被破解的长期安全风险，核心亮点在于跨国政府统一迁移路线图、明确遗留系统清点与密码敏捷性（crypto-agility）要求，并强调供应链协同。适用于金融、政务、云服务、IoT等需长期保护数据机密性的系统架构师与安全工程师，对AI基础设施的长期密钥管理也有参考意义。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.5,
+      "analyzed_at": "2026-12-31T04:17:21.060795+00:00"
+    },
+    {
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "source": "hackernews-top",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51121955",
+      "description": "",
+      "hn_score": 475,
+      "comments": 392,
+      "collected_at": "2026-12-31T04:16:31.049294+00:00",
+      "published_at": "2026-12-31T04:16:31.049294+00:00",
+      "summary": "该条目为 Hacker News 热门讨论，标题称 SpaceX 使用 Anthropic 的 AI 模型训练 Grok，引发对模型训练数据来源、跨厂商模型蒸馏与合规性的争议。核心问题在于：大模型训练中是否允许使用竞争对手模型的输出作为训练信号，以及此类做法在商业合同与开源许可下的边界。技术亮点涉及模型蒸馏（distillation）、合成数据生成与训练管线设计，但条目本身仅为新闻标题与讨论热度，缺乏可复现的技术细节或论文支撑。适用场景主要是 AI 工程师关注模型训练合规性、数据来源治理与竞品模型使用策略时的行业动态参考。",
+      "tags": [
+        "large-language-model",
+        "fine-tuning",
+        "benchmark",
+        "open-source"
+      ],
+      "score": 5.2,
+      "analyzed_at": "2026-12-31T04:17:22.660708+00:00"
+    },
+    {
+      "title": "Debunking the cats vs. snakes response time myth",
+      "source": "hackernews-top",
+      "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+      "hn_url": "https://news.ycombinator.com/item?id=51119282",
+      "description": "",
+      "hn_score": 112,
+      "comments": 85,
+      "collected_at": "2026-12-31T04:16:31.049294+00:00",
+      "published_at": "2026-12-31T04:16:31.049294+00:00",
+      "summary": "该条目针对“猫 vs. 蛇”响应时间迷思进行辟谣，核心是澄清不同模型或系统在延迟表现上的常见误解。文章通过实测数据对比，揭示响应时间差异并非由表面因素决定，而是受模型架构、推理负载、网络条件等多重因素影响。技术亮点在于提供可复现的基准测试方法与延迟分解分析，帮助工程师建立正确的性能评估框架。适用于AI系统选型、延迟优化和性能基准测试场景，对关注LLM推理效率的开发者有参考价值。",
+      "tags": [
+        "benchmark",
+        "large-language-model",
+        "reasoning",
+        "developer-tools"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-31T04:17:23.986277+00:00"
+    },
+    {
+      "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+      "source": "hackernews-top",
+      "url": "https://arxiv.org/abs/2612.40127",
+      "hn_url": "https://news.ycombinator.com/item?id=51125566",
+      "description": "",
+      "hn_score": 115,
+      "comments": 39,
+      "collected_at": "2026-12-31T04:16:31.049294+00:00",
+      "published_at": "2026-12-31T04:16:31.049294+00:00",
+      "summary": "该研究探讨开放式生成任务中 LLM 输出与人类偏好之间的系统性错位：模型倾向于生成人类强烈排斥的内容，并提出“Revision”框架，通过迭代修订机制让模型自我纠正或对齐人类判断。核心亮点在于将偏好对齐从封闭式评分扩展到开放式领域，引入修订循环与人类反馈驱动的评估流程，揭示模型在开放任务中的偏好偏差模式。适用于内容安全审核、创意写作辅助、对话系统对齐及开放式生成质量评估等场景。",
+      "tags": [
+        "large-language-model",
+        "reasoning",
+        "benchmark",
+        "prompt-engineering"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2026-12-31T04:17:25.292570+00:00"
+    }
+  ]
+}

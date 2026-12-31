@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-31-008",
+  "title": "Heman10x-NGU/llama.blood",
+  "source": "github-trending",
+  "url": "https://github.com/Heman10x-NGU/llama.blood",
+  "summary": "该项目用 Blood 语言重写了 llama.cpp 的核心推理引擎，并针对 Apple Metal 与 NVIDIA CUDA 做了后端适配，目标是解决共享前缀（shared-prefix）场景下多 agent 推理的重复计算开销。技术亮点包括：共享前缀缓存带来最高 3.92x 加速、685 KB 的零网络依赖 CLI 二进制、同时兼容 OpenAI 与 Anthropic 的 API 接口，以及用 Blood 语言实现底层推理栈的探索性尝试。适用场景为本地部署的 Claude Code 类 agent 工作流、多轮共享上下文的批量推理，以及需要轻量离线 CLI 的开发者工具链。",
+  "tags": [
+    "large-language-model",
+    "agent",
+    "developer-tools",
+    "open-source",
+    "benchmark"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-31T04:16:30.925553+00:00",
+  "analyzed_at": "2026-12-31T04:16:56.836478+00:00",
+  "organized_at": "2026-12-31T04:17:25.384930+00:00",
+  "status": "published"
+}

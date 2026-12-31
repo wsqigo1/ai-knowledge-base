@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-31-016",
+  "title": "ARMing Java: digging into an obscure hardware JVM",
+  "source": "hackernews-top",
+  "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+  "summary": "该文章深入剖析了一个鲜为人知的硬件 JVM 实现，展示了如何在 ARM 架构上直接运行 Java 字节码。它解决了传统 JVM 在嵌入式或资源受限 ARM 设备上性能与内存开销过大的问题，核心亮点在于绕过软件解释器，利用硬件特性实现字节码执行，并详细拆解了其指令映射与内存模型设计。适合对 JVM 底层实现、嵌入式 Java 或 ARM 平台优化感兴趣的工程师阅读。",
+  "tags": [
+    "developer-tools",
+    "open-source",
+    "benchmark"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-31T04:16:31.049294+00:00",
+  "analyzed_at": "2026-12-31T04:17:12.990901+00:00",
+  "organized_at": "2026-12-31T04:17:25.384930+00:00",
+  "status": "published"
+}

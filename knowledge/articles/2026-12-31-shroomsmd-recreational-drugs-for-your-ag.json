@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-31-014",
+  "title": "Shrooms.md – recreational drugs for your agent",
+  "source": "hackernews-top",
+  "url": "https://github.com/xraymemory/shrooms.md",
+  "summary": "Shrooms.md 是一个面向 AI agent 的开源项目，以 Markdown 文件形式提供类似“娱乐性药物”的模拟效果，让 agent 在运行时进入不同的“精神状态”（如幻觉、亢奋、偏执等），用于测试和探索 LLM agent 在非标准认知模式下的行为表现。它解决的是 agent 行为多样性不足、压力测试场景单一的问题，通过轻量级的 prompt/配置注入即可改变 agent 的推理风格与输出倾向。核心技术亮点在于以极简的 Markdown 定义实现可插拔的“状态调制”，无需 fine-tuning 或复杂框架。适用于 agent 鲁棒性评估、红队测试、创意生成实验以及教学演示等场景。",
+  "tags": [
+    "agent",
+    "prompt-engineering",
+    "open-source",
+    "benchmark",
+    "large-language-model"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-31T04:16:31.049294+00:00",
+  "analyzed_at": "2026-12-31T04:17:09.123492+00:00",
+  "organized_at": "2026-12-31T04:17:25.384930+00:00",
+  "status": "published"
+}

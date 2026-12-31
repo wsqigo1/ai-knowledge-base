@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-31-019",
+  "title": "Debunking the cats vs. snakes response time myth",
+  "source": "hackernews-top",
+  "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+  "summary": "该条目针对“猫 vs. 蛇”响应时间迷思进行辟谣，核心是澄清不同模型或系统在延迟表现上的常见误解。文章通过实测数据对比，揭示响应时间差异并非由表面因素决定，而是受模型架构、推理负载、网络条件等多重因素影响。技术亮点在于提供可复现的基准测试方法与延迟分解分析，帮助工程师建立正确的性能评估框架。适用于AI系统选型、延迟优化和性能基准测试场景，对关注LLM推理效率的开发者有参考价值。",
+  "tags": [
+    "benchmark",
+    "large-language-model",
+    "reasoning",
+    "developer-tools"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-31T04:16:31.049294+00:00",
+  "analyzed_at": "2026-12-31T04:17:23.986277+00:00",
+  "organized_at": "2026-12-31T04:17:25.384930+00:00",
+  "status": "published"
+}

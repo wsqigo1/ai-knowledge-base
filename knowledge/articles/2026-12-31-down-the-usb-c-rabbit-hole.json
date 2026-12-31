@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-31-013",
+  "title": "Down the USB-C rabbit hole",
+  "source": "hackernews-top",
+  "url": "https://chuck.is/usb-c/",
+  "summary": "这是一篇关于 USB-C 协议栈与硬件调试的深度技术文章，作者记录了逆向分析 USB-C 接口行为、排查充电与数据传输异常的全过程。文章针对 USB-C 生态中协议复杂、厂商实现不一致导致的实际兼容性问题，展示了如何借助逻辑分析仪、协议抓包和固件层分析定位问题根因。核心技术亮点在于对 USB Power Delivery 协商流程、Alternate Mode 切换以及 CC 线信号时序的细致拆解，并给出了可复现的调试方法论。适用于嵌入式硬件工程师、消费电子固件开发者以及需要排查 USB-C 兼容性故障的从业者参考。",
+  "tags": [
+    "developer-tools",
+    "open-source",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-31T04:16:31.049294+00:00",
+  "analyzed_at": "2026-12-31T04:17:06.908218+00:00",
+  "organized_at": "2026-12-31T04:17:25.384930+00:00",
+  "status": "published"
+}

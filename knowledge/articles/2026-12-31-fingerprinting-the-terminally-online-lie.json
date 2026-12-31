@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-31-017",
+  "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+  "source": "hackernews-top",
+  "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+  "summary": "该演讲探讨通过终端环境变量（如TERM=xterm-256color）对在线用户进行指纹识别与追踪的技术。它揭示了看似无害的终端配置如何成为浏览器指纹之外的隐蔽识别向量，解决传统Web指纹在CLI/SSH场景下失效的问题。核心技术亮点在于利用终端类型、颜色能力、环境变量组合等特征构建高熵指纹，并分析其稳定性与碰撞率。适用于安全研究、隐私保护、反欺诈及终端会话管理场景，对AI工程师理解工具链指纹与沙箱隔离亦有参考价值。",
+  "tags": [
+    "developer-tools",
+    "open-source",
+    "benchmark"
+  ],
+  "score": 6.2,
+  "collected_at": "2026-12-31T04:16:31.049294+00:00",
+  "analyzed_at": "2026-12-31T04:17:15.591395+00:00",
+  "organized_at": "2026-12-31T04:17:25.384930+00:00",
+  "status": "published"
+}

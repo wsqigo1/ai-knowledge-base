@@ -1,0 +1,17 @@
+{
+  "id": "kb-2026-12-31-009",
+  "title": "NIST – Cryptographic Algorithm Transitions",
+  "source": "hackernews-top",
+  "url": "https://csrc.nist.gov/projects/crypto-transitions",
+  "summary": "NIST 发布的密码算法迁移指南，系统梳理了从传统密码算法（如 RSA、ECC、SHA-2）向抗量子密码（PQC）算法过渡的路线图与时间表。该条目解决的核心问题是：面对量子计算对现有公钥密码体系的潜在威胁，工程团队需要明确何时、以何种顺序替换哪些算法，以及如何管理混合部署与兼容性风险。技术亮点在于给出了分阶段的迁移策略、算法选择建议（如 ML-KEM、ML-DSA、SLH-DSA 等标准化 PQC 算法）以及与现有 TLS、代码签名、固件验证等场景的衔接方式。适用于安全架构师、密码学工程师和需要做长期密码资产盘点的后端/基础设施团队。",
+  "tags": [
+    "benchmark",
+    "open-source",
+    "developer-tools"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-31T04:16:31.049294+00:00",
+  "analyzed_at": "2026-12-31T04:16:58.332076+00:00",
+  "organized_at": "2026-12-31T04:17:25.384930+00:00",
+  "status": "published"
+}

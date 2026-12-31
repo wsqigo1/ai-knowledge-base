@@ -1,0 +1,19 @@
+{
+  "id": "kb-2026-12-31-004",
+  "title": "lusor-ai/phone-cli",
+  "source": "github-trending",
+  "url": "https://github.com/lusor-ai/phone-cli",
+  "summary": "lusor-ai/phone-cli 是一个用 Rust 编写的命令行工具，用于通过 CLI 或 MCP 协议控制真实 iPhone（iOS 27+，无需 Xcode）和 Android 设备。它解决 AI agent 与移动设备交互时缺乏统一、轻量控制接口的问题，让 agent 能直接操作真机而非模拟器。核心技术亮点包括：零 Xcode 依赖的 iOS 自动化、基于 adb 的 Android 控制、MCP 协议集成以对接 LLM 工具链，以及 Rust 带来的高性能与跨平台能力。适用场景为 AI agent 移动端自动化测试、真机 UI 操作、移动端数据采集与端到端工作流编排。",
+  "tags": [
+    "mcp",
+    "agent",
+    "tool-use",
+    "workflow-automation",
+    "developer-tools"
+  ],
+  "score": 7.2,
+  "collected_at": "2026-12-31T04:16:30.925553+00:00",
+  "analyzed_at": "2026-12-31T04:16:49.628273+00:00",
+  "organized_at": "2026-12-31T04:17:25.384930+00:00",
+  "status": "published"
+}

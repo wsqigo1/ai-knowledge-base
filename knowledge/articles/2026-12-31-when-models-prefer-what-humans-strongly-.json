@@ -1,0 +1,18 @@
+{
+  "id": "kb-2026-12-31-020",
+  "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+  "source": "hackernews-top",
+  "url": "https://arxiv.org/abs/2612.40127",
+  "summary": "该研究探讨开放式生成任务中 LLM 输出与人类偏好之间的系统性错位：模型倾向于生成人类强烈排斥的内容，并提出“Revision”框架，通过迭代修订机制让模型自我纠正或对齐人类判断。核心亮点在于将偏好对齐从封闭式评分扩展到开放式领域，引入修订循环与人类反馈驱动的评估流程，揭示模型在开放任务中的偏好偏差模式。适用于内容安全审核、创意写作辅助、对话系统对齐及开放式生成质量评估等场景。",
+  "tags": [
+    "large-language-model",
+    "reasoning",
+    "benchmark",
+    "prompt-engineering"
+  ],
+  "score": 6.8,
+  "collected_at": "2026-12-31T04:16:31.049294+00:00",
+  "analyzed_at": "2026-12-31T04:17:25.292570+00:00",
+  "organized_at": "2026-12-31T04:17:25.384930+00:00",
+  "status": "published"
+}
