@@ -1,0 +1,18 @@
+{
+  "id": "kb-2027-01-01-019",
+  "title": "Performance Prompts",
+  "source": "hackernews-top",
+  "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+  "summary": "Performance Prompts 是一组面向 LLM 的提示词优化实践集合，旨在通过结构化 prompt 设计提升模型在推理、代码生成等任务上的输出质量与稳定性。它解决的是同一模型在不同 prompt 写法下性能波动大、结果不可复现的问题。核心技术亮点在于将 prompt 拆解为可复用的模式（如角色约束、输出格式锚定、分步推理引导），并给出对比示例说明哪些写法能显著降低幻觉与格式错误。适用场景包括 AI 应用开发中的 prompt 调优、agent 系统指令设计以及团队内部 prompt 规范沉淀，适合需要稳定 LLM 输出的工程团队参考。",
+  "tags": [
+    "prompt-engineering",
+    "large-language-model",
+    "developer-tools",
+    "reasoning"
+  ],
+  "score": 7.2,
+  "collected_at": "2027-01-01T04:35:28.250571+00:00",
+  "analyzed_at": "2027-01-01T04:36:23.952059+00:00",
+  "organized_at": "2027-01-01T04:36:29.370694+00:00",
+  "status": "published"
+}

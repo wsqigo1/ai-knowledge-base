@@ -1,0 +1,18 @@
+{
+  "id": "kb-2027-01-01-020",
+  "title": "\"Good Enough\" Local Inference on Mac",
+  "source": "hackernews-top",
+  "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+  "summary": "该条目讨论在 Mac 上进行“足够好”的本地推理实践，聚焦于如何在 Apple Silicon 设备上以可接受的性能运行开源 LLM。核心问题是云端推理成本高、隐私受限，而本地部署又常因内存与算力不足难以落地。文章梳理了 llama.cpp、MLX 等本地推理框架的选型与量化策略，强调通过 4-bit/8-bit 量化、模型尺寸与内存带宽的权衡，在 M 系列芯片上获得可用吞吐。亮点在于以工程务实视角给出“够用即可”的配置建议，而非追求 SOTA 指标。适用于个人开发者、隐私敏感场景及离线原型验证。",
+  "tags": [
+    "large-language-model",
+    "open-source",
+    "developer-tools",
+    "benchmark"
+  ],
+  "score": 7.2,
+  "collected_at": "2027-01-01T04:35:28.250571+00:00",
+  "analyzed_at": "2027-01-01T04:36:26.832549+00:00",
+  "organized_at": "2027-01-01T04:36:29.370694+00:00",
+  "status": "published"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "kb-2027-01-01-017",
+  "title": "Chromium is in F-Droid",
+  "source": "hackernews-top",
+  "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+  "summary": "Chromium 浏览器正式进入 F-Droid 开源应用仓库，解决了 Android 用户长期无法通过自由软件渠道获取 Chromium 构建版本的问题。此前 F-Droid 仅提供基于 Chromium 的第三方浏览器（如 Bromite 衍生品），官方 Chromium 因构建复杂、依赖闭源组件和签名限制难以合规分发。此次上架意味着 F-Droid 完成了对 Chromium 的可复现构建与自由许可合规处理，用户可直接安装并自动接收更新。核心技术亮点在于 F-Droid 构建流水线对 Chromium 庞大代码库的适配与签名管理。适用场景为注重隐私与开源合规的 Android 开发者及用户，以及需要审计浏览器供应链的安全研究人员。",
+  "tags": [
+    "open-source",
+    "developer-tools"
+  ],
+  "score": 6.5,
+  "collected_at": "2027-01-01T04:35:28.250571+00:00",
+  "analyzed_at": "2027-01-01T04:36:21.163222+00:00",
+  "organized_at": "2027-01-01T04:36:29.370694+00:00",
+  "status": "published"
+}

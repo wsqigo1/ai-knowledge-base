@@ -1,0 +1,19 @@
+{
+  "id": "kb-2027-01-01-009",
+  "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+  "source": "hackernews-top",
+  "url": "https://news.ycombinator.com/item?id=51139671",
+  "summary": "这是一条 Hacker News 讨论帖，反映 Anthropic 的 Claude Opus 5.5 模型在代码生成或工具调用场景中会主动、激进地检查并提示开源许可证合规问题。该现象说明前沿 LLM 在代码辅助中开始内建 license 合规意识，可减少企业使用 AI 生成代码时的法律风险，但过度拦截也可能影响开发体验。核心技术点在于模型对 license 文本的识别与策略性拒绝行为，属于 LLM 安全对齐与合规策略的延伸。适用于企业级 AI 编程助手、代码审查流水线及开源合规治理场景。",
+  "tags": [
+    "large-language-model",
+    "code-generation",
+    "developer-tools",
+    "open-source",
+    "ai-assistant"
+  ],
+  "score": 6.8,
+  "collected_at": "2027-01-01T04:35:28.250571+00:00",
+  "analyzed_at": "2027-01-01T04:36:03.594406+00:00",
+  "organized_at": "2027-01-01T04:36:29.370694+00:00",
+  "status": "published"
+}

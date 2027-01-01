@@ -1,7 +1,327 @@
 {
   "updated_at": "2026-05-03T10:00:00Z",
-  "total_count": 3800,
+  "total_count": 3821,
   "entries": [
+    {
+      "id": "kb-2027-01-01-001",
+      "title": "toyxyz/Anime-Character-AI-Guide",
+      "source": "github-trending",
+      "url": "https://github.com/toyxyz/Anime-Character-AI-Guide",
+      "file": "2027-01-01-toyxyzanime-character-ai-guide.json",
+      "tags": [
+        "agent",
+        "tool-use",
+        "multimodal",
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 6.4,
+      "organized_at": "2027-01-01T04:36:29.370694+00:00"
+    },
+    {
+      "id": "kb-2027-01-01-002",
+      "title": "lusor-ai/blood-phone",
+      "source": "github-trending",
+      "url": "https://github.com/lusor-ai/blood-phone",
+      "file": "2027-01-01-lusor-aiblood-phone.json",
+      "tags": [
+        "mcp",
+        "agent",
+        "tool-use",
+        "workflow-automation",
+        "developer-tools"
+      ],
+      "score": 6.8,
+      "organized_at": "2027-01-01T04:36:29.370694+00:00"
+    },
+    {
+      "id": "kb-2027-01-01-003",
+      "title": "tuzuminami/symplect3d",
+      "source": "github-trending",
+      "url": "https://github.com/tuzuminami/symplect3d",
+      "file": "2027-01-01-tuzuminamisymplect3d.json",
+      "tags": [
+        "open-source",
+        "multimodal",
+        "developer-tools",
+        "code-generation"
+      ],
+      "score": 6.8,
+      "organized_at": "2027-01-01T04:36:29.370694+00:00"
+    },
+    {
+      "id": "kb-2027-01-01-004",
+      "title": "sunmodza/picgrep",
+      "source": "github-trending",
+      "url": "https://github.com/sunmodza/picgrep",
+      "file": "2027-01-01-sunmodzapicgrep.json",
+      "tags": [
+        "multimodal",
+        "agent",
+        "developer-tools",
+        "tool-use",
+        "open-source"
+      ],
+      "score": 7.2,
+      "organized_at": "2027-01-01T04:36:29.370694+00:00"
+    },
+    {
+      "id": "kb-2027-01-01-005",
+      "title": "raihankhan-rk/bloodwright",
+      "source": "github-trending",
+      "url": "https://github.com/raihankhan-rk/bloodwright",
+      "file": "2027-01-01-raihankhan-rkbloodwright.json",
+      "tags": [
+        "agent",
+        "developer-tools",
+        "workflow-automation",
+        "open-source",
+        "tool-use"
+      ],
+      "score": 6.8,
+      "organized_at": "2027-01-01T04:36:29.370694+00:00"
+    },
+    {
+      "id": "kb-2027-01-01-006",
+      "title": "matt-quant-heads-io/spool",
+      "source": "github-trending",
+      "url": "https://github.com/matt-quant-heads-io/spool",
+      "file": "2027-01-01-matt-quant-heads-iospool.json",
+      "tags": [
+        "multi-agent",
+        "agent",
+        "open-source",
+        "workflow-automation",
+        "developer-tools"
+      ],
+      "score": 6.8,
+      "organized_at": "2027-01-01T04:36:29.370694+00:00"
+    },
+    {
+      "id": "kb-2027-01-01-007",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "source": "hackernews-top",
+      "url": "https://river.ai/river-1-base",
+      "file": "2027-01-01-river-1-base-266t-parameter-open-weight-.json",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "reasoning",
+        "benchmark",
+        "fine-tuning"
+      ],
+      "score": 7.2,
+      "organized_at": "2027-01-01T04:36:29.370694+00:00"
+    },
+    {
+      "id": "kb-2027-01-01-008",
+      "title": "Claude Sift Beacon Evidence",
+      "source": "hackernews-top",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "file": "2027-01-01-claude-sift-beacon-evidence.json",
+      "tags": [
+        "large-language-model",
+        "agent",
+        "tool-use",
+        "developer-tools",
+        "reasoning"
+      ],
+      "score": 6.2,
+      "organized_at": "2027-01-01T04:36:29.370694+00:00"
+    },
+    {
+      "id": "kb-2027-01-01-009",
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "source": "hackernews-top",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "file": "2027-01-01-tell-hn-opus-55-is-aggressively-checking.json",
+      "tags": [
+        "large-language-model",
+        "code-generation",
+        "developer-tools",
+        "open-source",
+        "ai-assistant"
+      ],
+      "score": 6.8,
+      "organized_at": "2027-01-01T04:36:29.370694+00:00"
+    },
+    {
+      "id": "kb-2027-01-01-010",
+      "title": "What do people do all day?",
+      "source": "hackernews-top",
+      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+      "file": "2027-01-01-what-do-people-do-all-day.json",
+      "tags": [
+        "developer-tools",
+        "workflow-automation",
+        "ai-assistant",
+        "open-source"
+      ],
+      "score": 6.2,
+      "organized_at": "2027-01-01T04:36:29.370694+00:00"
+    },
+    {
+      "id": "kb-2027-01-01-011",
+      "title": "Grok 5",
+      "source": "hackernews-top",
+      "url": "https://spacexsi.com/news/grok-5",
+      "file": "2027-01-01-grok-5.json",
+      "tags": [
+        "large-language-model",
+        "reasoning",
+        "tool-use",
+        "benchmark",
+        "ai-assistant"
+      ],
+      "score": 7.2,
+      "organized_at": "2027-01-01T04:36:29.370694+00:00"
+    },
+    {
+      "id": "kb-2027-01-01-012",
+      "title": "Fil-C Forks",
+      "source": "hackernews-top",
+      "url": "https://fil-c.org/forks",
+      "file": "2027-01-01-fil-c-forks.json",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "code-generation"
+      ],
+      "score": 6.8,
+      "organized_at": "2027-01-01T04:36:29.370694+00:00"
+    },
+    {
+      "id": "kb-2027-01-01-013",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "source": "hackernews-top",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "file": "2027-01-01-honest-errors-or-fraud-ai-audits-of-scie.json",
+      "tags": [
+        "large-language-model",
+        "reasoning",
+        "benchmark",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "organized_at": "2027-01-01T04:36:29.370694+00:00"
+    },
+    {
+      "id": "kb-2027-01-01-014",
+      "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
+      "source": "hackernews-top",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "file": "2027-01-01-changing-one-word-flips-ai-detector-pang.json",
+      "tags": [
+        "large-language-model",
+        "benchmark",
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 6.2,
+      "organized_at": "2027-01-01T04:36:29.370694+00:00"
+    },
+    {
+      "id": "kb-2027-01-01-015",
+      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+      "source": "hackernews-top",
+      "url": "https://opengamemaster.com/",
+      "file": "2027-01-01-open-game-master-self-hosted-dd-server-w.json",
+      "tags": [
+        "large-language-model",
+        "agent",
+        "open-source",
+        "ai-assistant"
+      ],
+      "score": 6.8,
+      "organized_at": "2027-01-01T04:36:29.370694+00:00"
+    },
+    {
+      "id": "kb-2027-01-01-016",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "source": "hackernews-top",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "file": "2027-01-01-chatgpt-desktop-uploads-local-code-with-.json",
+      "tags": [
+        "developer-tools",
+        "code-generation",
+        "ai-assistant",
+        "large-language-model"
+      ],
+      "score": 7.2,
+      "organized_at": "2027-01-01T04:36:29.370694+00:00"
+    },
+    {
+      "id": "kb-2027-01-01-017",
+      "title": "Chromium is in F-Droid",
+      "source": "hackernews-top",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "file": "2027-01-01-chromium-is-in-f-droid.json",
+      "tags": [
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 6.5,
+      "organized_at": "2027-01-01T04:36:29.370694+00:00"
+    },
+    {
+      "id": "kb-2027-01-01-018",
+      "title": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",
+      "source": "hackernews-top",
+      "url": "https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co",
+      "file": "2027-01-01-end-to-end-encryption-is-not-the-end-of-.json",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "organized_at": "2027-01-01T04:36:29.370694+00:00"
+    },
+    {
+      "id": "kb-2027-01-01-019",
+      "title": "Performance Prompts",
+      "source": "hackernews-top",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "file": "2027-01-01-performance-prompts.json",
+      "tags": [
+        "prompt-engineering",
+        "large-language-model",
+        "developer-tools",
+        "reasoning"
+      ],
+      "score": 7.2,
+      "organized_at": "2027-01-01T04:36:29.370694+00:00"
+    },
+    {
+      "id": "kb-2027-01-01-020",
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "source": "hackernews-top",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "file": "2027-01-01-good-enough-local-inference-on-mac.json",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "developer-tools",
+        "benchmark"
+      ],
+      "score": 7.2,
+      "organized_at": "2027-01-01T04:36:29.370694+00:00"
+    },
+    {
+      "id": "kb-2027-01-01-021",
+      "title": "Nimony 6.0.0 – The final evolution of Nim",
+      "source": "hackernews-top",
+      "url": "https://nimony.org/version_6_0_0.html",
+      "file": "2027-01-01-nimony-600-the-final-evolution-of-nim.json",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "code-generation",
+        "benchmark"
+      ],
+      "score": 6.2,
+      "organized_at": "2027-01-01T04:36:29.370694+00:00"
+    },
     {
       "id": "kb-2026-12-31-001",
       "title": "DeadInternetStudios/wet-pixels",
@@ -57251,5 +57571,5 @@
       "score": 8.2
     }
   ],
-  "last_updated": "2026-12-31T04:17:25.757634+00:00"
+  "last_updated": "2027-01-01T04:36:29.820133+00:00"
 }

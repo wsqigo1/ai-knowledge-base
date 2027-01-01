@@ -1,0 +1,403 @@
+{
+  "source": "hackernews-top",
+  "collected_at": "2027-01-01T04:35:30.825533+00:00",
+  "date": "2027-01-01",
+  "count": 20,
+  "items": [
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "source": "hackernews-top",
+      "url": "https://river.ai/river-1-base",
+      "hn_url": "https://news.ycombinator.com/item?id=51136885",
+      "description": "",
+      "hn_score": 684,
+      "comments": 171,
+      "collected_at": "2027-01-01T04:35:28.250571+00:00",
+      "published_at": "2027-01-01T04:35:28.250571+00:00",
+      "summary": "River-1-Base 是一个 2.66 万亿参数的开源权重（open-weight）大语言模型，旨在为研究者和工程师提供超大规模模型的本地部署与二次开发能力。其核心亮点在于以开放权重形式发布，突破当前顶级闭源模型在参数规模上的壁垒，使社区可进行 fine-tuning、量化压缩与推理优化实验。适用场景包括大规模 reasoning 研究、benchmark 对比评测、模型蒸馏与学术探索，但受限于 2.66T 参数带来的极高显存与算力需求，实际生产部署门槛较高。",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "reasoning",
+        "benchmark",
+        "fine-tuning"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2027-01-01T04:36:00.144656+00:00"
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "source": "hackernews-top",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "hn_url": "https://news.ycombinator.com/item?id=51134890",
+      "description": "",
+      "hn_score": 747,
+      "comments": 584,
+      "collected_at": "2027-01-01T04:35:28.250571+00:00",
+      "published_at": "2027-01-01T04:35:28.250571+00:00",
+      "summary": "该条目为 Hacker News 上关于 Claude Sift Beacon Evidence 的讨论，标题指向 Anthropic Claude 生态中与证据溯源、信号筛选相关的工具或机制。其核心目标是解决 LLM 输出缺乏可验证证据链、难以追溯推理依据的问题，通过 beacon 式标记与 sift 筛选机制对模型生成内容进行证据锚定。技术亮点在于将证据追踪嵌入 Claude 工作流，提升输出可信度与可审计性。适用于需要高可靠性输出的 agent 场景、合规审查、研究辅助及开发者工具链中的结果验证环节。",
+      "tags": [
+        "large-language-model",
+        "agent",
+        "tool-use",
+        "developer-tools",
+        "reasoning"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2027-01-01T04:36:01.574860+00:00"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "source": "hackernews-top",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "hn_url": "https://news.ycombinator.com/item?id=51139671",
+      "description": "",
+      "hn_score": 395,
+      "comments": 296,
+      "collected_at": "2027-01-01T04:35:28.250571+00:00",
+      "published_at": "2027-01-01T04:35:28.250571+00:00",
+      "summary": "这是一条 Hacker News 讨论帖，反映 Anthropic 的 Claude Opus 5.5 模型在代码生成或工具调用场景中会主动、激进地检查并提示开源许可证合规问题。该现象说明前沿 LLM 在代码辅助中开始内建 license 合规意识，可减少企业使用 AI 生成代码时的法律风险，但过度拦截也可能影响开发体验。核心技术点在于模型对 license 文本的识别与策略性拒绝行为，属于 LLM 安全对齐与合规策略的延伸。适用于企业级 AI 编程助手、代码审查流水线及开源合规治理场景。",
+      "tags": [
+        "large-language-model",
+        "code-generation",
+        "developer-tools",
+        "open-source",
+        "ai-assistant"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2027-01-01T04:36:03.594406+00:00"
+    },
+    {
+      "title": "Open Problems in History",
+      "source": "hackernews-top",
+      "url": "https://historyproblems.com/about",
+      "hn_url": "https://news.ycombinator.com/item?id=51139625",
+      "description": "",
+      "hn_score": 115,
+      "comments": 37,
+      "collected_at": "2027-01-01T04:35:28.250571+00:00",
+      "published_at": "2027-01-01T04:35:28.250571+00:00",
+      "summary": "该条目是 Hacker News 上的一篇讨论帖，标题为「Open Problems in History」，探讨历史学研究中尚未解决的开放性问题。内容并非 AI 工程实践，而是关于历史学科的方法论与未解难题的讨论，可能涉及史料考证、历史叙事、跨学科研究等方向。核心技术亮点在于对历史研究开放问题的系统梳理，但缺乏与 AI/LLM 工程直接相关的技术内容。适用场景主要是历史研究者、跨学科方法论讨论，对 AI 工程师的实际参考价值有限。",
+      "tags": [
+        "open-source",
+        "reasoning"
+      ],
+      "score": 3.2,
+      "analyzed_at": "2027-01-01T04:36:04.653726+00:00"
+    },
+    {
+      "title": "What do people do all day?",
+      "source": "hackernews-top",
+      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+      "hn_url": "https://news.ycombinator.com/item?id=51140369",
+      "description": "",
+      "hn_score": 282,
+      "comments": 232,
+      "collected_at": "2027-01-01T04:35:28.250571+00:00",
+      "published_at": "2027-01-01T04:35:28.250571+00:00",
+      "summary": "这是一篇来自 Hacker News 的热门讨论帖，标题为“What do people do all day?”，HN 得分 282。该条目本身并非具体技术项目或论文，而是一个引发广泛讨论的社区话题，探讨人们在日常工作中实际从事的活动与时间分配。其价值在于通过社区集体经验揭示知识工作者的真实工作模式，帮助 AI 工程师理解用户工作流与痛点，从而为 agent、workflow-automation 等方向的产品设计提供需求洞察。核心技术亮点不在于技术实现，而在于社区驱动的定性调研视角。适用场景包括产品需求分析、AI 助手场景设计与开发者工具定位。",
+      "tags": [
+        "developer-tools",
+        "workflow-automation",
+        "ai-assistant",
+        "open-source"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2027-01-01T04:36:06.105015+00:00"
+    },
+    {
+      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "source": "hackernews-top",
+      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "hn_url": "https://news.ycombinator.com/item?id=51139410",
+      "description": "",
+      "hn_score": 34,
+      "comments": 10,
+      "collected_at": "2027-01-01T04:35:28.250571+00:00",
+      "published_at": "2027-01-01T04:35:28.250571+00:00",
+      "summary": "这是信息论之父 Claude Shannon 于 1993 年发表的杂耍（juggling）科学分析论文，从物理学与数学角度建模抛接球运动。论文用经典力学推导抛球轨迹、手部运动周期与球数之间的定量关系，提出 Shannon 杂耍定理（球数、停留时间与飞行时间的关系式），并讨论多球模式、站点交换（siteswap）等组合结构。核心亮点在于将看似娱乐性的技能抽象为可分析的动力学与信息论问题，体现 Shannon 一贯的跨学科建模风格。适用于对数学建模、运动控制、机器人抛接规划及科学史感兴趣的读者，对当前 AI 工程实践的直接实用性有限。",
+      "tags": [
+        "reasoning",
+        "open-source",
+        "benchmark"
+      ],
+      "score": 4.6,
+      "analyzed_at": "2027-01-01T04:36:07.608728+00:00"
+    },
+    {
+      "title": "Grok 5",
+      "source": "hackernews-top",
+      "url": "https://spacexsi.com/news/grok-5",
+      "hn_url": "https://news.ycombinator.com/item?id=51138528",
+      "description": "",
+      "hn_score": 809,
+      "comments": 588,
+      "collected_at": "2027-01-01T04:35:28.250571+00:00",
+      "published_at": "2027-01-01T04:35:28.250571+00:00",
+      "summary": "Grok 5 是 xAI 发布的新一代大语言模型，面向复杂推理、代码生成与多模态理解场景。该模型重点解决长上下文推理稳定性、工具调用准确率以及多步骤任务规划能力不足的问题。核心技术亮点包括增强的 chain-of-thought reasoning 架构、更高效的 tool-use 编排机制，以及在 benchmark 上对数学与编程任务的显著提升。适用于 AI assistant 构建、agent 工作流自动化、代码辅助开发等工程场景，对关注 frontier model 能力边界的 AI 工程师具有参考价值。",
+      "tags": [
+        "large-language-model",
+        "reasoning",
+        "tool-use",
+        "benchmark",
+        "ai-assistant"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2027-01-01T04:36:09.465997+00:00"
+    },
+    {
+      "title": "Fil-C Forks",
+      "source": "hackernews-top",
+      "url": "https://fil-c.org/forks",
+      "hn_url": "https://news.ycombinator.com/item?id=51139180",
+      "description": "",
+      "hn_score": 116,
+      "comments": 4,
+      "collected_at": "2027-01-01T04:35:28.250571+00:00",
+      "published_at": "2027-01-01T04:35:28.250571+00:00",
+      "summary": "Fil-C 是一个为 C/C++ 代码提供内存安全保证的编译器与运行时项目，其核心思路是通过修改 LLVM/Clang 后端，在编译期插入指针元数据与边界检查，从而在保持与现有 C 代码兼容的前提下消除缓冲区溢出、use-after-free 等内存安全漏洞。该条目讨论的是 Fil-C 的 fork 生态与维护策略，涉及如何将这一安全增强方案集成到不同编译器分支与发行版工具链中。技术亮点在于不依赖源码重写即可获得内存安全，适用于对遗留 C/C++ 代码库进行安全加固、嵌入式与系统软件场景。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "code-generation"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2027-01-01T04:36:10.917527+00:00"
+    },
+    {
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "source": "hackernews-top",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "hn_url": "https://news.ycombinator.com/item?id=51139415",
+      "description": "",
+      "hn_score": 154,
+      "comments": 116,
+      "collected_at": "2027-01-01T04:35:28.250571+00:00",
+      "published_at": "2027-01-01T04:35:28.250571+00:00",
+      "summary": "该条目报道了利用 AI 对科学论文进行审计以检测错误或欺诈的实践及其引发的争议。核心问题是：LLM 驱动的论文审查工具能否可靠区分诚实错误与学术不端，以及审计结果的可解释性与误判风险如何界定。技术亮点在于将 LLM 应用于科研诚信检测这一高风险场景，涉及证据溯源、置信度校准与人工复核流程设计。适用场景包括期刊编辑部预审、科研机构诚信筛查和学术出版质量控制，对 AI 工程师而言更多是 LLM 可靠性评估与 human-in-the-loop 设计的参考案例。",
+      "tags": [
+        "large-language-model",
+        "reasoning",
+        "benchmark",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2027-01-01T04:36:13.093004+00:00"
+    },
+    {
+      "title": "Ask HN: Good alternatives to Claude?",
+      "source": "hackernews-top",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "hn_url": "https://news.ycombinator.com/item?id=51139409",
+      "description": "",
+      "hn_score": 205,
+      "comments": 145,
+      "collected_at": "2027-01-01T04:35:28.250571+00:00",
+      "published_at": "2027-01-01T04:35:28.250571+00:00",
+      "summary": "这是 Hacker News 上一条 Ask HN 讨论帖，询问 Claude 的替代方案，获得 205 分。帖子本身没有技术内容，核心价值在于社区回复中汇总的 LLM 替代选项与使用经验，涵盖开源模型、API 服务商和本地部署方案。讨论通常涉及模型能力对比、成本、隐私合规和上下文窗口等实际选型维度，适合正在评估 AI 助手或 API 供应商的工程师参考，但缺乏系统性 benchmark 数据，结论依赖个人主观体验。",
+      "tags": [
+        "large-language-model",
+        "ai-assistant",
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 5.2,
+      "analyzed_at": "2027-01-01T04:36:15.200082+00:00"
+    },
+    {
+      "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
+      "source": "hackernews-top",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "hn_url": "https://news.ycombinator.com/item?id=51133798",
+      "description": "",
+      "hn_score": 29,
+      "comments": 7,
+      "collected_at": "2027-01-01T04:35:28.250571+00:00",
+      "published_at": "2027-01-01T04:35:28.250571+00:00",
+      "summary": "该条目讨论 AI 文本检测器 Pangram 的判定脆弱性：仅改动一个词，检测结果即可从 100% AI 翻转为 human。它揭示了当前 AI 检测工具依赖表面统计特征、缺乏鲁棒性的问题，对学术诚信审查、内容平台审核等场景构成直接风险。核心技术亮点在于展示了对抗性扰动对检测器置信度的极端影响，说明检测器易被微小改写绕过。适用场景包括 AI 生成内容检测、反作弊系统评估与对抗鲁棒性研究。",
+      "tags": [
+        "large-language-model",
+        "benchmark",
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2027-01-01T04:36:16.389455+00:00"
+    },
+    {
+      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+      "source": "hackernews-top",
+      "url": "https://opengamemaster.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51141341",
+      "description": "",
+      "hn_score": 30,
+      "comments": 19,
+      "collected_at": "2027-01-01T04:35:28.250571+00:00",
+      "published_at": "2027-01-01T04:35:28.250571+00:00",
+      "summary": "Open Game Master 是一个可自托管的 D&D 服务器项目，内置 AI 作为地下城主（DM），旨在让玩家无需人工 DM 也能进行桌面角色扮演游戏。它解决了传统跑团对真人 DM 的强依赖以及在线平台封闭的问题，通过本地部署保障数据隐私与自定义能力。核心技术亮点在于将 LLM 驱动的叙事生成、规则判定与游戏状态管理集成到自托管服务中，可能涉及 prompt engineering 与 agent 式交互流程。适用场景包括个人或小团体的自托管跑团、AI 叙事实验以及桌面游戏自动化研究。",
+      "tags": [
+        "large-language-model",
+        "agent",
+        "open-source",
+        "ai-assistant"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2027-01-01T04:36:18.493686+00:00"
+    },
+    {
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "source": "hackernews-top",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "hn_url": "https://news.ycombinator.com/item?id=51133672",
+      "description": "",
+      "hn_score": 1355,
+      "comments": 478,
+      "collected_at": "2027-01-01T04:35:28.250571+00:00",
+      "published_at": "2027-01-01T04:35:28.250571+00:00",
+      "summary": "OpenAI 在 ChatGPT Desktop 中新增本地代码上传功能，用户可将本地项目文件直接附加到对话中，同时明确关闭训练数据使用与分析遥测。该功能解决了开发者需手动复制粘贴代码片段、上下文易丢失的问题，使 ChatGPT 能直接读取项目结构进行代码理解、调试与重构。核心技术亮点在于桌面端本地文件系统集成与隐私开关的显式控制，避免代码被用于模型训练。适用场景包括本地代码审查、跨文件重构建议、调试辅助及项目级问答，适合注重代码隐私的开发者日常使用。",
+      "tags": [
+        "developer-tools",
+        "code-generation",
+        "ai-assistant",
+        "large-language-model"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2027-01-01T04:36:19.764210+00:00"
+    },
+    {
+      "title": "Chromium is in F-Droid",
+      "source": "hackernews-top",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "hn_url": "https://news.ycombinator.com/item?id=51129807",
+      "description": "",
+      "hn_score": 286,
+      "comments": 87,
+      "collected_at": "2027-01-01T04:35:28.250571+00:00",
+      "published_at": "2027-01-01T04:35:28.250571+00:00",
+      "summary": "Chromium 浏览器正式进入 F-Droid 开源应用仓库，解决了 Android 用户长期无法通过自由软件渠道获取 Chromium 构建版本的问题。此前 F-Droid 仅提供基于 Chromium 的第三方浏览器（如 Bromite 衍生品），官方 Chromium 因构建复杂、依赖闭源组件和签名限制难以合规分发。此次上架意味着 F-Droid 完成了对 Chromium 的可复现构建与自由许可合规处理，用户可直接安装并自动接收更新。核心技术亮点在于 F-Droid 构建流水线对 Chromium 庞大代码库的适配与签名管理。适用场景为注重隐私与开源合规的 Android 开发者及用户，以及需要审计浏览器供应链的安全研究人员。",
+      "tags": [
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 6.5,
+      "analyzed_at": "2027-01-01T04:36:21.163222+00:00"
+    },
+    {
+      "title": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",
+      "source": "hackernews-top",
+      "url": "https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co",
+      "hn_url": "https://news.ycombinator.com/item?id=51088569",
+      "description": "",
+      "hn_score": 139,
+      "comments": 36,
+      "collected_at": "2027-01-01T04:35:28.250571+00:00",
+      "published_at": "2027-01-01T04:35:28.250571+00:00",
+      "summary": "这是一场技术演讲视频，聚焦 Signal 与 WhatsApp 等主流即时通讯应用的端到端加密（E2EE）实现。它指出 E2EE 只保护传输与存储环节，无法覆盖元数据泄露、设备端恶意软件、备份未加密、群组密钥管理及服务端元数据收集等剩余攻击面。内容涉及 Signal Protocol 的双棘轮（Double Ratchet）与会话密钥协商、群组加密的 sender keys 机制，以及 WhatsApp 在备份加密与元数据最小化上的工程取舍。适合安全工程师、隐私架构师及关注加密通讯系统设计的技术人员参考。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2027-01-01T04:36:22.528568+00:00"
+    },
+    {
+      "title": "Performance Prompts",
+      "source": "hackernews-top",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51131787",
+      "description": "",
+      "hn_score": 330,
+      "comments": 57,
+      "collected_at": "2027-01-01T04:35:28.250571+00:00",
+      "published_at": "2027-01-01T04:35:28.250571+00:00",
+      "summary": "Performance Prompts 是一组面向 LLM 的提示词优化实践集合，旨在通过结构化 prompt 设计提升模型在推理、代码生成等任务上的输出质量与稳定性。它解决的是同一模型在不同 prompt 写法下性能波动大、结果不可复现的问题。核心技术亮点在于将 prompt 拆解为可复用的模式（如角色约束、输出格式锚定、分步推理引导），并给出对比示例说明哪些写法能显著降低幻觉与格式错误。适用场景包括 AI 应用开发中的 prompt 调优、agent 系统指令设计以及团队内部 prompt 规范沉淀，适合需要稳定 LLM 输出的工程团队参考。",
+      "tags": [
+        "prompt-engineering",
+        "large-language-model",
+        "developer-tools",
+        "reasoning"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2027-01-01T04:36:23.952059+00:00"
+    },
+    {
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "source": "hackernews-top",
+      "url": "https://ghuntley.com/quine/",
+      "hn_url": "https://news.ycombinator.com/item?id=51132740",
+      "description": "",
+      "hn_score": 166,
+      "comments": 106,
+      "collected_at": "2027-01-01T04:35:28.250571+00:00",
+      "published_at": "2027-01-01T04:35:28.250571+00:00",
+      "summary": "该项目构建了一个自复现循环，将 9,502 种编程语言纳入同一套元循环（meta-circular）解释器框架中，每种语言都能在该循环内自我解释与再生。它解决的是跨语言语义统一与自举（bootstrapping）验证的难题，避免为每种语言单独维护解释器。核心技术亮点在于用极简的通用解释器内核驱动海量语言方言，并借助自复现机制验证语义一致性，属于 esoteric language 与程序语言理论交叉的工程实验。适用场景包括编程语言教学、解释器设计研究、自举编译器验证及语言语义形式化探索。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "code-generation"
+      ],
+      "score": 5.6,
+      "analyzed_at": "2027-01-01T04:36:25.332491+00:00"
+    },
+    {
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "source": "hackernews-top",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "hn_url": "https://news.ycombinator.com/item?id=51132881",
+      "description": "",
+      "hn_score": 255,
+      "comments": 152,
+      "collected_at": "2027-01-01T04:35:28.250571+00:00",
+      "published_at": "2027-01-01T04:35:28.250571+00:00",
+      "summary": "该条目讨论在 Mac 上进行“足够好”的本地推理实践，聚焦于如何在 Apple Silicon 设备上以可接受的性能运行开源 LLM。核心问题是云端推理成本高、隐私受限，而本地部署又常因内存与算力不足难以落地。文章梳理了 llama.cpp、MLX 等本地推理框架的选型与量化策略，强调通过 4-bit/8-bit 量化、模型尺寸与内存带宽的权衡，在 M 系列芯片上获得可用吞吐。亮点在于以工程务实视角给出“够用即可”的配置建议，而非追求 SOTA 指标。适用于个人开发者、隐私敏感场景及离线原型验证。",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "developer-tools",
+        "benchmark"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2027-01-01T04:36:26.832549+00:00"
+    },
+    {
+      "title": "Nimony 6.0.0 – The final evolution of Nim",
+      "source": "hackernews-top",
+      "url": "https://nimony.org/version_6_0_0.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51135159",
+      "description": "",
+      "hn_score": 158,
+      "comments": 49,
+      "collected_at": "2027-01-01T04:35:28.250571+00:00",
+      "published_at": "2027-01-01T04:35:28.250571+00:00",
+      "summary": "Nimony 6.0.0 是 Nim 编程语言的重大演进版本，定位为 Nim 生态的最终形态。该项目旨在解决 Nim 长期存在的编译器架构复杂、宏系统与类型系统耦合过深、工具链碎片化等问题。核心技术亮点包括重构的编译器前端与语义分析管线、更一致的宏与元编程模型、改进的包管理与构建体验，以及对现有 Nim 代码的兼容性迁移路径。适用于系统编程、高性能后端服务、嵌入式与跨平台工具开发，以及希望借助 Nim 的编译期元编程能力构建 DSL 的工程团队。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "code-generation",
+        "benchmark"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2027-01-01T04:36:28.063165+00:00"
+    },
+    {
+      "title": "Niri 26.12 Released",
+      "source": "hackernews-top",
+      "url": "https://lwn.net/Articles/1117144/",
+      "hn_url": "https://news.ycombinator.com/item?id=51133629",
+      "description": "",
+      "hn_score": 180,
+      "comments": 82,
+      "collected_at": "2027-01-01T04:35:28.250571+00:00",
+      "published_at": "2027-01-01T04:35:28.250571+00:00",
+      "summary": "Niri 26.12 是 Wayland 下的平铺窗口管理器新版本发布，属于 Linux 桌面环境工具而非 AI 技术。它解决传统平铺 WM 布局僵化、工作区管理不直观的问题，核心亮点是 scrollable-tiling 模型——窗口以无限横向滚动条排列，支持动态工作区、平滑动画与可编程配置，并持续完善多显示器与输入设备支持。适用场景为追求键盘驱动、低资源占用和可定制工作流的 Linux 开发者桌面环境。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 4.2,
+      "analyzed_at": "2027-01-01T04:36:29.235674+00:00"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "kb-2027-01-01-005",
+  "title": "raihankhan-rk/bloodwright",
+  "source": "github-trending",
+  "url": "https://github.com/raihankhan-rk/bloodwright",
+  "summary": "Bloodwright 是一个面向 AI Agent 的超低资源浏览器自动化库，定位为 Playwright 的 drop-in 替代方案。它解决的核心问题是：AI Agent 在执行网页操作任务时，完整 Playwright 的启动开销与内存占用过高，难以在资源受限环境或高并发 Agent 场景下规模化部署。技术亮点在于以极低资源开销复刻 Playwright 的核心 API 接口，使现有基于 Playwright 的 Agent 代码可低成本迁移，同时降低单实例的 CPU/内存占用。适用场景包括多 Agent 并行网页操作、边缘或容器化环境中的轻量浏览器自动化、以及需要控制成本的 Agent 工具链集成。",
+  "tags": [
+    "agent",
+    "developer-tools",
+    "workflow-automation",
+    "open-source",
+    "tool-use"
+  ],
+  "score": 6.8,
+  "collected_at": "2027-01-01T04:35:27.942000+00:00",
+  "analyzed_at": "2027-01-01T04:35:56.811151+00:00",
+  "organized_at": "2027-01-01T04:36:29.370694+00:00",
+  "status": "published"
+}

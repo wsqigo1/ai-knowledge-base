@@ -1,0 +1,18 @@
+{
+  "id": "kb-2027-01-01-003",
+  "title": "tuzuminami/symplect3d",
+  "source": "github-trending",
+  "url": "https://github.com/tuzuminami/symplect3d",
+  "summary": "symplect3d 是一个用 Rust 编写的程序化 3D 物理与照片级 CGI 渲染引擎，不依赖 CUDA，通过可移植 CPU 与厂商中立的 wgpu 实现跨平台渲染。它解决的是传统 3D 引擎对特定 GPU 厂商和 CUDA 生态的强绑定问题，让物理模拟与高质量渲染能在任意硬件上运行。核心技术亮点包括 symplectic 物理积分器、程序化场景生成、wgpu 抽象层以及面向 AI 优先的架构与文档设计。适用于需要可移植、无厂商锁定的实时物理仿真、离线渲染管线，以及 AI 驱动的 3D 内容生成与仿真研究场景。",
+  "tags": [
+    "open-source",
+    "multimodal",
+    "developer-tools",
+    "code-generation"
+  ],
+  "score": 6.8,
+  "collected_at": "2027-01-01T04:35:27.942000+00:00",
+  "analyzed_at": "2027-01-01T04:35:50.433136+00:00",
+  "organized_at": "2027-01-01T04:36:29.370694+00:00",
+  "status": "published"
+}

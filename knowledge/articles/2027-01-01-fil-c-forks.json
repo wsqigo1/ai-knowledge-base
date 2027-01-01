@@ -1,0 +1,17 @@
+{
+  "id": "kb-2027-01-01-012",
+  "title": "Fil-C Forks",
+  "source": "hackernews-top",
+  "url": "https://fil-c.org/forks",
+  "summary": "Fil-C 是一个为 C/C++ 代码提供内存安全保证的编译器与运行时项目，其核心思路是通过修改 LLVM/Clang 后端，在编译期插入指针元数据与边界检查，从而在保持与现有 C 代码兼容的前提下消除缓冲区溢出、use-after-free 等内存安全漏洞。该条目讨论的是 Fil-C 的 fork 生态与维护策略，涉及如何将这一安全增强方案集成到不同编译器分支与发行版工具链中。技术亮点在于不依赖源码重写即可获得内存安全，适用于对遗留 C/C++ 代码库进行安全加固、嵌入式与系统软件场景。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "code-generation"
+  ],
+  "score": 6.8,
+  "collected_at": "2027-01-01T04:35:28.250571+00:00",
+  "analyzed_at": "2027-01-01T04:36:10.917527+00:00",
+  "organized_at": "2027-01-01T04:36:29.370694+00:00",
+  "status": "published"
+}

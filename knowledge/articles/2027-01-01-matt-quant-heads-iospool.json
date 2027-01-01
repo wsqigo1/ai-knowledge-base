@@ -1,0 +1,19 @@
+{
+  "id": "kb-2027-01-01-006",
+  "title": "matt-quant-heads-io/spool",
+  "source": "github-trending",
+  "url": "https://github.com/matt-quant-heads-io/spool",
+  "summary": "Spool 是一个用 Rust 编写的开源中间件，用于编排 AI agent swarm（智能体集群）。它解决多智能体协作中协议耦合、任务定义与通信层混杂的问题：开发者用 Python 定义任务逻辑，通过 YAML 切换底层通信协议，实现任务编排与传输层的解耦。核心技术亮点在于 Rust 中间件提供的高性能并发与协议抽象层，支持灵活替换协议而不改动业务代码。适用场景包括需要大规模并行 agent 协作的自动化工作流、多智能体系统原型验证，以及希望将 agent 编排逻辑与通信基础设施分离的工程团队。项目当前 318 stars，处于早期阶段。",
+  "tags": [
+    "multi-agent",
+    "agent",
+    "open-source",
+    "workflow-automation",
+    "developer-tools"
+  ],
+  "score": 6.8,
+  "collected_at": "2027-01-01T04:35:27.942000+00:00",
+  "analyzed_at": "2027-01-01T04:35:58.944387+00:00",
+  "organized_at": "2027-01-01T04:36:29.370694+00:00",
+  "status": "published"
+}

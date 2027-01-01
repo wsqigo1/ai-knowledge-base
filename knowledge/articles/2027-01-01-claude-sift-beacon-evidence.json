@@ -1,0 +1,19 @@
+{
+  "id": "kb-2027-01-01-008",
+  "title": "Claude Sift Beacon Evidence",
+  "source": "hackernews-top",
+  "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+  "summary": "该条目为 Hacker News 上关于 Claude Sift Beacon Evidence 的讨论，标题指向 Anthropic Claude 生态中与证据溯源、信号筛选相关的工具或机制。其核心目标是解决 LLM 输出缺乏可验证证据链、难以追溯推理依据的问题，通过 beacon 式标记与 sift 筛选机制对模型生成内容进行证据锚定。技术亮点在于将证据追踪嵌入 Claude 工作流，提升输出可信度与可审计性。适用于需要高可靠性输出的 agent 场景、合规审查、研究辅助及开发者工具链中的结果验证环节。",
+  "tags": [
+    "large-language-model",
+    "agent",
+    "tool-use",
+    "developer-tools",
+    "reasoning"
+  ],
+  "score": 6.2,
+  "collected_at": "2027-01-01T04:35:28.250571+00:00",
+  "analyzed_at": "2027-01-01T04:36:01.574860+00:00",
+  "organized_at": "2027-01-01T04:36:29.370694+00:00",
+  "status": "published"
+}

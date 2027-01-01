@@ -1,0 +1,19 @@
+{
+  "id": "kb-2027-01-01-007",
+  "title": "River-1-Base: 2.66T-parameter open-weight model",
+  "source": "hackernews-top",
+  "url": "https://river.ai/river-1-base",
+  "summary": "River-1-Base 是一个 2.66 万亿参数的开源权重（open-weight）大语言模型，旨在为研究者和工程师提供超大规模模型的本地部署与二次开发能力。其核心亮点在于以开放权重形式发布，突破当前顶级闭源模型在参数规模上的壁垒，使社区可进行 fine-tuning、量化压缩与推理优化实验。适用场景包括大规模 reasoning 研究、benchmark 对比评测、模型蒸馏与学术探索，但受限于 2.66T 参数带来的极高显存与算力需求，实际生产部署门槛较高。",
+  "tags": [
+    "large-language-model",
+    "open-source",
+    "reasoning",
+    "benchmark",
+    "fine-tuning"
+  ],
+  "score": 7.2,
+  "collected_at": "2027-01-01T04:35:28.250571+00:00",
+  "analyzed_at": "2027-01-01T04:36:00.144656+00:00",
+  "organized_at": "2027-01-01T04:36:29.370694+00:00",
+  "status": "published"
+}

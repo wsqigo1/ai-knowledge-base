@@ -1,0 +1,19 @@
+{
+  "id": "kb-2027-01-01-004",
+  "title": "sunmodza/picgrep",
+  "source": "github-trending",
+  "url": "https://github.com/sunmodza/picgrep",
+  "summary": "picgrep 是一个用 Rust 编写的本地图像搜索 CLI 工具，面向终端用户和 AI agent，提供类似 grep 的图像检索体验。它解决的核心问题是：本地图片库缺乏可编程、可组合的检索能力，传统工具只能按文件名或元数据过滤，无法按内容语义查找。技术亮点在于将目标检测（objects）、版面分析（layout）、OCR 文字识别与 CLIP 语义向量检索整合进单一命令行入口，并针对 agent 场景设计了 agent-skills 接口，便于 Claude Code 等工具直接调用。适用场景包括：为 AI agent 提供视觉上下文检索、本地素材库按语义或文字快速定位、自动化工作流中的图像筛选与分类。",
+  "tags": [
+    "multimodal",
+    "agent",
+    "developer-tools",
+    "tool-use",
+    "open-source"
+  ],
+  "score": 7.2,
+  "collected_at": "2027-01-01T04:35:27.942000+00:00",
+  "analyzed_at": "2027-01-01T04:35:55.613522+00:00",
+  "organized_at": "2027-01-01T04:36:29.370694+00:00",
+  "status": "published"
+}

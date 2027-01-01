@@ -1,0 +1,18 @@
+{
+  "id": "kb-2027-01-01-014",
+  "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
+  "source": "hackernews-top",
+  "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+  "summary": "该条目讨论 AI 文本检测器 Pangram 的判定脆弱性：仅改动一个词，检测结果即可从 100% AI 翻转为 human。它揭示了当前 AI 检测工具依赖表面统计特征、缺乏鲁棒性的问题，对学术诚信审查、内容平台审核等场景构成直接风险。核心技术亮点在于展示了对抗性扰动对检测器置信度的极端影响，说明检测器易被微小改写绕过。适用场景包括 AI 生成内容检测、反作弊系统评估与对抗鲁棒性研究。",
+  "tags": [
+    "large-language-model",
+    "benchmark",
+    "open-source",
+    "developer-tools"
+  ],
+  "score": 6.2,
+  "collected_at": "2027-01-01T04:35:28.250571+00:00",
+  "analyzed_at": "2027-01-01T04:36:16.389455+00:00",
+  "organized_at": "2027-01-01T04:36:29.370694+00:00",
+  "status": "published"
+}

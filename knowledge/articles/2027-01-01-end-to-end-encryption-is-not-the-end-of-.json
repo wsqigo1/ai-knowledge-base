@@ -1,0 +1,17 @@
+{
+  "id": "kb-2027-01-01-018",
+  "title": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",
+  "source": "hackernews-top",
+  "url": "https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co",
+  "summary": "这是一场技术演讲视频，聚焦 Signal 与 WhatsApp 等主流即时通讯应用的端到端加密（E2EE）实现。它指出 E2EE 只保护传输与存储环节，无法覆盖元数据泄露、设备端恶意软件、备份未加密、群组密钥管理及服务端元数据收集等剩余攻击面。内容涉及 Signal Protocol 的双棘轮（Double Ratchet）与会话密钥协商、群组加密的 sender keys 机制，以及 WhatsApp 在备份加密与元数据最小化上的工程取舍。适合安全工程师、隐私架构师及关注加密通讯系统设计的技术人员参考。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2027-01-01T04:35:28.250571+00:00",
+  "analyzed_at": "2027-01-01T04:36:22.528568+00:00",
+  "organized_at": "2027-01-01T04:36:29.370694+00:00",
+  "status": "published"
+}

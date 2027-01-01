@@ -1,0 +1,19 @@
+{
+  "id": "kb-2027-01-01-002",
+  "title": "lusor-ai/blood-phone",
+  "source": "github-trending",
+  "url": "https://github.com/lusor-ai/blood-phone",
+  "summary": "lusor-ai/blood-phone 是一个面向 AI agent 的移动设备控制工具，提供 CLI 与 stdio MCP server 两种接入方式，用于让 LLM 通过 ADB 自动化操作 Android 手机。它解决的是 agent 操控真机时依赖链复杂、启动慢的问题：以 1.5 MB 单二进制分发，零外部依赖，冷启动约 1 ms，可直接作为 MCP 工具挂载到 Claude 等客户端。核心亮点是极简部署与低延迟启动，配合 stdio 协议实现 agent 与设备间的轻量桥接。适用于移动端自动化测试、agent 驱动的 UI 操作、Android 设备批量任务等场景；iOS 侧需另用其 phone-cli 项目。",
+  "tags": [
+    "mcp",
+    "agent",
+    "tool-use",
+    "workflow-automation",
+    "developer-tools"
+  ],
+  "score": 6.8,
+  "collected_at": "2027-01-01T04:35:27.942000+00:00",
+  "analyzed_at": "2027-01-01T04:35:49.128092+00:00",
+  "organized_at": "2027-01-01T04:36:29.370694+00:00",
+  "status": "published"
+}
