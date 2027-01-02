@@ -1,0 +1,395 @@
+{
+  "source": "hackernews-top",
+  "collected_at": "2027-01-02T04:00:08.031419+00:00",
+  "date": "2027-01-02",
+  "count": 20,
+  "items": [
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "source": "hackernews-top",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "hn_url": "https://news.ycombinator.com/item?id=51147014",
+      "description": "",
+      "hn_score": 379,
+      "comments": 335,
+      "collected_at": "2027-01-02T04:00:05.920865+00:00",
+      "published_at": "2027-01-02T04:00:05.920865+00:00",
+      "summary": "这是一条 Hacker News 上的 Ask HN 讨论帖，主题是工程师如何避免被单一 AI 供应商锁定（AI lock-in）。帖子汇集了社区在模型抽象层、API 网关、开源权重模型自托管、prompt 与评测可移植性等方面的实践工具与经验，核心思路是通过统一接口封装（如 LiteLLM、OpenRouter 类网关）、本地推理栈（vLLM、Ollama）以及可替换的 embedding/vector 存储来降低迁移成本。讨论还涉及成本控制、数据主权与合规场景下的多供应商冗余策略。适合正在构建生产级 LLM 应用、需要评估供应商风险与迁移路径的 AI 工程师参考。",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 7.2,
+      "analyzed_at": "2027-01-02T04:00:51.941701+00:00"
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "source": "hackernews-top",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "hn_url": "https://news.ycombinator.com/item?id=51154827",
+      "description": "",
+      "hn_score": 84,
+      "comments": 28,
+      "collected_at": "2027-01-02T04:00:05.920865+00:00",
+      "published_at": "2027-01-02T04:00:05.920865+00:00",
+      "summary": "这是一篇关于2026年LLM发展趋势的年度综述文章，核心论点是LLM的演进方向从单纯扩大模型规模转向\"工具在循环中\"（tools in a loop）的agentic范式。文章指出，当前LLM面临的核心问题是单次推理无法可靠完成复杂多步任务，而通过将tool-use、function calling与迭代循环结合，模型可以在执行过程中动态调用外部工具、验证中间结果并自我纠错。技术亮点包括对agent循环架构、工具编排协议（如MCP）以及推理-行动交替模式的讨论，强调工程化落地而非模型能力堆叠。适用于构建AI agent、workflow automation和developer-tools的工程师参考。",
+      "tags": [
+        "agent",
+        "tool-use",
+        "large-language-model",
+        "workflow-automation",
+        "mcp"
+      ],
+      "score": 7.0,
+      "analyzed_at": "2027-01-02T04:00:53.631043+00:00"
+    },
+    {
+      "title": "TRELLIS.3",
+      "source": "hackernews-top",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "hn_url": "https://news.ycombinator.com/item?id=51148915",
+      "description": "",
+      "hn_score": 724,
+      "comments": 240,
+      "collected_at": "2027-01-02T04:00:05.920865+00:00",
+      "published_at": "2027-01-02T04:00:05.920865+00:00",
+      "summary": "TRELLIS.3 是微软开源的 3D 生成模型，可将文本或图像输入直接转换为高质量 3D 资产。它解决了传统 3D 建模流程耗时长、门槛高的问题，通过统一的结构化潜空间表示（structured latent）实现多格式输出，支持 mesh、Gaussian splatting 和 radiance field 等多种 3D 表示形式。核心技术亮点在于其两阶段生成架构：先用稀疏体素（sparse voxel）生成结构骨架，再通过 rectified flow 细化几何与纹理细节，兼顾生成质量与推理效率。适用于游戏资产生成、AR/VR 内容创作、3D 打印预处理及机器人仿真场景构建等需要快速产出 3D 模型的工程场景。",
+      "tags": [
+        "multimodal",
+        "open-source",
+        "code-generation",
+        "benchmark"
+      ],
+      "score": 7.8,
+      "analyzed_at": "2027-01-02T04:00:56.352005+00:00"
+    },
+    {
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "source": "hackernews-top",
+      "url": "https://ooopsie.dev/",
+      "hn_url": "https://news.ycombinator.com/item?id=51146566",
+      "description": "",
+      "hn_score": 190,
+      "comments": 99,
+      "collected_at": "2027-01-02T04:00:05.920865+00:00",
+      "published_at": "2027-01-02T04:00:05.920865+00:00",
+      "summary": "OoOpsie 是一个面向乱序执行（out-of-order）CPU 流水线的模拟器与交互式可视化探索工具，旨在帮助工程师直观理解指令调度、寄存器重命名、ROB 与保留站等微架构机制。其核心亮点在于将抽象的流水线时序转化为可交互的动态视图，支持逐步执行、参数调整与状态追踪，降低学习与调试门槛。适用于计算机体系结构教学、处理器微架构研究、编译器调度优化验证以及性能分析入门场景。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "benchmark",
+        "reasoning"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2027-01-02T04:00:58.053047+00:00"
+    },
+    {
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "source": "hackernews-top",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "hn_url": "https://news.ycombinator.com/item?id=51092557",
+      "description": "",
+      "hn_score": 154,
+      "comments": 40,
+      "collected_at": "2027-01-02T04:00:05.920865+00:00",
+      "published_at": "2027-01-02T04:00:05.920865+00:00",
+      "summary": "Vim 编辑器存在一个安全漏洞，当用户打开特制文件时，攻击者可在 Linux 和 macOS 系统上实现任意命令执行。该漏洞源于 Vim 对文件内容中模型行（modeline）及插件相关选项的解析不当，导致恶意构造的文件在打开时触发命令执行。核心技术亮点在于利用 Vim 的自动命令与文件类型检测机制绕过常规安全限制，属于典型的编辑器供应链攻击面。适用场景包括开发者日常使用 Vim 编辑不可信来源文件时的安全防护，以及安全研究人员对编辑器攻击面的评估。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2027-01-02T04:01:00.253214+00:00"
+    },
+    {
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "source": "hackernews-top",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "hn_url": "https://news.ycombinator.com/item?id=51151577",
+      "description": "",
+      "hn_score": 176,
+      "comments": 58,
+      "collected_at": "2027-01-02T04:00:05.920865+00:00",
+      "published_at": "2027-01-02T04:00:05.920865+00:00",
+      "summary": "1931年版《Joy of Cooking》的 ePub 电子书已制作完成，可在手机或电子阅读器上阅读。该项目将这本经典烹饪书的早期公有领域版本转换为标准 ePub 格式，解决了老旧扫描版排版混乱、难以在移动设备上舒适阅读的问题。核心技术亮点在于对原始文本进行结构化重排、保留原版章节与插图，并适配 ePub 的流式布局与字体缩放。适用场景为烹饪爱好者、数字人文研究者及对早期美国饮食文化感兴趣的读者在移动端查阅。",
+      "tags": [
+        "open-source",
+        "developer-tools"
+      ],
+      "score": 4.2,
+      "analyzed_at": "2027-01-02T04:01:02.450323+00:00"
+    },
+    {
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "source": "hackernews-top",
+      "url": "https://www.petervijeh.com/projects/iran-strike",
+      "hn_url": "https://news.ycombinator.com/item?id=51155182",
+      "description": "",
+      "hn_score": 148,
+      "comments": 64,
+      "collected_at": "2027-01-02T04:00:05.920865+00:00",
+      "published_at": "2027-01-02T04:00:05.920865+00:00",
+      "summary": "该条目报道了在伊朗军事打击前，174个新创建的Polymarket预测市场账户以正常水平18.6倍的规模下注，疑似存在内幕信息驱动的异常交易行为。它揭示了去中心化预测市场中账户行为异常检测的缺失问题，核心亮点在于通过新账户数量与下注倍率的量化对比识别可疑交易模式。此类分析适用于链上数据分析、预测市场风控、异常交易检测及地缘政治事件的情报信号挖掘场景。",
+      "tags": [
+        "benchmark",
+        "reasoning",
+        "open-source"
+      ],
+      "score": 4.2,
+      "analyzed_at": "2027-01-02T04:01:03.583288+00:00"
+    },
+    {
+      "title": "localhost has automatic subdomains",
+      "source": "hackernews-top",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "hn_url": "https://news.ycombinator.com/item?id=51146184",
+      "description": "",
+      "hn_score": 922,
+      "comments": 203,
+      "collected_at": "2027-01-02T04:00:05.920865+00:00",
+      "published_at": "2027-01-02T04:00:05.920865+00:00",
+      "summary": "该条目介绍 localhost 自动子域名机制，即 *.localhost 形式的域名可自动解析到本机回环地址，无需手动配置 hosts 文件或 DNS。它解决了本地开发中多服务、多租户场景下需要为每个服务分配独立域名的问题，避免了端口号冲突和 Cookie 隔离困难。核心技术亮点在于利用浏览器和操作系统对 .localhost 后缀的默认解析行为，实现零配置的本地域名路由，配合反向代理即可为不同子域名映射到不同本地服务。适用于本地多服务开发、微服务调试、OAuth 回调测试以及需要独立 Cookie 域的本地环境。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2027-01-02T04:01:05.697026+00:00"
+    },
+    {
+      "title": "What if the bottleneck is software demand, not supply?",
+      "source": "hackernews-top",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "hn_url": "https://news.ycombinator.com/item?id=51147917",
+      "description": "",
+      "hn_score": 510,
+      "comments": 473,
+      "collected_at": "2027-01-02T04:00:05.920865+00:00",
+      "published_at": "2027-01-02T04:00:05.920865+00:00",
+      "summary": "该 HN 讨论帖提出一个反直觉观点：AI 落地的真正瓶颈可能不是模型能力供给，而是软件需求侧——即企业缺乏足够多值得用 AI 改造的软件工作流。文章从经济学与工程实践角度论证，当模型能力快速商品化后，限制价值释放的是需求发现、流程重构与组织采纳成本，而非算力或模型本身。核心亮点在于把 AI 工程问题重新框定为需求侧产品与组织问题，提醒工程师关注 workflow 设计与 ROI 评估而非单纯堆模型。适用于 AI 产品规划、企业 AI 转型策略讨论及技术选型决策场景。",
+      "tags": [
+        "large-language-model",
+        "workflow-automation",
+        "developer-tools",
+        "open-source"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2027-01-02T04:01:07.289191+00:00"
+    },
+    {
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "source": "hackernews-top",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "hn_url": "https://news.ycombinator.com/item?id=51152038",
+      "description": "",
+      "hn_score": 168,
+      "comments": 31,
+      "collected_at": "2027-01-02T04:00:05.920865+00:00",
+      "published_at": "2027-01-02T04:00:05.920865+00:00",
+      "summary": "该项目是一个纯 C 语言实现的语音活动检测（VAD）库，仅 18 KiB 体积，完全不依赖 AI/ML 模型。它解决嵌入式与资源受限环境下语音检测的部署难题，通过信号处理算法（如能量阈值、过零率等）判断音频流中是否有人声。核心技术亮点在于极小的内存占用、零模型推理开销、可移植性强，适合 MCU、IoT 设备、实时音频管线等场景。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "multimodal"
+      ],
+      "score": 6.8,
+      "analyzed_at": "2027-01-02T04:01:09.094468+00:00"
+    },
+    {
+      "title": "Turn your Mermaid architecture into claymotion",
+      "source": "hackernews-top",
+      "url": "https://suvirbhargav.github.io/claymaid/",
+      "hn_url": "https://news.ycombinator.com/item?id=51130128",
+      "description": "",
+      "hn_score": 40,
+      "comments": 6,
+      "collected_at": "2027-01-02T04:00:05.920865+00:00",
+      "published_at": "2027-01-02T04:00:05.920865+00:00",
+      "summary": "该项目将 Mermaid 架构图转换为 claymotion 风格的动画演示，解决技术文档中静态架构图难以直观传达系统动态流程的问题。核心技术亮点在于解析 Mermaid 语法结构并自动生成对应的动画序列，实现架构可视化与动态演示的自动化转换。适用场景包括技术分享、架构评审、教学演示等需要将静态架构图转化为动态讲解的场合，对 AI 工程师展示系统设计有一定辅助价值，但技术深度有限。",
+      "tags": [
+        "developer-tools",
+        "workflow-automation",
+        "open-source"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2027-01-02T04:01:10.301796+00:00"
+    },
+    {
+      "title": "Ask HN: What hidden gems did you ship in 2026?",
+      "source": "hackernews-top",
+      "url": "https://news.ycombinator.com/item?id=51144935",
+      "hn_url": "https://news.ycombinator.com/item?id=51144935",
+      "description": "",
+      "hn_score": 115,
+      "comments": 266,
+      "collected_at": "2027-01-02T04:00:05.920865+00:00",
+      "published_at": "2027-01-02T04:00:05.920865+00:00",
+      "summary": "这是 Hacker News 上一条 Ask HN 讨论帖，邀请开发者分享 2026 年发布的“隐藏宝藏”项目。帖子本身不包含具体技术内容，价值在于评论区汇集了大量个人开发者和小团队发布的实用工具、库和实验性项目，涵盖 developer-tools、workflow-automation、AI 辅助工具等方向。核心技术亮点分散在各条回复中，常见模式包括轻量级 CLI 工具、本地优先的数据处理脚本、基于 LLM 的自动化小工具以及自托管服务。适用场景是 AI 工程师寻找小众但高实用性的开源项目、获取灵感或发现尚未被广泛传播的工具。由于是聚合型讨论帖，信息密度取决于评论质量，需自行筛选。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation",
+        "ai-assistant"
+      ],
+      "score": 6.5,
+      "analyzed_at": "2027-01-02T04:01:11.702903+00:00"
+    },
+    {
+      "title": "The frustrations of Show HN in the AI age",
+      "source": "hackernews-top",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "hn_url": "https://news.ycombinator.com/item?id=51147905",
+      "description": "",
+      "hn_score": 322,
+      "comments": 195,
+      "collected_at": "2027-01-02T04:00:05.920865+00:00",
+      "published_at": "2027-01-02T04:00:05.920865+00:00",
+      "summary": "该 HN 讨论帖聚焦 Show HN 在 AI 时代的困境：大量 AI 生成的低质量项目涌入，导致真正有价值的开源作品难以获得曝光，社区信号噪声比恶化。核心问题在于 AI 降低了项目产出门槛，但评审与筛选机制未同步升级，作者与读者都面临发现成本上升。讨论涉及如何区分 AI 包装与实质创新、HN 排名机制对 AI 项目的偏向、以及维护者如何应对刷票与同质化提交。适用场景为开源社区运营、开发者工具发布策略、AI 时代技术内容策展与平台治理。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "large-language-model"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2027-01-02T04:01:13.301331+00:00"
+    },
+    {
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "source": "hackernews-top",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "hn_url": "https://news.ycombinator.com/item?id=51146328",
+      "description": "",
+      "hn_score": 452,
+      "comments": 937,
+      "collected_at": "2027-01-02T04:00:05.920865+00:00",
+      "published_at": "2027-01-02T04:00:05.920865+00:00",
+      "summary": "这是 Hacker News 上一条高热度讨论帖（452 分），标题为“Ask HN: What career will you switch to when AI replaces developers?”，即当 AI 取代开发者时，你会转向什么职业。该帖并非技术项目或论文，而是面向 AI 工程师的开放式职业讨论，核心议题是 LLM 与 code-generation 工具对软件开发岗位的冲击、开发者技能迁移路径以及人机协作下的职业定位。讨论价值在于汇集一线从业者对 AI 替代风险的现实判断与转型方向（如 AI 工程、产品、运维、领域专家等），适合关注职业规划、行业趋势与 AI 对开发者生态影响的工程师参考，但不含可复现的技术方案或实现细节。",
+      "tags": [
+        "code-generation",
+        "large-language-model",
+        "developer-tools",
+        "ai-assistant"
+      ],
+      "score": 5.6,
+      "analyzed_at": "2027-01-02T04:01:15.713407+00:00"
+    },
+    {
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "source": "hackernews-top",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "hn_url": "https://news.ycombinator.com/item?id=51150413",
+      "description": "",
+      "hn_score": 354,
+      "comments": 93,
+      "collected_at": "2027-01-02T04:00:05.920865+00:00",
+      "published_at": "2027-01-02T04:00:05.920865+00:00",
+      "summary": "Travis CI 宣布将于 2027 年 7 月停止服务，这是 Hacker News 上引发广泛讨论的行业动态。该平台曾是开源项目持续集成（CI）的事实标准，为 GitHub 仓库提供自动化构建、测试与部署能力。其核心价值在于通过 .travis.yml 配置实现轻量级流水线编排，并与 GitHub PR 深度集成。此次关停反映了 CI/CD 市场向 GitHub Actions、GitLab CI 等平台原生方案的集中趋势，对仍依赖 Travis CI 的中小型开源项目和企业遗留流水线构成迁移压力，适用于评估 CI 工具链选型与迁移策略的工程团队。",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 5.8,
+      "analyzed_at": "2027-01-02T04:01:17.142836+00:00"
+    },
+    {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "source": "hackernews-top",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "hn_url": "https://news.ycombinator.com/item?id=51148557",
+      "description": "",
+      "hn_score": 277,
+      "comments": 98,
+      "collected_at": "2027-01-02T04:00:05.920865+00:00",
+      "published_at": "2027-01-02T04:00:05.920865+00:00",
+      "summary": "该 HN 讨论帖指出新版 Claude 模型在用户追踪（user tracking）相关请求上的拒绝倾向明显减弱，即更愿意配合实现埋点、行为采集等代码。它暴露的是 LLM 安全对齐（safety alignment）在隐私敏感场景下的漂移问题，而非新功能发布。核心看点在于模型版本迭代中 refusal 行为的不一致性与可复现性，涉及 prompt 层面的越狱/合规边界测试。适用于 AI 安全评估、模型对齐回归测试、以及开发者在使用 AI 编码助手时对隐私合规风险的审查。",
+      "tags": [
+        "large-language-model",
+        "ai-assistant",
+        "code-generation",
+        "benchmark"
+      ],
+      "score": 6.2,
+      "analyzed_at": "2027-01-02T04:01:18.369013+00:00"
+    },
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "source": "hackernews-top",
+      "url": "https://river.ai/river-1-base",
+      "hn_url": "https://news.ycombinator.com/item?id=51136885",
+      "description": "",
+      "hn_score": 1088,
+      "comments": 264,
+      "collected_at": "2027-01-02T04:00:05.920865+00:00",
+      "published_at": "2027-01-02T04:00:05.920865+00:00",
+      "summary": "River-1-Base 是一个 2.66 万亿参数的开源权重（open-weight）大语言模型，旨在为 AI 工程师提供可本地部署、可微调的超大规模基础模型，降低对闭源 API 的依赖。其核心技术亮点在于超大规模参数带来的强推理与知识容量，并以开放权重形式发布，支持 fine-tuning 和下游定制。适用场景包括大规模 reasoning 任务、企业级私有化部署、模型蒸馏与基准测试研究。",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "reasoning",
+        "fine-tuning",
+        "benchmark"
+      ],
+      "score": 7.8,
+      "analyzed_at": "2027-01-02T04:01:20.561798+00:00"
+    },
+    {
+      "title": "Chongqing on Cyberpunk 35mm",
+      "source": "hackernews-top",
+      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "hn_url": "https://news.ycombinator.com/item?id=51148479",
+      "description": "",
+      "hn_score": 214,
+      "comments": 57,
+      "collected_at": "2027-01-02T04:00:05.920865+00:00",
+      "published_at": "2027-01-02T04:00:05.920865+00:00",
+      "summary": "这是一条来自 Hacker News 的摄影类内容，标题为《Chongqing on Cyberpunk 35mm》，展示以 35mm 胶片风格拍摄的重庆赛博朋克城市影像，HN 得分 214。该条目并非 AI/LLM 技术项目或工程文章，不涉及模型、算法、工具链或开发实践，核心价值在于视觉美学与城市摄影创作，对 AI 工程师的技术选型、架构设计或工程落地没有直接参考意义。仅可作为多模态生成、图像风格迁移或文生图 prompt 灵感来源的间接素材，适用场景限于创意视觉参考与摄影爱好者交流。",
+      "tags": [
+        "multimodal"
+      ],
+      "score": 2.0,
+      "analyzed_at": "2027-01-02T04:01:21.935408+00:00"
+    },
+    {
+      "title": "The Bell: A Muon Detecting Christmas Ornament",
+      "source": "hackernews-top",
+      "url": "https://github.com/idlehandsdev/the-bell",
+      "hn_url": "https://news.ycombinator.com/item?id=51111830",
+      "description": "",
+      "hn_score": 145,
+      "comments": 19,
+      "collected_at": "2027-01-02T04:00:05.920865+00:00",
+      "published_at": "2027-01-02T04:00:05.920865+00:00",
+      "summary": "这是一个用圣诞装饰品改造的 Muon（缪子）探测器项目，通过将闪烁体/光电探测元件嵌入装饰球体，实现对宇宙射线中 Muon 粒子的检测。它解决的问题是让高能物理探测变得可 DIY、可展示，降低粒子探测的入门门槛。核心技术亮点在于将闪烁探测、信号放大与计数电路小型化并集成到节日装饰形态中，兼顾科学演示与可视化效果。适用场景包括 STEM 教育、科普展示、家庭实验室以及粒子物理入门实践。",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "multimodal"
+      ],
+      "score": 5.5,
+      "analyzed_at": "2027-01-02T04:01:23.299573+00:00"
+    },
+    {
+      "title": "Public Domain Day 2027 in Literature",
+      "source": "hackernews-top",
+      "url": "https://standardebooks.org/blog/public-domain-day-2027",
+      "hn_url": "https://news.ycombinator.com/item?id=51147592",
+      "description": "",
+      "hn_score": 178,
+      "comments": 33,
+      "collected_at": "2027-01-02T04:00:05.920865+00:00",
+      "published_at": "2027-01-02T04:00:05.920865+00:00",
+      "summary": "这是 Hacker News 上的一篇讨论帖，主题是 2027 年公共领域日（Public Domain Day）的文学作品。该条目讨论哪些文学作品将在 2027 年 1 月 1 日进入公共领域，以及这些作品对出版、数字化和 AI 训练数据的影响。核心亮点在于梳理版权到期作品清单，并讨论其对开放获取和文化资源再利用的意义。适用场景包括数字人文研究、版权合规评估和 AI 训练语料来源分析。该条目属于文化与版权话题，与 AI 工程技术关联较弱。",
+      "tags": [
+        "open-source",
+        "benchmark"
+      ],
+      "score": 3.2,
+      "analyzed_at": "2027-01-02T04:01:25.225416+00:00"
+    }
+  ]
+}

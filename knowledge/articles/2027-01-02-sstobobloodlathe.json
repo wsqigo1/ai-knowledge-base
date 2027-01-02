@@ -1,0 +1,19 @@
+{
+  "id": "kb-2027-01-02-003",
+  "title": "Sstobo/bloodlathe",
+  "source": "github-trending",
+  "url": "https://github.com/Sstobo/bloodlathe",
+  "summary": "Bloodlathe 是一个基于 Blood 语言的图像转 3D 模型流水线，可将单张图片转换为带骨架（skeleton）和程序化动画（procedural animation）的 3D 资产，并支持由 Claude Code 或 Codex 等编码 agent 直接驱动执行。它解决的是从 2D 图像到可动 3D 角色/物体自动化生成的问题，省去手工建模与绑定环节。核心技术亮点在于将图像理解、3D 网格生成、骨骼绑定与程序化动画串联为可被 agent 调用的 pipeline，强调 agent 自主编排而非人工交互。适用场景包括游戏原型资产快速产出、3D 内容生成实验、agent 驱动的创意工作流自动化。",
+  "tags": [
+    "agent",
+    "multimodal",
+    "code-generation",
+    "workflow-automation",
+    "open-source"
+  ],
+  "score": 6.4,
+  "collected_at": "2027-01-02T04:00:05.741513+00:00",
+  "analyzed_at": "2027-01-02T04:00:40.638885+00:00",
+  "organized_at": "2027-01-02T04:01:25.285257+00:00",
+  "status": "published"
+}

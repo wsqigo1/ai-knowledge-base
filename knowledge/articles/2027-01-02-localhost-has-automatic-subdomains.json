@@ -1,0 +1,17 @@
+{
+  "id": "kb-2027-01-02-011",
+  "title": "localhost has automatic subdomains",
+  "source": "hackernews-top",
+  "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+  "summary": "该条目介绍 localhost 自动子域名机制，即 *.localhost 形式的域名可自动解析到本机回环地址，无需手动配置 hosts 文件或 DNS。它解决了本地开发中多服务、多租户场景下需要为每个服务分配独立域名的问题，避免了端口号冲突和 Cookie 隔离困难。核心技术亮点在于利用浏览器和操作系统对 .localhost 后缀的默认解析行为，实现零配置的本地域名路由，配合反向代理即可为不同子域名映射到不同本地服务。适用于本地多服务开发、微服务调试、OAuth 回调测试以及需要独立 Cookie 域的本地环境。",
+  "tags": [
+    "developer-tools",
+    "open-source",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2027-01-02T04:00:05.920865+00:00",
+  "analyzed_at": "2027-01-02T04:01:05.697026+00:00",
+  "organized_at": "2027-01-02T04:01:25.285257+00:00",
+  "status": "published"
+}

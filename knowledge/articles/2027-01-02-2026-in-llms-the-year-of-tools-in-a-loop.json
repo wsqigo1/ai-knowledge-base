@@ -1,0 +1,19 @@
+{
+  "id": "kb-2027-01-02-007",
+  "title": "2026 in LLMs: The year of tools in a loop",
+  "source": "hackernews-top",
+  "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+  "summary": "这是一篇关于2026年LLM发展趋势的年度综述文章，核心论点是LLM的演进方向从单纯扩大模型规模转向\"工具在循环中\"（tools in a loop）的agentic范式。文章指出，当前LLM面临的核心问题是单次推理无法可靠完成复杂多步任务，而通过将tool-use、function calling与迭代循环结合，模型可以在执行过程中动态调用外部工具、验证中间结果并自我纠错。技术亮点包括对agent循环架构、工具编排协议（如MCP）以及推理-行动交替模式的讨论，强调工程化落地而非模型能力堆叠。适用于构建AI agent、workflow automation和developer-tools的工程师参考。",
+  "tags": [
+    "agent",
+    "tool-use",
+    "large-language-model",
+    "workflow-automation",
+    "mcp"
+  ],
+  "score": 7.0,
+  "collected_at": "2027-01-02T04:00:05.920865+00:00",
+  "analyzed_at": "2027-01-02T04:00:53.631043+00:00",
+  "organized_at": "2027-01-02T04:01:25.285257+00:00",
+  "status": "published"
+}

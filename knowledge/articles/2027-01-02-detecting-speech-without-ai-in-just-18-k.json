@@ -1,0 +1,17 @@
+{
+  "id": "kb-2027-01-02-013",
+  "title": "Detecting speech without AI in just 18 KiB of C",
+  "source": "hackernews-top",
+  "url": "https://arxiv.org/abs/2612.49265",
+  "summary": "该项目是一个纯 C 语言实现的语音活动检测（VAD）库，仅 18 KiB 体积，完全不依赖 AI/ML 模型。它解决嵌入式与资源受限环境下语音检测的部署难题，通过信号处理算法（如能量阈值、过零率等）判断音频流中是否有人声。核心技术亮点在于极小的内存占用、零模型推理开销、可移植性强，适合 MCU、IoT 设备、实时音频管线等场景。",
+  "tags": [
+    "open-source",
+    "developer-tools",
+    "multimodal"
+  ],
+  "score": 6.8,
+  "collected_at": "2027-01-02T04:00:05.920865+00:00",
+  "analyzed_at": "2027-01-02T04:01:09.094468+00:00",
+  "organized_at": "2027-01-02T04:01:25.285257+00:00",
+  "status": "published"
+}

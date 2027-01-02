@@ -1,0 +1,17 @@
+{
+  "id": "kb-2027-01-02-010",
+  "title": "Vim flaw allows Linux, macOS command execution when opening files",
+  "source": "hackernews-top",
+  "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+  "summary": "Vim 编辑器存在一个安全漏洞，当用户打开特制文件时，攻击者可在 Linux 和 macOS 系统上实现任意命令执行。该漏洞源于 Vim 对文件内容中模型行（modeline）及插件相关选项的解析不当，导致恶意构造的文件在打开时触发命令执行。核心技术亮点在于利用 Vim 的自动命令与文件类型检测机制绕过常规安全限制，属于典型的编辑器供应链攻击面。适用场景包括开发者日常使用 Vim 编辑不可信来源文件时的安全防护，以及安全研究人员对编辑器攻击面的评估。",
+  "tags": [
+    "developer-tools",
+    "open-source",
+    "workflow-automation"
+  ],
+  "score": 6.8,
+  "collected_at": "2027-01-02T04:00:05.920865+00:00",
+  "analyzed_at": "2027-01-02T04:01:00.253214+00:00",
+  "organized_at": "2027-01-02T04:01:25.285257+00:00",
+  "status": "published"
+}

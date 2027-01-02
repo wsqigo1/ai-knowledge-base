@@ -1,0 +1,18 @@
+{
+  "id": "kb-2027-01-02-008",
+  "title": "TRELLIS.3",
+  "source": "hackernews-top",
+  "url": "https://microsoft.github.io/TRELLIS.3/",
+  "summary": "TRELLIS.3 是微软开源的 3D 生成模型，可将文本或图像输入直接转换为高质量 3D 资产。它解决了传统 3D 建模流程耗时长、门槛高的问题，通过统一的结构化潜空间表示（structured latent）实现多格式输出，支持 mesh、Gaussian splatting 和 radiance field 等多种 3D 表示形式。核心技术亮点在于其两阶段生成架构：先用稀疏体素（sparse voxel）生成结构骨架，再通过 rectified flow 细化几何与纹理细节，兼顾生成质量与推理效率。适用于游戏资产生成、AR/VR 内容创作、3D 打印预处理及机器人仿真场景构建等需要快速产出 3D 模型的工程场景。",
+  "tags": [
+    "multimodal",
+    "open-source",
+    "code-generation",
+    "benchmark"
+  ],
+  "score": 7.8,
+  "collected_at": "2027-01-02T04:00:05.920865+00:00",
+  "analyzed_at": "2027-01-02T04:00:56.352005+00:00",
+  "organized_at": "2027-01-02T04:01:25.285257+00:00",
+  "status": "published"
+}

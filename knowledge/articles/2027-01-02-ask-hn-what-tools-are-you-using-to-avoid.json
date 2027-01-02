@@ -1,0 +1,18 @@
+{
+  "id": "kb-2027-01-02-006",
+  "title": "Ask HN: What tools are you using to avoid AI lock in?",
+  "source": "hackernews-top",
+  "url": "https://news.ycombinator.com/item?id=51147014",
+  "summary": "这是一条 Hacker News 上的 Ask HN 讨论帖，主题是工程师如何避免被单一 AI 供应商锁定（AI lock-in）。帖子汇集了社区在模型抽象层、API 网关、开源权重模型自托管、prompt 与评测可移植性等方面的实践工具与经验，核心思路是通过统一接口封装（如 LiteLLM、OpenRouter 类网关）、本地推理栈（vLLM、Ollama）以及可替换的 embedding/vector 存储来降低迁移成本。讨论还涉及成本控制、数据主权与合规场景下的多供应商冗余策略。适合正在构建生产级 LLM 应用、需要评估供应商风险与迁移路径的 AI 工程师参考。",
+  "tags": [
+    "large-language-model",
+    "open-source",
+    "developer-tools",
+    "workflow-automation"
+  ],
+  "score": 7.2,
+  "collected_at": "2027-01-02T04:00:05.920865+00:00",
+  "analyzed_at": "2027-01-02T04:00:51.941701+00:00",
+  "organized_at": "2027-01-02T04:01:25.285257+00:00",
+  "status": "published"
+}

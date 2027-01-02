@@ -1,0 +1,19 @@
+{
+  "id": "kb-2027-01-02-005",
+  "title": "ZDisket/Tambora",
+  "source": "github-trending",
+  "url": "https://github.com/ZDisket/Tambora",
+  "summary": "Tambora 是面向 Blender 的开源渲染引擎插件，核心思路是借鉴游戏引擎的实时光照复用策略，避免传统路径追踪中大量光线被浪费的问题。它基于纯 Vulkan ray tracing 实现，并集成 AI denoising 来补偿低采样下的噪声，从而在保持画面质量的同时显著缩短渲染时间。项目以 Python 编写 Blender addon，降低了集成门槛，适合需要快速预览或迭代的 3D 创作者、独立动画制作以及希望在 Blender 中体验 Vulkan 光追与 AI 降噪结合的技术探索者。",
+  "tags": [
+    "open-source",
+    "multimodal",
+    "developer-tools",
+    "ray-tracing",
+    "blender"
+  ],
+  "score": 6.8,
+  "collected_at": "2027-01-02T04:00:05.741513+00:00",
+  "analyzed_at": "2027-01-02T04:00:48.868228+00:00",
+  "organized_at": "2027-01-02T04:01:25.285257+00:00",
+  "status": "published"
+}

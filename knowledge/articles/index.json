@@ -1,7 +1,235 @@
 {
   "updated_at": "2026-05-03T10:00:00Z",
-  "total_count": 3821,
+  "total_count": 3836,
   "entries": [
+    {
+      "id": "kb-2027-01-02-001",
+      "title": "marcohildebrandmh-ops/booca-all-sports",
+      "source": "github-trending",
+      "url": "https://github.com/marcohildebrandmh-ops/booca-all-sports",
+      "file": "2027-01-02-marcohildebrandmh-opsbooca-all-sports.json",
+      "tags": [
+        "open-source",
+        "mcp",
+        "multimodal",
+        "developer-tools",
+        "ai-assistant"
+      ],
+      "score": 6.8,
+      "organized_at": "2027-01-02T04:01:25.285257+00:00"
+    },
+    {
+      "id": "kb-2027-01-02-002",
+      "title": "KinGao294/voicedive",
+      "source": "github-trending",
+      "url": "https://github.com/KinGao294/voicedive",
+      "file": "2027-01-02-kingao294voicedive.json",
+      "tags": [
+        "ai-assistant",
+        "workflow-automation",
+        "agent",
+        "open-source",
+        "tool-use"
+      ],
+      "score": 6.8,
+      "organized_at": "2027-01-02T04:01:25.285257+00:00"
+    },
+    {
+      "id": "kb-2027-01-02-003",
+      "title": "Sstobo/bloodlathe",
+      "source": "github-trending",
+      "url": "https://github.com/Sstobo/bloodlathe",
+      "file": "2027-01-02-sstobobloodlathe.json",
+      "tags": [
+        "agent",
+        "multimodal",
+        "code-generation",
+        "workflow-automation",
+        "open-source"
+      ],
+      "score": 6.4,
+      "organized_at": "2027-01-02T04:01:25.285257+00:00"
+    },
+    {
+      "id": "kb-2027-01-02-004",
+      "title": "7shdcd77cb-ship-it/awesome-free-ai-apis",
+      "source": "github-trending",
+      "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
+      "file": "2027-01-02-7shdcd77cb-ship-itawesome-free-ai-apis.json",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "agent",
+        "tool-use",
+        "workflow-automation"
+      ],
+      "score": 6.5,
+      "organized_at": "2027-01-02T04:01:25.285257+00:00"
+    },
+    {
+      "id": "kb-2027-01-02-005",
+      "title": "ZDisket/Tambora",
+      "source": "github-trending",
+      "url": "https://github.com/ZDisket/Tambora",
+      "file": "2027-01-02-zdiskettambora.json",
+      "tags": [
+        "open-source",
+        "multimodal",
+        "developer-tools",
+        "ray-tracing",
+        "blender"
+      ],
+      "score": 6.8,
+      "organized_at": "2027-01-02T04:01:25.285257+00:00"
+    },
+    {
+      "id": "kb-2027-01-02-006",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "source": "hackernews-top",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "file": "2027-01-02-ask-hn-what-tools-are-you-using-to-avoid.json",
+      "tags": [
+        "large-language-model",
+        "open-source",
+        "developer-tools",
+        "workflow-automation"
+      ],
+      "score": 7.2,
+      "organized_at": "2027-01-02T04:01:25.285257+00:00"
+    },
+    {
+      "id": "kb-2027-01-02-007",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "source": "hackernews-top",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "file": "2027-01-02-2026-in-llms-the-year-of-tools-in-a-loop.json",
+      "tags": [
+        "agent",
+        "tool-use",
+        "large-language-model",
+        "workflow-automation",
+        "mcp"
+      ],
+      "score": 7.0,
+      "organized_at": "2027-01-02T04:01:25.285257+00:00"
+    },
+    {
+      "id": "kb-2027-01-02-008",
+      "title": "TRELLIS.3",
+      "source": "hackernews-top",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "file": "2027-01-02-trellis3.json",
+      "tags": [
+        "multimodal",
+        "open-source",
+        "code-generation",
+        "benchmark"
+      ],
+      "score": 7.8,
+      "organized_at": "2027-01-02T04:01:25.285257+00:00"
+    },
+    {
+      "id": "kb-2027-01-02-009",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "source": "hackernews-top",
+      "url": "https://ooopsie.dev/",
+      "file": "2027-01-02-show-hn-ooopsie-out-of-order-pipeline-si.json",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "benchmark",
+        "reasoning"
+      ],
+      "score": 6.8,
+      "organized_at": "2027-01-02T04:01:25.285257+00:00"
+    },
+    {
+      "id": "kb-2027-01-02-010",
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "source": "hackernews-top",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "file": "2027-01-02-vim-flaw-allows-linux-macos-command-exec.json",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "organized_at": "2027-01-02T04:01:25.285257+00:00"
+    },
+    {
+      "id": "kb-2027-01-02-011",
+      "title": "localhost has automatic subdomains",
+      "source": "hackernews-top",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "file": "2027-01-02-localhost-has-automatic-subdomains.json",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation"
+      ],
+      "score": 6.8,
+      "organized_at": "2027-01-02T04:01:25.285257+00:00"
+    },
+    {
+      "id": "kb-2027-01-02-012",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "source": "hackernews-top",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "file": "2027-01-02-what-if-the-bottleneck-is-software-deman.json",
+      "tags": [
+        "large-language-model",
+        "workflow-automation",
+        "developer-tools",
+        "open-source"
+      ],
+      "score": 6.8,
+      "organized_at": "2027-01-02T04:01:25.285257+00:00"
+    },
+    {
+      "id": "kb-2027-01-02-013",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "source": "hackernews-top",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "file": "2027-01-02-detecting-speech-without-ai-in-just-18-k.json",
+      "tags": [
+        "open-source",
+        "developer-tools",
+        "multimodal"
+      ],
+      "score": 6.8,
+      "organized_at": "2027-01-02T04:01:25.285257+00:00"
+    },
+    {
+      "id": "kb-2027-01-02-014",
+      "title": "Ask HN: What hidden gems did you ship in 2026?",
+      "source": "hackernews-top",
+      "url": "https://news.ycombinator.com/item?id=51144935",
+      "file": "2027-01-02-ask-hn-what-hidden-gems-did-you-ship-in-.json",
+      "tags": [
+        "developer-tools",
+        "open-source",
+        "workflow-automation",
+        "ai-assistant"
+      ],
+      "score": 6.5,
+      "organized_at": "2027-01-02T04:01:25.285257+00:00"
+    },
+    {
+      "id": "kb-2027-01-02-015",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "source": "hackernews-top",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "file": "2027-01-02-newer-claude-seems-more-willing-to-imple.json",
+      "tags": [
+        "large-language-model",
+        "ai-assistant",
+        "code-generation",
+        "benchmark"
+      ],
+      "score": 6.2,
+      "organized_at": "2027-01-02T04:01:25.285257+00:00"
+    },
     {
       "id": "kb-2027-01-01-001",
       "title": "toyxyz/Anime-Character-AI-Guide",
@@ -57571,5 +57799,5 @@
       "score": 8.2
     }
   ],
-  "last_updated": "2027-01-01T04:36:29.820133+00:00"
+  "last_updated": "2027-01-02T04:01:25.508403+00:00"
 }
